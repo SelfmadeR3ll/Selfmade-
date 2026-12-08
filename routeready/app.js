@@ -644,14 +644,14 @@ function sampleData(industry) {
   let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
   const today = todayStr();
   first.forEach((last, i) => {
-    const svc = i % 4 === 0 ? s.services[(i / 4) % s.services.length] : s.services[0];
+    const svc = i % 5 === 0 ? s.services[(i / 5) % s.services.length] : s.services[0];
     const crewId = s.crews[i % 2].id;
     const c = {
       id: uid(), name: `${['Maria', 'James', 'Linda', 'Robert', 'Aisha', 'David', 'Grace', 'Tony'][i % 8]} ${last}`,
       phone: `555-01${String(10 + i).padStart(2, '0')}`, address: `${100 + Math.floor(rnd() * 900)} ${streets[i % streets.length]} (sample)`,
       lat: +(33.7756 + (rnd() - 0.5) * 0.16).toFixed(5), lng: +(-84.3963 + (rnd() - 0.5) * 0.2).toFixed(5),
       notes: i % 5 === 0 ? 'Gate code 4512. Friendly dog in backyard.' : '', frequency: industry === 'Delivery' ? 'none' : ['weekly', 'biweekly', 'monthly'][i % 3],
-      serviceId: svc.id, crewId, startDate: today, windowStart: i % 6 === 0 ? '13:00' : '', windowEnd: i % 7 === 0 ? '11:00' : '', price: '',
+      serviceId: svc.id, crewId, startDate: today, windowStart: i % 6 === 0 ? '13:00' : '', windowEnd: i % 7 === 3 ? '11:00' : '', price: '',
     };
     s.customers.push(c);
     s.jobs.push({ id: uid(), date: today, customerId: c.id, serviceId: svc.id, crewId, windowStart: c.windowStart, windowEnd: c.windowEnd,
