@@ -76,6 +76,36 @@ Every business is its own **company account** (multi-tenant). Company A can neve
 - Per driver: deliveries, miles, hours clocked, and deliveries per hour
 - Compare with the previous period (for example "+12% vs last week")
 
+### H2. Money: income & expenses (owner and manager only)
+Mockup: `mockups/dashboard.html` (picture: `mockups/dashboard.png`).
+- **Total Income · Total Expenses · Profit · Deliveries** tiles, with the change against the previous period
+- **Income vs expenses by month** bar chart (click a month to see its days), with the same Today / 7 / 14 / 30 day / year switch
+- **Top expenses** by category: fuel, payroll, vehicle maintenance, insurance, tolls and parking, other.
+  Shows the total, a breakdown bar, and the percent and dollar amount for each category.
+- **Where the numbers come from:**
+  - Income = the price of each delivered stop (from jobs or a CSV upload), plus manual income entries
+    (for example a weekly payout from a delivery contract). Later: QuickBooks or Stripe sync.
+  - Expenses = entries by managers, plus **drivers snapping a fuel receipt** in the app (photo, amount, gallons, vehicle).
+    Payroll can be estimated from clocked hours × each employee's pay rate.
+- Per-driver table: deliveries, on-time %, failed %, hours, deliveries per hour, miles, fuel cost
+- Export any range to CSV or PDF for the accountant
+
+### H3. Live tracking & safety
+- **Live map** for managers: every driver who's on the clock, their route line, completed and remaining stops,
+  status (moving at X mph, at a stop, stopped too long), and when their location was last updated. Tap a driver to follow them.
+- **Employees can see teammates** on the map too, so they can help each other. The company decides in Settings:
+  everyone, same-day crew only, or managers only.
+- **SOS button** in the driver app: sends the driver's exact location to all managers and nearby drivers,
+  puts an alert at the top of the dashboard, posts in chat, and offers a one-tap call to 911.
+- **Automatic safety alerts:** a driver stopped for too long, way off their route, or a phone gone silent for too long.
+- **Privacy rules (needed legally and to keep employees' trust):**
+  - Tracking runs **only while clocked in**. A banner on the phone shows "Location shared with your team."
+  - Employees agree to it when they first log in. The agreement text is stored with a date.
+  - Location history is kept 90 days by default (owner can change it), then deleted automatically.
+- **Phone reality:** a website can only send location **while it's open on screen**. To track in the background
+  (phone in pocket, screen off), the driver app has to be a **real phone app**. Plan: build the driver app with
+  **Expo (React Native)** for iPhone and Android, sharing the same Supabase backend. The manager side stays a website.
+
 ### I. Billing (so we get paid)
 - Monthly subscription through Stripe, priced **per active driver** (common for this kind of software) with a free trial
 - Owner manages the plan and payment method; the account locks gently if payment fails
@@ -115,6 +145,14 @@ time_entries     id, user_id, clock_in, clock_out, break_minutes, lat_in, lng_in
 channels         id, company_id, name, type (company|route|direct)
 messages         id, channel_id, user_id, body, photo_url, created_at
 audit_log        id, company_id, user_id, action, details, created_at
+income_entries   id, company_id, date, amount, source (stop|manual|import), stop_id, note
+expenses         id, company_id, date, amount, category (fuel|payroll|maintenance|insurance|tolls|other),
+                 vehicle_id, user_id, gallons, receipt_photo_url, note
+location_pings   id, company_id, user_id, route_id, lat, lng, speed, heading, accuracy, battery, recorded_at
+                 (one row every 15–30 s while clocked in; the latest per driver is also kept in driver_status)
+driver_status    user_id, company_id, lat, lng, speed, state (moving|at_stop|idle|sos|offline), updated_at
+sos_events       id, company_id, user_id, lat, lng, created_at, resolved_by, resolved_at, note
+tracking_consent user_id, agreed_at, policy_version
 ```
 
 Dashboard numbers come straight from `stops`, `routes` and `time_entries`, grouped by day.
@@ -168,7 +206,9 @@ phones, legal pages) realistically takes **3–6 weeks** of work after that. Eac
 | 4 | **Driver app + deliveries** | Drivers see their route, mark delivered or failed, live "18 of 32" counts |
 | 5 | **Clock in/out + timesheets** | Time tracking, manager edits with audit log, payroll export |
 | 6 | **Team chat** | Real-time company, route and direct chats, plus automatic alerts |
-| 7 | **Manager dashboard** | Today, 7, 14 and 30-day stats, per-driver leaderboard, charts |
+| 7 | **Manager dashboard + money** | Income, expenses, profit, monthly chart, top expenses, fuel receipts, per-driver table |
+| 7b | **Live map + SOS** | Live driver locations for managers (and teammates if allowed), route following, SOS alerts, safety alerts |
+| 7c | **Driver phone app (Expo)** | iPhone and Android app with background tracking, SOS, route, clock and chat |
 | 8 | **Billing + launch prep** | Stripe plans and trial, landing page, privacy policy and terms, security review, real-device testing |
 | 9 | *(Later)* | Live GPS tracking, customer "your driver is 10 min away" texts, native iOS and Android apps, QuickBooks or payroll integrations |
 
