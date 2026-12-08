@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14532d">
+<title>RouteReady — Routes & Dispatch for Service Businesses</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo">📍</span>
+    <div>
+      <div class="brand-name">RouteReady</div>
+      <div class="biz-name" id="bizNameLabel">Your Business</div>
+    </div>
+  </div>
+  <div class="top-actions">
+    <input type="date" id="dateInput" aria-label="Route date">
+  </div>
+</header>
+
+<nav class="tabs" id="tabs">
+  <button data-tab="dashboard" class="active">🏠 Today</button>
+  <button data-tab="route">🗺️ Route</button>
+  <button data-tab="jobs">📋 Jobs</button>
+  <button data-tab="customers">👥 Customers</button>
+  <button data-tab="driver">🚚 Driver</button>
+  <button data-tab="settings">⚙️ Setup</button>
+</nav>
+
+<main>
+  <!-- DASHBOARD -->
+  <section id="tab-dashboard" class="tab active">
+    <div class="stats" id="stats"></div>
+    <div class="card">
+      <div class="card-head">
+        <h2>Today's crews</h2>
+        <button class="btn primary" id="optimizeAllBtn">⚡ Optimize all routes</button>
+      </div>
+      <div id="crewSummary"></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h2>Unassigned jobs</h2></div>
+      <div id="unassignedList"></div>
+    </div>
+  </section>
+
+  <!-- ROUTE -->
+  <section id="tab-route" class="tab">
+    <div class="route-layout">
+      <div class="route-side card">
+        <div class="row">
+          <label>Crew / driver
+            <select id="routeCrew"></select>
+          </label>
+        </div>
+        <div class="row gap">
+          <button class="btn primary" id="optimizeBtn">⚡ Optimize</button>
+          <button class="btn" id="navigateBtn">🧭 Navigate</button>
+        </div>
+        <div class="route-meta" id="routeMeta"></div>
+        <ol class="stop-list" id="stopList"></ol>
+        <p class="hint">Drag stops to reorder by hand. Optimize finds the shortest loop from your home base and respects time windows when it can.</p>
+      </div>
+      <div class="route-map card"><div id="map"></div></div>
+    </div>
+  </section>
+
+  <!-- JOBS -->
+  <section id="tab-jobs" class="tab">
+    <div class="card">
+      <div class="card-head">
+        <h2>Jobs on <span id="jobsDateLabel"></span></h2>
+        <div class="row gap">
+          <button class="btn" id="exportBtn">⬇️ CSV</button>
+          <button class="btn primary" id="addJobBtn">＋ New job</button>
+        </div>
+      </div>
+      <div class="filters">
+        <select id="jobFilterStatus">
+          <option value="">All statuses</option>
+          <option>Scheduled</option><option>En route</option><option>Done</option><option>Skipped</option>
+        </select>
+        <select id="jobFilterCrew"><option value="">All crews</option></select>
+      </div>
+      <div class="table-wrap"><table class="table" id="jobsTable"></table></div>
+    </div>
+  </section>
+
+  <!-- CUSTOMERS -->
+  <section id="tab-customers" class="tab">
+    <div class="card">
+      <div class="card-head">
+        <h2>Customers</h2>
+        <div class="row gap">
+          <button class="btn" id="genRecurringBtn">🔁 Generate recurring jobs</button>
+          <button class="btn primary" id="addCustomerBtn">＋ New customer</button>
+        </div>
+      </div>
+      <input type="search" id="customerSearch" placeholder="Search name, address, phone…">
+      <div class="table-wrap"><table class="table" id="customersTable"></table></div>
+    </div>
+  </section>
+
+  <!-- DRIVER MODE -->
+  <section id="tab-driver" class="tab">
+    <div class="card">
+      <label>I am
+        <select id="driverCrew"></select>
+      </label>
+    </div>
+    <div id="driverView"></div>
+  </section>
+
+  <!-- SETTINGS -->
+  <section id="tab-settings" class="tab">
+    <div class="card">
+      <h2>Business</h2>
+      <form id="bizForm" class="form-grid">
+        <label>Business name<input name="name" required></label>
+        <label>Industry
+          <select name="industry">
+            <option>Landscaping</option><option>Pest Control</option><option>Delivery</option>
+            <option>Cleaning</option><option>Pool Service</option><option>HVAC / Plumbing</option><option>Other</option>
+          </select>
+        </label>
+        <label class="span2">Home base / depot address
+          <div class="row gap">
+            <input name="depotAddress" placeholder="123 Main St, City, ST">
+            <button type="button" class="btn" id="geoDepotBtn">📍 Locate</button>
+          </div>
+        </label>
+        <label>Depot latitude<input name="depotLat" type="number" step="any"></label>
+        <label>Depot longitude<input name="depotLng" type="number" step="any"></label>
+        <label>Day starts at<input name="startTime" type="time"></label>
+        <label>Avg driving speed (mph)<input name="avgSpeed" type="number" min="5" max="80"></label>
+        <label class="row-check span2"><input type="checkbox" name="returnToDepot"> Return to home base at end of route</label>
+        <div class="span2"><button class="btn primary">Save business</button></div>
+      </form>
+    </div>
+    <div class="card">
+      <div class="card-head"><h2>Crews / drivers</h2><button class="btn primary" id="addCrewBtn">＋ Add</button></div>
+      <div id="crewList"></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h2>Services &amp; prices</h2><button class="btn primary" id="addServiceBtn">＋ Add</button></div>
+      <div id="serviceList"></div>
+    </div>
+    <div class="card">
+      <h2>Data</h2>
+      <div class="row gap wrap">
+        <button class="btn" id="backupBtn">💾 Download backup</button>
+        <label class="btn">📂 Restore backup<input type="file" id="restoreInput" accept="application/json" hidden></label>
+        <button class="btn" id="sampleBtn">✨ Load sample data</button>
+        <button class="btn danger" id="resetBtn">🗑️ Erase everything</button>
+      </div>
+      <p class="hint">Data is saved on this device. Download a backup to move it to another phone or computer.</p>
+    </div>
+  </section>
+</main>
+
+<!-- Modal -->
+<dialog id="modal">
+  <form method="dialog" id="modalForm">
+    <h2 id="modalTitle"></h2>
+    <div id="modalBody" class="form-grid"></div>
+    <div class="modal-actions">
+      <button type="button" class="btn danger" id="modalDelete" hidden>Delete</button>
+      <span class="spacer"></span>
+      <button value="cancel" class="btn" formnovalidate>Cancel</button>
+      <button value="ok" class="btn primary" id="modalOk">Save</button>
+    </div>
+  </form>
+</dialog>
+
+<div id="toast" class="toast"></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="routing.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
