@@ -118,7 +118,7 @@ Mockup: `mockups/dashboard.html` (picture: `mockups/dashboard.png`).
 |---|---|---|
 | Website & app | **Next.js + TypeScript**, installable on phones (PWA) | One codebase for desktop and phone; App Store apps can come later |
 | Database, login, real-time | **Supabase** (Postgres) | Built-in logins, row-level security (keeps each company's data separate), real-time updates for chat and live counts |
-| Maps & addresses | **Mapbox** or **Google Maps Platform** | Address lookup, maps, drive times |
+| Maps & addresses | **Google Maps Platform** (web) + **Apple Maps** (iPhone app) | Maps, address lookup, drive times. Drivers navigate in Google Maps or Apple Maps, their choice |
 | Route optimization | **Google Route Optimization API** (or **VROOM**, self-hosted, free) | Handles many stops, many drivers, time windows and capacity |
 | AI | **Claude API** | Address and CSV cleanup, plain-English route instructions, explanations |
 | Payments | **Stripe Billing** | Subscriptions, trials, invoices |
@@ -200,7 +200,7 @@ phones, legal pages) realistically takes **3–6 weeks** of work after that. Eac
 
 | # | Phase | What you can do at the end |
 |---|---|---|
-| 1 | **Foundation** | Sign up a company, log in, invite employees, roles working |
+| 1 ✅ | **Foundation** (built: `web/`) | Sign up a company, log in, invite employees, roles working |
 | 2 | **Team, days off, schedule** | Weekly schedule, time-off requests, "who's working today" |
 | 3 | **Stops + AI route builder** | Upload stops, Build routes across today's drivers, plain-English changes, publish |
 | 4 | **Driver app + deliveries** | Drivers see their route, mark delivered or failed, live "18 of 32" counts |
@@ -227,7 +227,7 @@ phones, legal pages) realistically takes **3–6 weeks** of work after that. Eac
 
 ## 7. What we need from you
 
-1. **Accounts / keys** (free to start): Supabase, Stripe, Mapbox or Google Maps, Anthropic (Claude API)
+1. **Accounts / keys** (free to start): ~~Supabase~~ ✅, Stripe, Google Maps Platform, Anthropic (Claude API)
 2. **Product name & domain**: keep "RouteReady" or pick a new one?
 3. **First target customer**: delivery companies first (simplest: stops plus package counts), or landscaping and pest control (recurring visits)?
 4. **Price idea**: for example a set price per driver per month, with a 14-day free trial
