@@ -121,6 +121,40 @@ Dashboard numbers come straight from `stops`, `routes` and `time_entries`, group
 
 ---
 
+## 4b. Screens (what gets built)
+
+**Public website:** Home (marketing) · Pricing · Sign up (company and owner) · Log in · Forgot password · Accept invite
+
+**Manager app** (sidebar on desktop, bottom tabs on phone)
+| Screen | What's on it |
+|---|---|
+| Today | Live counts (assigned, delivered, failed), who's clocked in, who's off, each route's progress bar, alerts |
+| Routes | Pick a date → stops list + map → **Build routes** (with an AI instruction box) → drag between drivers → Publish |
+| Stops | Add, upload CSV or paste stops, with AI cleanup preview ("12 fixed, 2 need a look") |
+| Schedule | Week grid of employees × days, shifts, copy last week, time-off requests to approve |
+| Team | Employees, roles, vehicles, invite, deactivate |
+| Timesheets | Week per employee, edits with a reason, CSV export for payroll |
+| Chat | Channels and direct messages, automatic alerts |
+| Dashboard 🔒 | Today / 7d / 14d / 30d, KPI tiles, day-by-day chart, per-driver table |
+| Settings 🔒 | Company, home base, hours, services, billing (owner only) |
+
+**Driver app** (phone): Route (next stop, big buttons, "18/32") · Stop detail (navigate, call, photo, delivered or failed) ·
+Clock (in, out, break, this week's hours) · Schedule (my shifts, request time off) · Chat · Me
+
+## 4c. Tools & skills we use to build it well
+
+**In the repo (already set up):**
+- `CLAUDE.md`: project rules (stack, security rules, definition of done) that every session follows
+- `.claude/skills/routeready-design`: our design system, so every screen looks like one product
+- `.claude/skills/routeready-feature`: the step-by-step checklist for building any feature securely
+
+**Plugins to enable** (one click each, from the card in chat): frontend-design · Supabase · Stripe · Vercel ·
+Security Guidance · UI Design Review
+
+**Built-in skills used along the way:** `/code-review` and `/security-review` before merging ·
+`dataviz` for dashboard charts · `design:accessibility-review` · `design:ux-copy` for button and empty-state text ·
+`engineering:testing-strategy` · `marketing:*` skills later for the landing page and launch emails
+
 ## 5. Build phases
 
 "A couple of days" gets us a **working demo** (phases 1–4). Making it **sellable** (secure, billing, tested on real
