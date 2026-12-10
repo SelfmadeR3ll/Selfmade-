@@ -1,0 +1,10 @@
+{
+  "_note": "Candidates only. Nothing here is locked until the user listens and approves. Model: seed_audio, voice_type: preset.",
+  "dip":  { "candidates": [ {"name":"Benji","voice_id":"e6f9b893-51b1-51d3-afe9-9e0482cb7ac1"}, {"name":"Cody","voice_id":"1ffcdbb3-078b-5491-959d-359e3021e917"} ], "chosen": null, "direction": "warm, fast, upbeat pitcher; gets higher and smaller when the plan collapses" },
+  "ship": { "candidates": [ {"name":"Reid","voice_id":"66469f5a-10db-586a-bab1-72f6ee66ba69"}, {"name":"Holden","voice_id":"3c9d6053-6334-592c-8997-4e325286af3f"} ], "chosen": null, "direction": "flat, low, deadpan, tired; quiet when scared" },
+  "app_voice": { "candidates": [], "chosen": null, "direction": "calm, pleasant bank voice reading a sad balance" },
+  "fenwick": { "candidates": [], "chosen": null, "direction": "soft, hurt, polite" },
+  "big_carl": { "candidates": [], "chosen": null, "direction": "tiny gentle voice from a huge body" },
+  "brenda": { "candidates": [], "chosen": null, "direction": "bright, fast, over-friendly, slightly guilty" },
+  "gus": { "candidates": [], "chosen": null, "direction": "smooth, vague, mid-chew" }
+}
