@@ -33,6 +33,7 @@ Lock order: 1 Characters → 2 Format/length → 3 Ep. 1 outline → 4 Script �
 | L23 | Extras and Ladder Guy | Extras sheets in `assets/extras/`; Ladder Guy is a recurring background gag (paint-splattered overalls, always a ladder, never explained) | 2026-12-10 |
 | L24 | Episode format | **22-minute episodes**, one per 30-minute TV block (Adult Swim-style). Long-term target is Adult Swim; the user directed this on 2026-12-10, overriding the earlier YouTube-first, no-network-steering rule | 2026-12-10 |
 | L25 | Shorts | Vertical **Shorts** (9:16) for TikTok, YouTube Shorts, and Instagram Reels, cut from episode gags and made as standalone bits. Cadence and length: working, see W8 | 2026-12-10 |
+| L26 | Production method | **The show is made in Blender as 3D**, scripted with Python (run from Claude Code on the user's PC). Toon-shaded characters (flat colors, thick outlines, expressive 2D-style faces) built from the locked designs L19-L23; real sets, props, rigs, camera, and lighting built once and reused. Higgsfield is for voices and reference stills only; no AI video. Supersedes the 2D cut-out test. User directive 2026-12-10 | 2026-12-10 |
 
 ## Working (not locked)
 | # | Idea | Notes |

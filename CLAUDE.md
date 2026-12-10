@@ -29,7 +29,7 @@ Two adult best friends go to ridiculous lengths to get money for rent, drugs, fo
 - Adult content (language, drugs, money desperation) is fine and part of the show's voice. Keep it character-driven, not shock-for-shock's-sake.
 
 ## Visual direction (summary — details in `show-bible/visual-style.md`)
-Flat bright colors, simple shapes, thick black outlines, expressive faces, odd proportions. Easy to animate. Not realistic.
+Flat bright colors, simple shapes, thick black outlines, expressive faces, odd proportions. Not realistic. **Production is 3D in Blender (L26)**: toon-shaded, flat-color, thick-outline 3D that keeps the locked 2D character designs. Scripts live in `tools/blender/`.
 
 ## Where things live
 - `show-bible/decisions.md` — **source of truth** for locked vs. open decisions
