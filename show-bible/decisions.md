@@ -25,6 +25,7 @@ Lock order: 1 Characters → 2 Format/length → 3 Ep. 1 outline → 4 Script �
 | L15 | Origin | Option A: fired the same day from a phone job selling "premium air filters" (Dip for lying too well, Ship for refusing to), met on the bus home. Both were then evicted from their own apartments and moved into one run-down apartment together to make rent cheaper | 2026-12-10 |
 | L16 | Ship's ritual | Ship says "No." to every pitch, Dip waits, Ship says "How much." Break it in select episodes for payoff | 2026-12-10 |
 | L17 | Joke bank | **Sorry Savings**: the app opens with an apology; cheerful 4-note jingle cuts out one note early, then a calm voice reads the balance | 2026-12-10 |
+| L18 | Setting | The show takes place in **Dip City, Florida**, a fictional Vice City/Miami-style coastal city. Real-life city logic: believable geography, neighborhoods, businesses. Original names only. See `show-bible/dip-city.md` | 2026-12-10 |
 
 ## Working (not locked)
 | # | Idea | Notes |
@@ -42,4 +43,6 @@ Lock order: 1 Characters → 2 Format/length → 3 Ep. 1 outline → 4 Script �
 5. **YouTube format** — episode length, cadence, Shorts vs. long-form, cold open or not
 6. **Ep. 1 outline** → **script** → **production plan** (animation method, voices, tools, budget)
 
-| W5 | Model sheets | v1 rejected (off-model). v2 reference-matched generated (see `assets/characters/prompts.md`); awaiting user pick and a v3 fix pass |
+| W5 | Lead model sheets | v3 generated (Dip v3a is strong; Ship needs a fix pass: layout/expressions, no nose). Awaiting user approval; see `assets/characters/prompts.md` |
+| W6 | Supporting cast designs v1 | Fenwick, Carl, Brenda, Gus, Twig and Nuts sheets generated; see `show-bible/cast-designs.md`. Awaiting user approval |
+| W7 | Dip City settings v1 | Skyline, Flamingo Gardens exterior, apartment interior, Sorry Savings, Sawgrass Plaza in `assets/settings/`. Awaiting approval |

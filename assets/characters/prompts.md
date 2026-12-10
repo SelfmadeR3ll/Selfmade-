@@ -29,3 +29,10 @@ v1 (text-only) was rejected as off-model.
 - Dip: both close. B has bolder lines, closer to the reference. Shirt reads darker mustard than the reference's bright yellow; eyes smaller than reference.
 - Ship: A has no nose (correct) but a shorter head. B has the taller bean head but adds a nose (off-model). Both have thinner lines and smaller eyes than the reference.
 - Fixes for v3: brighter yellow (#FFDD1E), Ship explicitly no nose and longer head, bigger round eyes, thicker outlines, remove prop icons (lightbulb/star), dark pants and sneakers colors consistent.
+
+## Results v3 and cast v1 (2026-12-10)
+- dip-v3a.png (6c8252bc...), dip-v3b.png (7d8dfa85...): v3a reviewed, strong match to the reference (thick lines, bright yellow shirt, no props).
+- ship-v3a.png (b2fd1e06...): longest head, but layout broke (back view clipped, expression grid merged with views, noses appear on some side-facing expressions).
+- ship-v3b.png (09201186...): clean layout, no nose, but egg head not as long, and "NO"/"YES" text was drawn on the faces and a sweat drop was added.
+- fenwick-v1, carl-v1, brenda-v1, gus-v1, twig-and-nuts-v1: see `show-bible/cast-designs.md`.
+Settings: see `assets/settings/`.
