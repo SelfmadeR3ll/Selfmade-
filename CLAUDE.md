@@ -33,7 +33,7 @@ Flat bright colors, simple shapes, thick black outlines, expressive faces, odd p
 
 ## Where things live
 - `show-bible/decisions.md` — **source of truth** for locked vs. open decisions
-- `show-bible/characters.md` — characters, voices, history
+- `show-bible/characters.md` — character overview; `dip-and-ship.md` — full leads profiles; `world-and-cast.md` — supporting cast; `voice-and-sound.md` — voices and sound
 - `show-bible/visual-style.md` — look, palette, banner/profile safe-area rules
 - `show-bible/episode-ideas.md` — back-pocket hustles and episode seeds
 - `episodes/NNN-slug/` — outline, script, shot list, production notes per episode

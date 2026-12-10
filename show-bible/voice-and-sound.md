@@ -10,7 +10,10 @@
 - **Clean Guys:** calm, matching, a little too polite.
 - Delivery goal: natural, overlapping, deadpan. Not "cartoon voice" performances.
 
-## How to get the voices (OPEN decision, pick one)
+## How to get the voices: LOCKED (L11): all AI voices
+Open work: choose and test a distinct AI voice for each character; keep one saved voice per character for consistency across episodes. The options below are kept for reference only.
+
+## Voice options considered
 1. **You + friends record them** (free, authentic chemistry, good for the two leads). Recommended for Dip and Ship.
 2. **AI voices** for supporting/background roles (cheap, fast; the connected Higgsfield tool can create custom voices). Use judgment on quality and disclose per YouTube's policy where required.
 3. **Hire voice actors** per episode on a small budget once the show has an audience.
@@ -21,7 +24,7 @@
 - **Dip's pitch cue:** hopeful kazoo or ukulele loop that rises when his plan "works."
 - **Spiral cue:** the same loop going wrong, adding layers and tempo as the scheme escalates.
 - **Ship's deflate:** a tiny air-leak sigh when he gets dragged in.
-- **Bank app:** a bright notification chime followed by the sad balance voice-over ("four dollars and twelve cents").
+- **Bank app (LOCKED: no generic banking chime, L14):** a fictional, joke-named bank with its own silly jingle, followed by the sad balance voice-over ("four dollars and twelve cents"). Bank name options in `dip-and-ship.md`.
 - **Landlord note:** a paper-sticking sound.
 - **Title sting:** a bright, silly 3-second jingle that matches the multicolor lettering.
 - **Ambient:** thin room tone, fridge hum, distant traffic. Keep it flat, not realistic.

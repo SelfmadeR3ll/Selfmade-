@@ -16,7 +16,12 @@ Lock order: 1 Characters → 2 Format/length → 3 Ep. 1 outline → 4 Script �
 
 | L7 | Character names | Green friend = **Dip**. Lavender friend = **Ship**. Together they sound like "dipshit" | 2026-12-10 |
 | L8 | Running gag: the name joke | Every episode, the two introduce themselves ("I'm Dip." / "I'm Ship.") and the audience puts it together: dip-ship → "dipshit". Never explained by the show. Must land a *new* way each episode | 2026-12-10 |
-| L9 | Cast scope | The show needs a supporting cast, background characters, voices, and a sound identity (details WORKING below) | 2026-12-10 |
+| L9 | Cast scope | The show needs a supporting cast, background characters, voices, and a sound identity | 2026-12-10 |
+| L10 | Target style | Smiling Friends-style adult cartoon (tone/format inspiration only; original everything) | 2026-12-10 |
+| L11 | Voices | All voices are AI-generated | 2026-12-10 |
+| L12 | Main cast | Fenwick, Big Carl, Brenda, Gus, and the Clean Guys (Twig and Nuts) are main recurring characters. **Each has a specific job in every episode** (see `world-and-cast.md`) | 2026-12-10 |
+| L13 | Hidden needs | Dip chases proof he's not a loser. Ship can't afford to fail; his skepticism is fear | 2026-12-10 |
+| L14 | No real-bank sounds | No generic "banking chime" or real bank branding. The bank is a joke-named fictional bank with its own joke jingle | 2026-12-10 |
 
 ## Working (not locked)
 | W3 | Supporting cast | See `show-bible/world-and-cast.md` — proposed, awaiting approval |
@@ -28,8 +33,8 @@ Lock order: 1 Characters → 2 Format/length → 3 Ep. 1 outline → 4 Script �
 
 ## Open (next up, in order)
 1. ~~Character names~~ — done (L7)
-2. **Personalities, voices, history** — what each wants beneath the money (proposed: Dip needs proof he's not a loser; Ship has less cushion, so skepticism = fear), what each is bad at, speech patterns, how they met
-3. **Supporting cast / world** — approve or change `world-and-cast.md`
-3b. **Voice approach** — who performs the voices (see `voice-and-sound.md`)
+2. **Dip and Ship full profiles** — drafted in `show-bible/dip-and-ship.md`; awaiting approval of: origin story, the "No. / How much." ritual, joke bank name
+3. **AI voice casting** — pick specific voice sound for each character (after profiles lock)
+4. **Supporting cast profiles** — build Fenwick, Carl, Brenda, Gus, Clean Guys one by one (after Dip and Ship)
 4. **YouTube format** — episode length, cadence, Shorts vs. long-form, cold open or not
 5. **Ep. 1 outline** → **script** → **production plan** (animation method, voices, tools, budget)

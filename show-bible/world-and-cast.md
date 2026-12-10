@@ -26,6 +26,16 @@ Design rule: same flat, thick-outline style as Dip and Ship; one weird proportio
 | **The Clean Guys (Twig and Nuts)** | Rivals / mirror | A calm, successful duo with matching jackets who make money easily and politely. Dip hates them, Ship secretly respects them. Their names do **not** make a joke. |
 | **Customer of the week** | Episode-specific | The one-off person whose petty need drives the hustle. |
 
+## Every main character has a job in every episode (LOCKED, L12)
+If a character shows up without doing their job, cut them from that episode.
+| Character | Job each episode |
+|-----------|------------------|
+| Mr. Fenwick | The clock: delivers the rent pressure and a deadline (sticky note, knock, or overheard remark) |
+| Big Carl | The vehicle: supplies the ride, muscle, location, or the bad idea that makes the scheme bigger, then the snack at the end |
+| Brenda | The exit they refuse: the easy solution is offered or implied, and pride, shame, or her own secret blocks it |
+| Gus | The source: the hustle traces back to him and he is gone when it goes wrong |
+| The Clean Guys | The mirror: appear doing the same kind of thing the right way, forcing Dip and Ship to see themselves |
+
 ## Background characters
 - Simple shapes, one color each, drawn from a small reusable set so they cost nothing to animate.
 - **Recurring background bit:** one specific background character appears in every episode doing something unrelated and unexplained (e.g., always carrying a ladder). Audience starts looking for them.
