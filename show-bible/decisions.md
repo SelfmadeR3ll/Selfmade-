@@ -22,19 +22,24 @@ Lock order: 1 Characters → 2 Format/length → 3 Ep. 1 outline → 4 Script �
 | L12 | Main cast | Fenwick, Big Carl, Brenda, Gus, and the Clean Guys (Twig and Nuts) are main recurring characters. **Each has a specific job in every episode** (see `world-and-cast.md`) | 2026-12-10 |
 | L13 | Hidden needs | Dip chases proof he's not a loser. Ship can't afford to fail; his skepticism is fear | 2026-12-10 |
 | L14 | No real-bank sounds | No generic "banking chime" or real bank branding. The bank is a joke-named fictional bank with its own joke jingle | 2026-12-10 |
+| L15 | Origin | Option A: fired the same day from a phone job selling "premium air filters" (Dip for lying too well, Ship for refusing to), met on the bus home. Both were then evicted from their own apartments and moved into one run-down apartment together to make rent cheaper | 2026-12-10 |
+| L16 | Ship's ritual | Ship says "No." to every pitch, Dip waits, Ship says "How much." Break it in select episodes for payoff | 2026-12-10 |
+| L17 | Joke bank | **Sorry Savings**: the app opens with an apology; cheerful 4-note jingle cuts out one note early, then a calm voice reads the balance | 2026-12-10 |
 
 ## Working (not locked)
-| W3 | Supporting cast | See `show-bible/world-and-cast.md` — proposed, awaiting approval |
-| W4 | Voices and sound | See `show-bible/voice-and-sound.md` — proposed, awaiting approval |
 | # | Idea | Notes |
 |---|------|-------|
 | W1 | Ep. 1 "Rent's Due Tomorrow" | One scheme spirals; must show both personalities and chemistry fast. Needs to be made funnier, fresher, more relatable before locking |
 | W2 | Visual palette | Green: pale lime face, big grin, mustard-yellow shirt. Lavender: lavender face, orange shirt, tired/skeptical expression. Sky-blue backdrop in branding |
+| W3 | Supporting cast | See `show-bible/world-and-cast.md` — profiles locked in part (L12); details still being built |
+| W4 | Voices and sound | See `show-bible/voice-and-sound.md` — profiles locked in part (L12); details still being built |
 
 ## Open (next up, in order)
 1. ~~Character names~~ — done (L7)
-2. **Dip and Ship full profiles** — drafted in `show-bible/dip-and-ship.md`; awaiting approval of: origin story, the "No. / How much." ritual, joke bank name
+2. ~~Dip and Ship profiles~~ — locked (L15–L17). Next: **model sheets** (`assets/characters/`)
 3. **AI voice casting** — pick specific voice sound for each character (after profiles lock)
 4. **Supporting cast profiles** — build Fenwick, Carl, Brenda, Gus, Clean Guys one by one (after Dip and Ship)
-4. **YouTube format** — episode length, cadence, Shorts vs. long-form, cold open or not
-5. **Ep. 1 outline** → **script** → **production plan** (animation method, voices, tools, budget)
+5. **YouTube format** — episode length, cadence, Shorts vs. long-form, cold open or not
+6. **Ep. 1 outline** → **script** → **production plan** (animation method, voices, tools, budget)
+
+| W5 | Model sheets v1 | Generated 2 takes each of Dip and Ship (nano_banana_2_1, text-only). Awaiting user review; see `assets/characters/prompts.md` |

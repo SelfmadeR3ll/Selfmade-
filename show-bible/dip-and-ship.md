@@ -62,7 +62,7 @@ Names, roles, and hidden needs are LOCKED (L7, L13). Everything else here is **W
 - **B. Dentist waiting room.** Neither had insurance; each listed the other as an "emergency contact" and became one.
 - **C. Childhood neighbors.** Dip's family moved in next door and he's been pitching Ship ever since.
 
-**Who owes who:** Ship thinks Dip owes him roughly $3,000. Dip thinks Ship owes him "a lot of emotional capital." Neither is right.
+**Who owes who:** Ship thinks Dip owes him roughly $3,000. Dip thinks Ship owes him "a lot of emotional capital." Neither is right. They now share one run-down apartment after both were evicted (L15).
 **Unsaid thing:** each thinks he's the one holding the other back.
 **Rituals:** the "No. / How much." exchange; a shared handshake that's never been the same twice; splitting the last fry.
 **The flip:** in some episodes Ship commits harder than Dip and Dip is the one who panics.
