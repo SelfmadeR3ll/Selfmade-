@@ -36,3 +36,9 @@ v1 (text-only) was rejected as off-model.
 - ship-v3b.png (09201186...): clean layout, no nose, but egg head not as long, and "NO"/"YES" text was drawn on the faces and a sweat drop was added.
 - fenwick-v1, carl-v1, brenda-v1, gus-v1, twig-and-nuts-v1: see `show-bible/cast-designs.md`.
 Settings: see `assets/settings/`.
+
+## Results v5 and populated scenes (2026-12-10)
+- ship-v4a/v4b: failed (near-copies of broken v3a, which had been passed as a reference). Kept for the record.
+- ship-v5a.png (e5bce276...), ship-v5b.png (9dfe8e69...): fix pass using clean-layout v3b as reference. Both good: long bean head, no nose, clean layout, real mouths, no text on faces. v5b has the more usable expression set (skeptical, upset, surprised, happy). Candidate for final Ship.
+- Extras: pedestrians-v1, workers-v1, beach-and-night-v1 (16 each) in `assets/extras/`; ladder-guy-v1 in `assets/characters/`.
+- Populated scenes in `assets/settings/`: sawgrass-plaza-populated-v1 (good), sorry-savings-interior-v1 (good), sunburn-boardwalk-v1 (good; stray duplicate title text in the sky to remove).

@@ -43,6 +43,6 @@ Lock order: 1 Characters → 2 Format/length → 3 Ep. 1 outline → 4 Script �
 5. **YouTube format** — episode length, cadence, Shorts vs. long-form, cold open or not
 6. **Ep. 1 outline** → **script** → **production plan** (animation method, voices, tools, budget)
 
-| W5 | Lead model sheets | v3 generated (Dip v3a is strong; Ship needs a fix pass: layout/expressions, no nose). Awaiting user approval; see `assets/characters/prompts.md` |
+| W5 | Lead model sheets | v3 generated (Dip v3a is strong; Ship v5a/v5b fixed the layout, head length and nose; v5b recommended). Awaiting user approval; see `assets/characters/prompts.md` |
 | W6 | Supporting cast designs v1 | Fenwick, Carl, Brenda, Gus, Twig and Nuts sheets generated; see `show-bible/cast-designs.md`. Awaiting user approval |
 | W7 | Dip City settings v1 | Skyline, Flamingo Gardens exterior, apartment interior, Sorry Savings, Sawgrass Plaza in `assets/settings/`. Awaiting approval |

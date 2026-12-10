@@ -42,3 +42,9 @@ OCEAN | SUNBURN BEACH (strip) | BAY + Dip Causeway | THE STACK (downtown)
 - Keep the geography consistent: a character cannot cross the bay without the causeway.
 - Business and brand names are jokes with a straight face, never real companies.
 - Weather runs on a schedule: hot all day, big rain at 4 pm.
+
+## Extras and populated scenes (working)
+Every location is lived in: people walk, work, wait, and ignore the leads. Extras sheets (`assets/extras/`): pedestrians, workers (teller with sad-face pin, pawn owner, nail tech, pizza cook, cashier, guard, cop, mail carrier, bus driver, food truck cook, bartender, lifeguard, sweeper, valet, construction, mechanic), beach and night crowd.
+- **Ladder Guy** (`assets/characters/ladder-guy-v1.png`): expressionless man in paint-splattered overalls, always carrying a ladder, in the background of every episode, never explained. (Back-pocket recurring gag, working.)
+- Scene rule: at least one background worker per shot doing a real job (sweeping, restocking, arguing with a customer), and Sorry Savings staff all wear the sad-face pin.
+- Populated reference art: `assets/settings/sawgrass-plaza-populated-v1.png`, `sunburn-boardwalk-v1.png`, `sorry-savings-interior-v1.png`.
