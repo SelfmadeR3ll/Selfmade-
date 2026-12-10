@@ -42,4 +42,4 @@ Lock order: 1 Characters → 2 Format/length → 3 Ep. 1 outline → 4 Script �
 5. **YouTube format** — episode length, cadence, Shorts vs. long-form, cold open or not
 6. **Ep. 1 outline** → **script** → **production plan** (animation method, voices, tools, budget)
 
-| W5 | Model sheets v1 | Generated 2 takes each of Dip and Ship (nano_banana_2_1, text-only). Awaiting user review; see `assets/characters/prompts.md` |
+| W5 | Model sheets | v1 rejected (off-model). v2 reference-matched generated (see `assets/characters/prompts.md`); awaiting user pick and a v3 fix pass |

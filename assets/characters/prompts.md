@@ -18,3 +18,14 @@ Job IDs (view in Higgsfield library; session network blocks downloading the PNGs
 - Ship A: 05a5080b-0e38-44e0-a443-583cc8eeb814
 - Ship B: 14f2b692-ec32-4568-89d7-063a0b7b4f9a
 Not yet reviewed or approved. Next: review, pick winners, then refine using the banner as a style reference (needs upload.higgsfield.ai and the CDN host allowed).
+
+## Results v2 (reference-matched, 2026-12-10)
+Reference: the profile-picture art, uploaded to Higgsfield (media c55da8a9-3772-4c51-841d-44444732c4c6). Files saved in this folder.
+- dip-v2a.png (798e76f3...), dip-v2b.png (880c5fca...)
+- ship-v2a.png (e6f7423c...), ship-v2b.png (e6742864...)
+v1 (text-only) was rejected as off-model.
+
+### Review notes (assistant)
+- Dip: both close. B has bolder lines, closer to the reference. Shirt reads darker mustard than the reference's bright yellow; eyes smaller than reference.
+- Ship: A has no nose (correct) but a shorter head. B has the taller bean head but adds a nose (off-model). Both have thinner lines and smaller eyes than the reference.
+- Fixes for v3: brighter yellow (#FFDD1E), Ship explicitly no nose and longer head, bigger round eyes, thicker outlines, remove prop icons (lightbulb/star), dark pants and sneakers colors consistent.
