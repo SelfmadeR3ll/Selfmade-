@@ -7,7 +7,7 @@ This repo is the working home for the show: bible, decisions, scripts, and produ
 ## The goal (in order)
 1. Make the actual YouTube series. Start at the bottom, post episodes, learn from audience response.
 2. Improve the show from that response.
-3. Adult Swim-type interest is a long-term possibility only. **Do not steer toward pitch decks or network deals** unless the user asks.
+3. Adult Swim is the stated target (user direction, 2026-12-10): 22-minute episodes plus vertical Shorts for TikTok, YouTube Shorts, and Reels. Still don't build pitch decks or network deals unless the user asks.
 
 ## Core premise
 Two adult best friends go to ridiculous lengths to get money for rent, drugs, food, and fun with their friends. They're broke and chasing whatever cash problem is most urgent *today*. The show is about the friendship, the bad decisions, and the strange situations they create. It is **not** about getting rich; it's about covering the next thing.

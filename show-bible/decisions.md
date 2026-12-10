@@ -8,7 +8,7 @@ Lock order: 1 Characters → 2 Format/length → 3 Ep. 1 outline → 4 Script �
 | # | Decision | Detail | Date |
 |---|----------|--------|------|
 | L1 | Show title | Exactly `DIPSh*TS` (lowercase h) | 2026-12-10 |
-| L2 | Immediate goal | Make and post a YouTube series, build audience, iterate. No network pitching yet | 2026-12-10 |
+| L2 | Immediate goal | Make and post the series (22-min episodes + Shorts), build audience, iterate. Adult Swim is the target (see L24). No pitch decks until asked | 2026-12-10 |
 | L3 | Core premise | Two broke best friends hustle for urgent cash (rent, drugs, food, fun). Not about getting rich | 2026-12-10 |
 | L4 | Episode engine | Need money → hustle pitched → other gets dragged in → spirals → back together, still broke | 2026-12-10 |
 | L5 | Character roles | Green = confident hustle-pitcher. Lavender = skeptical, unimpressed, gets dragged in. (Roles only; names/personalities below are open) | 2026-12-10 |
@@ -31,6 +31,8 @@ Lock order: 1 Characters → 2 Format/length → 3 Ep. 1 outline → 4 Script �
 | L21 | Supporting cast designs | Fenwick, Big Carl, Brenda, Gus, Twig & Nuts as in `show-bible/cast-designs.md`. Fixes still to apply: Carl smaller head and no lightbulb; Twig & Nuts cleaner layout | 2026-12-10 |
 | L22 | Dip City settings | Skyline, Flamingo Gardens, apartment, Sorry Savings (exterior and interior), Sawgrass Plaza, Sunburn boardwalk in `assets/settings/`. Fixes to apply: unique door numbers on the apartment exterior, skyline sign text, remove stray duplicate title text on the boardwalk | 2026-12-10 |
 | L23 | Extras and Ladder Guy | Extras sheets in `assets/extras/`; Ladder Guy is a recurring background gag (paint-splattered overalls, always a ladder, never explained) | 2026-12-10 |
+| L24 | Episode format | **22-minute episodes**, one per 30-minute TV block (Adult Swim-style). Long-term target is Adult Swim; the user directed this on 2026-12-10, overriding the earlier YouTube-first, no-network-steering rule | 2026-12-10 |
+| L25 | Shorts | Vertical **Shorts** (9:16) for TikTok, YouTube Shorts, and Instagram Reels, cut from episode gags and made as standalone bits. Cadence and length: working, see W8 | 2026-12-10 |
 
 ## Working (not locked)
 | # | Idea | Notes |
@@ -39,11 +41,12 @@ Lock order: 1 Characters → 2 Format/length → 3 Ep. 1 outline → 4 Script �
 | W2 | Visual palette | Green: pale lime face, big grin, mustard-yellow shirt. Lavender: lavender face, orange shirt, tired/skeptical expression. Sky-blue backdrop in branding |
 | W3 | Supporting cast | See `show-bible/world-and-cast.md` — profiles locked in part (L12); details still being built |
 | W4 | Voices and sound | See `show-bible/voice-and-sound.md` — profiles locked in part (L12); details still being built |
+| W8 | Shorts plan | Proposed: 30-60 sec, 9:16, 2-3 per week; types: name-gag intros, Sorry Savings bits, pitch/No/How-much clips, Ladder Guy cameos. Needs confirmation |
 
 ## Open (next up, in order)
 1. ~~Character names~~ — done (L7)
 2. ~~Dip and Ship profiles~~ — locked (L15–L17). Next: **model sheets** (`assets/characters/`)
 3. **AI voice casting** — pick specific voice sound for each character (after profiles lock)
 4. **Supporting cast profiles** — build Fenwick, Carl, Brenda, Gus, Clean Guys one by one (after Dip and Ship)
-5. **YouTube format (in progress)** — episode length, cadence, Shorts vs. long-form, cold open or not
+5. ~~Format~~ — locked (L24, L25). Remaining: Shorts cadence (W8), cold open or not
 6. **Ep. 1 outline** → **script** → **production plan** (animation method, voices, tools, budget)
