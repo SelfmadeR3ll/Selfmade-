@@ -26,6 +26,11 @@ Lock order: 1 Characters → 2 Format/length → 3 Ep. 1 outline → 4 Script �
 | L16 | Ship's ritual | Ship says "No." to every pitch, Dip waits, Ship says "How much." Break it in select episodes for payoff | 2026-12-10 |
 | L17 | Joke bank | **Sorry Savings**: the app opens with an apology; cheerful 4-note jingle cuts out one note early, then a calm voice reads the balance | 2026-12-10 |
 | L18 | Setting | The show takes place in **Dip City, Florida**, a fictional Vice City/Miami-style coastal city. Real-life city logic: believable geography, neighborhoods, businesses. Original names only. See `show-bible/dip-city.md` | 2026-12-10 |
+| L19 | Dip model sheet | `assets/characters/dip-v3a.png` is the final Dip design | 2026-12-10 |
+| L20 | Ship model sheet | `assets/characters/ship-v5b.png` is the final Ship design (long bean head, no nose, orange shirt, navy pants) | 2026-12-10 |
+| L21 | Supporting cast designs | Fenwick, Big Carl, Brenda, Gus, Twig & Nuts as in `show-bible/cast-designs.md`. Fixes still to apply: Carl smaller head and no lightbulb; Twig & Nuts cleaner layout | 2026-12-10 |
+| L22 | Dip City settings | Skyline, Flamingo Gardens, apartment, Sorry Savings (exterior and interior), Sawgrass Plaza, Sunburn boardwalk in `assets/settings/`. Fixes to apply: unique door numbers on the apartment exterior, skyline sign text, remove stray duplicate title text on the boardwalk | 2026-12-10 |
+| L23 | Extras and Ladder Guy | Extras sheets in `assets/extras/`; Ladder Guy is a recurring background gag (paint-splattered overalls, always a ladder, never explained) | 2026-12-10 |
 
 ## Working (not locked)
 | # | Idea | Notes |
@@ -40,9 +45,5 @@ Lock order: 1 Characters → 2 Format/length → 3 Ep. 1 outline → 4 Script �
 2. ~~Dip and Ship profiles~~ — locked (L15–L17). Next: **model sheets** (`assets/characters/`)
 3. **AI voice casting** — pick specific voice sound for each character (after profiles lock)
 4. **Supporting cast profiles** — build Fenwick, Carl, Brenda, Gus, Clean Guys one by one (after Dip and Ship)
-5. **YouTube format** — episode length, cadence, Shorts vs. long-form, cold open or not
+5. **YouTube format (in progress)** — episode length, cadence, Shorts vs. long-form, cold open or not
 6. **Ep. 1 outline** → **script** → **production plan** (animation method, voices, tools, budget)
-
-| W5 | Lead model sheets | v3 generated (Dip v3a is strong; Ship v5a/v5b fixed the layout, head length and nose; v5b recommended). Awaiting user approval; see `assets/characters/prompts.md` |
-| W6 | Supporting cast designs v1 | Fenwick, Carl, Brenda, Gus, Twig and Nuts sheets generated; see `show-bible/cast-designs.md`. Awaiting user approval |
-| W7 | Dip City settings v1 | Skyline, Flamingo Gardens exterior, apartment interior, Sorry Savings, Sawgrass Plaza in `assets/settings/`. Awaiting approval |
