@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video Editor & Motion Designer — Portfolio</title>
+<meta name="claude:search" content="A dark, editorial portfolio for a freelance video editor and motion designer. It shows one data-driven video template rendered into store-level variants and three aspect ratios, with autoplaying clips, a workflow section and tool list. Also known as a showreel site or creative portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#0e0e10;--panel:#17171a;--line:#2a2a30;--text:#f4f1ec;--mute:#9a9aa3;--accent:#ff6b35;--accent2:#f7c548}
+  *{box-sizing:border-box;margin:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+  nav{position:sticky;top:0;z-index:5;background:#0e0e10e6;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;justify-content:space-between;align-items:center;height:56px;font-size:14px}
+  nav b{font-weight:800;letter-spacing:.02em}
+  nav div a{margin-left:20px;color:var(--mute);text-decoration:none}
+  nav div a:hover{color:var(--text)}
+  .hero{padding:84px 0 56px}
+  .eyebrow{color:var(--accent);font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+  h1{font-size:clamp(40px,8vw,88px);line-height:.98;font-weight:900;letter-spacing:-.03em;margin:16px 0 22px}
+  h1 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lede{max-width:640px;color:var(--mute);font-size:18px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+  .chip{border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:13px;color:var(--mute)}
+  section{padding:56px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(26px,4vw,40px);font-weight:900;letter-spacing:-.02em;margin-bottom:10px}
+  .sub{color:var(--mute);max-width:660px;margin-bottom:30px}
+  /* pipeline */
+  .pipe{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:12px;align-items:stretch;margin-bottom:8px}
+  .node{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+  .node small{color:var(--accent);font-weight:800;letter-spacing:.1em;font-size:11px}
+  .node h3{font-size:18px;margin:6px 0}
+  .node p{color:var(--mute);font-size:14px}
+  .arrow{align-self:center;color:var(--accent);font-size:26px}
+  @media(max-width:760px){.pipe{grid-template-columns:1fr}.arrow{transform:rotate(90deg);justify-self:center}}
+  /* video grids */
+  .grid916{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
+  figure{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  video{display:block;width:100%;height:auto;background:#000}
+  figcaption{padding:12px 14px;font-size:13px;color:var(--mute);display:flex;justify-content:space-between;gap:8px}
+  figcaption b{color:var(--text)}
+  .formats{display:grid;grid-template-columns:1fr 1fr 1.6fr;gap:18px;align-items:end}
+  @media(max-width:760px){.formats{grid-template-columns:1fr}}
+  .tag{display:inline-block;background:#ff6b3522;color:var(--accent2);border-radius:6px;font-size:11px;font-weight:800;letter-spacing:.08em;padding:3px 8px;text-transform:uppercase;margin-bottom:14px}
+  /* workflow */
+  .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+  .cols .node h3{font-size:17px}
+  ul.plain{list-style:none;padding:0;margin-top:8px}
+  ul.plain li{color:var(--mute);font-size:14px;padding:5px 0;border-bottom:1px dashed var(--line)}
+  ul.plain li:last-child{border:0}
+  .placeholder{border:1px dashed #555;border-radius:14px;padding:26px;text-align:center;color:var(--mute);font-size:14px;min-height:150px;display:flex;align-items:center;justify-content:center}
+  .contact{font-size:clamp(22px,4vw,34px);font-weight:900}
+  footer{padding:30px 0 50px;color:var(--mute);font-size:13px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b id="nm">YOUR NAME</b><div><a href="#systems">Systems</a><a href="#formats">Formats</a><a href="#workflow">Workflow</a><a href="#work">Work</a><a href="#contact">Contact</a></div></div></nav>
+
+<header class="hero"><div class="wrap">
+  <div class="eyebrow">Freelance · Remote · PST hours</div>
+  <h1>Video that scales<br>without <span>losing its soul.</span></h1>
+  <p class="lede">Video editor and motion designer building campaign templates that turn into dozens of on-brand, store-level and multi-format deliverables — fast, consistent, and with AI used as a tool, not a shortcut.</p>
+  <div class="chips"><span class="chip">Templates & frameworks</span><span class="chip">Localization & variants</span><span class="chip">Retail / CPG campaigns</span><span class="chip">AI-assisted workflow</span><span class="chip">Social-first formats</span></div>
+</div></header>
+
+<section id="systems"><div class="wrap">
+  <span class="tag">Spec work · fictional brand</span>
+  <h2>One template. Four stores. Zero rebuilds.</h2>
+  <p class="sub">A concept campaign for “Sunday Citrus”, a made-up sparkling water. The edit is built once as a template; store name, offer and colorway come from a table. Change a row, re-render, done — version control and brand consistency by construction.</p>
+  <div class="pipe">
+    <div class="node"><small>01 · BUILD</small><h3>Master template</h3><p>Hook → product → local CTA. Timing, motion and type locked once.</p></div>
+    <div class="arrow">→</div>
+    <div class="node"><small>02 · DATA</small><h3>Variants table</h3><p>Store, offer, colorway per row. New location = new row.</p></div>
+    <div class="arrow">→</div>
+    <div class="node"><small>03 · OUTPUT</small><h3>Batch render</h3><p>Every store × every format, named consistently for hand-off.</p></div>
+  </div>
+  <br>
+  <div class="grid916">
+    <figure><video src="videos/sunday-citrus_silverlake_9x16.mp4" poster="videos/sunday-citrus_silverlake_9x16.jpg" autoplay muted loop playsinline></video><figcaption><b>Silver Lake</b><span>2 for $5</span></figcaption></figure>
+    <figure><video src="videos/sunday-citrus_pasadena_9x16.mp4" poster="videos/sunday-citrus_pasadena_9x16.jpg" autoplay muted loop playsinline></video><figcaption><b>Pasadena</b><span>Buy 1 get 1</span></figcaption></figure>
+    <figure><video src="videos/sunday-citrus_santamonica_9x16.mp4" poster="videos/sunday-citrus_santamonica_9x16.jpg" autoplay muted loop playsinline></video><figcaption><b>Santa Monica</b><span>$1 off</span></figcaption></figure>
+    <figure><video src="videos/sunday-citrus_longbeach_9x16.mp4" poster="videos/sunday-citrus_longbeach_9x16.jpg" autoplay muted loop playsinline></video><figcaption><b>Long Beach</b><span>Free tasting</span></figcaption></figure>
+  </div>
+</div></section>
+
+<section id="formats"><div class="wrap">
+  <h2>Same story, every placement.</h2>
+  <p class="sub">The Silver Lake edit re-flowed for Stories/Reels, feed, and web/CTV — type scales proportionally so nothing gets cropped or cramped.</p>
+  <div class="formats">
+    <figure><video src="videos/sunday-citrus_silverlake_9x16.mp4" poster="videos/sunday-citrus_silverlake_9x16.jpg" autoplay muted loop playsinline></video><figcaption><b>9:16</b><span>Stories · Reels · TikTok</span></figcaption></figure>
+    <figure><video src="videos/sunday-citrus_silverlake_1x1.mp4" poster="videos/sunday-citrus_silverlake_1x1.jpg" autoplay muted loop playsinline></video><figcaption><b>1:1</b><span>Feed</span></figcaption></figure>
+    <figure><video src="videos/sunday-citrus_silverlake_16x9.mp4" poster="videos/sunday-citrus_silverlake_16x9.jpg" autoplay muted loop playsinline></video><figcaption><b>16:9</b><span>Web · YouTube · CTV</span></figcaption></figure>
+  </div>
+</div></section>
+
+<section id="workflow"><div class="wrap">
+  <h2>How I work</h2>
+  <p class="sub">Agency pace means fewer one-offs and more systems.</p>
+  <div class="cols">
+    <div class="node"><small>CRAFT</small><h3>Edit & motion</h3><ul class="plain"><li>Premiere Pro — editing, versioning</li><li>After Effects — motion graphics, templates</li><li>Photoshop — key art, comps</li><li>Blender — 3D elements</li></ul></div>
+    <div class="node"><small>SCALE</small><h3>Automation</h3><ul class="plain"><li>Data-driven templates (this page’s clips)</li><li>FFmpeg batch rendering & delivery specs</li><li>Consistent naming and version control</li></ul></div>
+    <div class="node"><small>AI, WITH TASTE</small><h3>AI where it helps</h3><ul class="plain"><li>Concepting and mood boards</li><li>B-roll and plate generation</li><li>Speed-ups on repetitive tasks</li><li>Human art direction on every frame</li></ul></div>
+  </div>
+</div></section>
+
+<section id="work"><div class="wrap">
+  <h2>Selected client & agency work</h2>
+  <p class="sub">Replace these with real projects before applying.</p>
+  <div class="cols">
+    <div class="placeholder">Project 1 — add reel or link</div>
+    <div class="placeholder">Project 2 — add reel or link</div>
+    <div class="placeholder">Project 3 — add reel or link</div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <h2>Let’s make something that scales.</h2>
+  <p class="contact" id="em">your@email.com</p>
+  <p class="sub" style="margin-top:8px">Los Angeles · Remote · Available PST hours</p>
+</div></section>
+
+<footer><div class="wrap">Sunday Citrus is a fictional brand created for portfolio demonstration. Spec work, not client work.</div></footer>
+</body>
+</html>
