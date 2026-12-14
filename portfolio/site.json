@@ -1,0 +1,19 @@
+{
+  "name": "YOUR NAME",
+  "email": "your@email.com",
+  "location": "Los Angeles · Remote · Available PST hours",
+  "links": [
+    {"label": "Instagram", "url": ""},
+    {"label": "Vimeo / YouTube", "url": ""},
+    {"label": "LinkedIn", "url": ""}
+  ],
+  "projects": [
+    {
+      "title": "Project title",
+      "role": "Your role (editor, motion designer, AI video artist)",
+      "desc": "One or two sentences: the brief, what you made, the result.",
+      "video": "",
+      "url": ""
+    }
+  ]
+}
