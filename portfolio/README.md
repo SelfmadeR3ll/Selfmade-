@@ -1,7 +1,15 @@
 # Portfolio
 
-- Edit `site.json` (name, email, links, projects) — the page fills itself in.
-- Put your videos in `videos/` and point `projects[].video` at them.
-- Preview: `python3 -m http.server 8000` then open http://localhost:8000
-- Regenerate the template demo clips: `python3 tools/render.py` (needs ffmpeg).
-- The Sunday Citrus clips are fictional spec work; keep them labeled as such.
+Static site: `index.html` + `style.css` + `app.js`. All content lives in **`site.json`**.
+
+## Edit
+- Fill every `[BRACKETED]` placeholder in `site.json` (they show highlighted on the page).
+- Videos/images go in `videos/` (or `images/`); point `media.video` / `reel.video` / `media.images` at them.
+- Link-outs (YouTube etc.) in `media.video` show a "Watch" button; MP4 paths play inline.
+- Delete an object in `experience` or `projects` to remove it. Case-study pages are generated from `projects[].case`.
+
+## Preview
+`python3 -m http.server 8000` then open http://localhost:8000 (must be served, not opened as a file).
+
+## Demo clips
+`python3 tools/render.py` re-renders the fictional "Sunday Citrus" template demo (needs ffmpeg).

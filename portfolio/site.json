@@ -1,19 +1,252 @@
 {
-  "name": "YOUR NAME",
-  "email": "your@email.com",
-  "location": "Los Angeles · Remote · Available PST hours",
-  "links": [
-    {"label": "Instagram", "url": ""},
-    {"label": "Vimeo / YouTube", "url": ""},
-    {"label": "LinkedIn", "url": ""}
+  "_howto": "Edit this file only. Anything in [BRACKETS] is a placeholder shown in highlighted text on the page. Empty url/video strings show a placeholder box. Delete any object in experience/projects to remove it from the site.",
+  "name": "Larell “Rell” Williams-Booker",
+  "short": "Rell",
+  "role": "AI-assisted video creator & creative producer",
+  "location": "San Diego, California | Available for Pacific Time hours",
+  "email": "[ADD EMAIL]",
+  "resume": "",
+  "resumeLabel": "[ADD RESUME FILE]",
+  "socials": [
+    {"label": "YouTube", "url": "", "ph": "[ADD CHANNEL LINKS]"},
+    {"label": "Instagram / TikTok", "url": "", "ph": "[ADD SOCIAL LINKS]"}
+  ],
+  "hero": {
+    "headline": "Ideas into visuals.<br>Visuals into <span>content people finish.</span>",
+    "lede": "I develop ideas into visual concepts, use AI-assisted tools to explore and refine creative directions, and build consistent content and brand experiences across digital platforms."
+  },
+  "reel": {
+    "video": "",
+    "poster": "",
+    "label": "[ADD REEL VIDEO]",
+    "caption": "Reel coming soon. This slot takes an MP4 in the videos folder or a link to a hosted reel."
+  },
+  "about": [
+    "I’m an independent creator and entrepreneur based in San Diego. I build things on my own: two YouTube Shorts channels, a streetwear brand, and an online resale business.",
+    "What ties them together is the same loop each time: start with a rough idea, turn it into a clear brief, use AI-assisted tools to explore options, then keep refining until the result matches the identity I’m after.",
+    "I’m looking for a remote creative role where I can keep learning production workflows and apply them with good judgment. I learn tools quickly, I’m honest about what I’ve used and what I haven’t, and I finish what I start."
+  ],
+  "fit": [
+    {"need": "AI-assisted video from concept to polished output", "bring": "I write briefs and prompts, review results, and iterate on composition, color and consistency for my own channels and brand."},
+    {"need": "Visual storytelling and consistent character or brand presentation", "bring": "Recurring two-character format for Finance Bros, a recognizable format for What If Files, and a defined visual identity for Selfmade Club US."},
+    {"need": "Short-form and social content", "bring": "Hooks, titles, thumbnail directions and content plans for YouTube Shorts, plus social content and paid social tests for the brand."},
+    {"need": "Organized workflows and following project requirements", "bring": "Independent commerce means checklists by necessity: research, listing, photos, buyer messages, packing, labels, shipping."},
+    {"need": "Learning tools and applying them thoughtfully", "bring": "I keep adding creator and AI tools to my process and use what I learn on the next project."},
+    {"need": "Video formats, aspect ratios and platform needs", "bring": "I package the same idea for vertical Shorts, thumbnails, product pages and marketplace listings."}
   ],
   "projects": [
     {
-      "title": "Project title",
-      "role": "Your role (editor, motion designer, AI video artist)",
-      "desc": "One or two sentences: the brief, what you made, the result.",
-      "video": "",
-      "url": ""
+      "id": "finance-bros",
+      "title": "Finance Bros",
+      "tag": "YouTube Shorts · Independent creator project",
+      "summary": "Character-led short-form content about money, business and finance, built on a recurring two-character format.",
+      "media": {"video": "", "label": "[ADD VIDEO LINK]", "images": []},
+      "case": {
+        "overview": "A YouTube Shorts channel concept where two recurring characters explain money, business and financial topics. The format is the product: viewers should recognize it in the first second.",
+        "did": [
+          "Developed the channel concept and the two recurring characters",
+          "Wrote video ideas, hooks and titles",
+          "Planned thumbnail directions and a repeatable content structure",
+          "Thought through consistency, audience retention and swipe-away rate"
+        ],
+        "process": ["Concept and character brief", "AI-assisted character sheets and visual refinement", "Hook, title and thumbnail planning", "Short-form content plan"],
+        "learned": "[ADD WHAT YOU LEARNED OR RESULTS YOU CAN STATE ACCURATELY]"
+      }
+    },
+    {
+      "id": "what-if-files",
+      "title": "What If Files",
+      "tag": "YouTube Shorts · Independent creator project",
+      "summary": "A hypothetical, curiosity-driven storytelling channel with its own short-form packaging.",
+      "media": {"video": "", "label": "[ADD VIDEO LINK]", "images": []},
+      "case": {
+        "overview": "A Shorts channel that explores “what if” scenarios and curiosity-driven stories. The goal is a hook that earns the first few seconds and a format that stays recognizable from video to video.",
+        "did": [
+          "Developed the channel concept and story format",
+          "Wrote hypothetical story ideas, hooks and titles",
+          "Planned thumbnail and packaging directions",
+          "Built content plans for steady short-form output"
+        ],
+        "process": ["Concept and format", "Story and hook writing", "Packaging: title and thumbnail direction", "Content plan"],
+        "learned": "[ADD WHAT YOU LEARNED OR RESULTS YOU CAN STATE ACCURATELY]"
+      }
+    },
+    {
+      "id": "selfmade-club-us",
+      "title": "Selfmade Club US",
+      "tag": "Streetwear brand · Founder-led creative work",
+      "summary": "An independent streetwear brand: identity, product concepts, mockups and campaign direction, founded and run by me.",
+      "media": {"video": "", "label": "[ADD IMAGES OR VIDEO]", "images": []},
+      "case": {
+        "overview": "Selfmade Club US is my independent apparel brand. I handle the creative direction and the business side: what the brand looks like, what it sells, and how it’s presented online.",
+        "did": [
+          "Developed apparel concepts: tees, hoodies, pants and women’s sets",
+          "Built the brand identity, product names and visual direction",
+          "Made product mockups with AI-assisted tools and wrote manufacturer briefs",
+          "Planned pricing, inventory and promotions",
+          "Created Shopify content and social media marketing",
+          "Ran paid social advertising tests and learned from the results"
+        ],
+        "process": ["Brand and product concept", "AI-assisted mockups and campaign imagery", "Manufacturer brief", "Shopify listing and social content", "Paid social test and review"],
+        "learned": "[ADD WHAT THE AD TESTS TAUGHT YOU. ONLY STATE NUMBERS YOU CAN BACK UP]"
+      }
+    },
+    {
+      "id": "reselling-content",
+      "title": "Reselling Content",
+      "tag": "Depop · eBay · Facebook Marketplace · Independent commerce",
+      "summary": "Listings, product photos, packing videos and the day-to-day operations of an independent resale business.",
+      "media": {"video": "", "label": "[ADD PACKING VIDEO OR LISTING SCREENSHOTS]", "images": []},
+      "case": {
+        "overview": "I source and resell apparel on Depop, eBay and Facebook Marketplace. It’s independent commerce, not a formal employer role, and it’s where I practice presenting a product clearly and handling every step from listing to shipping.",
+        "did": [
+          "Researched comparable prices",
+          "Wrote listings and photographed products",
+          "Answered buyer messages",
+          "Packed orders, printed shipping labels and shipped sales",
+          "Made packing and shipping content",
+          "Used offers and bundle promotions"
+        ],
+        "process": ["Source and price research", "Photos and listing copy", "Buyer communication", "Pack and ship", "Content from the process"],
+        "learned": "[ADD ANYTHING YOU WANT TO HIGHLIGHT]"
+      }
+    },
+    {
+      "id": "template-demo",
+      "title": "Template Demo (fictional brand)",
+      "tag": "Experiment · Built in the terminal with Claude Code",
+      "summary": "A small test of one video template rendered into several store versions and aspect ratios. Fictional brand, not client work.",
+      "media": {"video": "videos/sunday-citrus_silverlake_9x16.mp4", "poster": "videos/sunday-citrus_silverlake_9x16.jpg", "label": "", "images": []},
+      "gallery": [
+        {"video": "videos/sunday-citrus_silverlake_9x16.mp4", "poster": "videos/sunday-citrus_silverlake_9x16.jpg", "cap": "9:16 · Silver Lake"},
+        {"video": "videos/sunday-citrus_pasadena_9x16.mp4", "poster": "videos/sunday-citrus_pasadena_9x16.jpg", "cap": "9:16 · Pasadena"},
+        {"video": "videos/sunday-citrus_santamonica_9x16.mp4", "poster": "videos/sunday-citrus_santamonica_9x16.jpg", "cap": "9:16 · Santa Monica"},
+        {"video": "videos/sunday-citrus_longbeach_9x16.mp4", "poster": "videos/sunday-citrus_longbeach_9x16.jpg", "cap": "9:16 · Long Beach"},
+        {"video": "videos/sunday-citrus_silverlake_1x1.mp4", "poster": "videos/sunday-citrus_silverlake_1x1.jpg", "cap": "1:1 · Feed"},
+        {"video": "videos/sunday-citrus_silverlake_16x9.mp4", "poster": "videos/sunday-citrus_silverlake_16x9.jpg", "cap": "16:9 · Web"}
+      ],
+      "case": {
+        "overview": "“Sunday Citrus” is a made-up sparkling water. I used it to test a workflow: build one video template, feed it a table of store names and offers, and render every version and format from a script.",
+        "did": [
+          "Described the template and the variants to Claude Code in plain language",
+          "Ran the script in the terminal to batch-render six videos with FFmpeg",
+          "Checked frames, fixed text that crowded the edges, and re-rendered",
+          "Rendered vertical, square and horizontal versions from the same data"
+        ],
+        "process": ["Describe the template", "Generate the script", "Render in the terminal", "Review frames", "Adjust and re-render"],
+        "learned": "A repeatable pipeline makes variants cheap. It is a plain animated-text template, a workflow demo rather than a finished ad."
+      }
     }
-  ]
+  ],
+  "experience": [
+    {
+      "kind": "creator",
+      "org": "Finance Bros and What If Files",
+      "title": "Independent Creator",
+      "dates": "[ADD DATES]",
+      "place": "YouTube Shorts · Self-directed",
+      "bullets": [
+        "Developing two YouTube Shorts channels: Finance Bros (money and business, recurring two-character format) and What If Files (hypothetical, curiosity-driven stories)",
+        "Develop channel concepts, recurring characters, video ideas, hooks, titles, thumbnails and short-form content plans",
+        "Focus on consistency, audience retention and swipe-away rate, and on keeping a recognizable format"
+      ]
+    },
+    {
+      "kind": "creator",
+      "org": "Selfmade Club US",
+      "title": "Founder / Creative Lead",
+      "dates": "[ADD DATES]",
+      "place": "Independent streetwear brand",
+      "bullets": [
+        "Develop apparel concepts, brand identity, product names, visual direction, product mockups and manufacturer briefs",
+        "Product concepts include tees, hoodies, pants and women’s sets",
+        "Plan pricing, inventory and promotions; create Shopify content and social media marketing",
+        "Run paid social advertising tests and learn from the results"
+      ]
+    },
+    {
+      "kind": "creator",
+      "org": "Depop, eBay and Facebook Marketplace",
+      "title": "Independent Reseller",
+      "dates": "[ADD DATES]",
+      "place": "Independent commerce",
+      "bullets": [
+        "Source and list apparel for resale: research comparable prices, write listings, photograph products",
+        "Respond to buyers, pack orders, print shipping labels and ship sales",
+        "Create packing and shipping content; use offers and bundle promotions"
+      ]
+    },
+    {
+      "kind": "work",
+      "org": "[ADD EMPLOYER]",
+      "title": "Security Officer [ADD JOB TITLE]",
+      "dates": "[ADD DATES]",
+      "place": "[ADD LOCATION]",
+      "bullets": ["Worked long shifts in security.", "[ADD DUTIES]"]
+    },
+    {
+      "kind": "work",
+      "org": "Chipotle",
+      "title": "Team Member [CONFIRM TITLE]",
+      "dates": "[ADD DATES]",
+      "place": "[ADD LOCATION]",
+      "bullets": ["[ADD DUTIES]"]
+    },
+    {
+      "kind": "work",
+      "org": "Mankind Dispensary",
+      "title": "[ADD JOB TITLE]",
+      "dates": "[ADD DATES]",
+      "place": "[ADD LOCATION]",
+      "bullets": ["[ADD RESPONSIBILITIES]"]
+    },
+    {
+      "kind": "work",
+      "org": "[ADD EMPLOYER]",
+      "title": "Landscaping [ADD JOB TITLE]",
+      "dates": "[ADD DATES] (short-term)",
+      "place": "[ADD LOCATION]",
+      "bullets": ["[ADD DUTIES]"]
+    },
+    {
+      "kind": "additional",
+      "org": "Amazon Flex and DoorDash",
+      "title": "Delivery",
+      "dates": "[ADD DATES]",
+      "place": "[CONFIRM ARRANGEMENT]",
+      "bullets": ["Delivery experience. Confirm the exact arrangement and dates before applying."]
+    }
+  ],
+  "skills": [
+    {"t": "AI-assisted concept development", "d": "Turning rough ideas, references and goals into clear creative briefs and visual directions."},
+    {"t": "Prompt writing and refinement", "d": "Giving specific instructions, reviewing results and iterating on composition, color, placement, styling and consistency."},
+    {"t": "Visual asset development", "d": "Creating and refining character sheets, channel banners, thumbnails, apparel concepts, product mockups, logos and campaign imagery with AI-assisted tools."},
+    {"t": "Creative direction", "d": "Keeping visuals aligned with a brand or channel identity and giving precise feedback when a result needs adjusting."},
+    {"t": "Short-form content planning", "d": "Video concepts, hooks, titles, thumbnail directions, recurring formats and content ideas for YouTube."},
+    {"t": "Creator workflow and packaging", "d": "Using creator tools in my process and applying what I learn about packaging, trends and audience retention."},
+    {"t": "Brand building and e-commerce", "d": "Developing Selfmade Club US, planning apparel and promotions, managing Shopify content and selling through online marketplaces."},
+    {"t": "Entrepreneurial execution", "d": "Moving between research, creative development, product presentation, listings, buyer communication, packing and shipping."}
+  ],
+  "tools": [
+    {"group": "AI and creative", "items": ["ChatGPT: brainstorming, writing, planning, creative development", "Claude: working through ideas and coding projects", "Higgsfield: AI-assisted visual and photoshoot concepts"]},
+    {"group": "Short-form video workflow", "items": ["Opus Clip", "Snaptik", "VidIQ"]},
+    {"group": "Brand and web", "items": ["Shopify", "Hostinger"]},
+    {"group": "Platforms", "items": ["YouTube", "TikTok", "Instagram", "Depop", "eBay", "Facebook Marketplace"]}
+  ],
+  "terminal": {
+    "intro": "I use Claude Code in the terminal as a coding partner. I describe what I want in plain English, it writes and runs the code, and I review the result and steer. That is how this portfolio was built, and it’s a workflow I can point at repetitive creative work.",
+    "steps": [
+      {"t": "Describe", "d": "I explain the goal, the audience and the constraints, the same way I’d write a creative brief."},
+      {"t": "Build", "d": "Claude Code writes the files and scripts and runs the commands in the terminal."},
+      {"t": "Check", "d": "We render, open the page or watch the output, and I point out what looks off."},
+      {"t": "Refine", "d": "Fix, re-run, save. Version control keeps every change tracked."}
+    ],
+    "examples": [
+      {"t": "Batch video rendering", "d": "One template plus a table of store names produced six videos and three aspect ratios from a single command."},
+      {"t": "This website", "d": "Content lives in one data file, so updating a project or adding a link means editing text, not code."},
+      {"t": "Repeatable checks", "d": "A headless browser test caught a phone layout bug and confirmed the fix before publishing."}
+    ],
+    "code": "$ python3 tools/render.py\nok sunday-citrus_silverlake_9x16.mp4\nok sunday-citrus_pasadena_9x16.mp4\nok sunday-citrus_santamonica_9x16.mp4\n...\n$ git add portfolio && git commit -m \"Add portfolio\"\n$ git push",
+    "note": "AI-assisted coding is a way of working, not a software engineering credential. I still review what it produces."
+  }
 }
