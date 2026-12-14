@@ -10,7 +10,11 @@
   "socials": [],
   "hero": {
     "headline": "Ideas into visuals.<br>Visuals into <span>content people finish.</span>",
-    "lede": "I develop ideas into visual concepts, use AI-assisted tools to explore and refine creative directions, and build consistent content and brand experiences across digital platforms."
+    "lede": "I started with an idea, figured out how to bring it to life, and kept refining until it felt right. Now I build content, brands and visuals, and use AI-assisted tools to explore new creative directions.",
+    "kinetic": [
+      "SELF-TAUGHT.",
+      "BUILT BY DOING."
+    ]
   },
   "reel": {
     "video": "",
@@ -19,6 +23,7 @@
     "caption": "Reel coming soon. This slot takes an MP4 in the videos folder or a link to a hosted reel."
   },
   "about": [
+    "I started teaching myself creative work in my sophomore year of high school. I learned by doing: starting with an idea, figuring out how to bring it to life, and refining it until it felt right.",
     "I’m an independent creator and entrepreneur based in San Diego. I build things on my own: two YouTube Shorts channels, a streetwear brand, and an online resale business.",
     "What ties them together is the same loop each time: start with a rough idea, turn it into a clear brief, use AI-assisted tools to explore options, then keep refining until the result matches the identity I’m after.",
     "I’m looking for a remote creative role where I can keep learning production workflows and apply them with good judgment. I learn tools quickly, I’m honest about what I’ve used and what I haven’t, and I finish what I start."
@@ -474,5 +479,26 @@
       "detail": "Business Management and Marketing · Freshman · Student-athlete (football) · 3.0 GPA",
       "place": "San Diego, CA"
     }
-  ]
+  ],
+  "rhythm": [
+    {
+      "w": "LEARN.",
+      "d": "I start with curiosity: references, rough ideas, and figuring out how something is made."
+    },
+    {
+      "w": "BUILD.",
+      "d": "Then I make it real: a channel format, a product concept, a store, a listing, a first version out in the world."
+    },
+    {
+      "w": "REFINE.",
+      "d": "I look at the result honestly, adjust the details, and go again until it feels right."
+    }
+  ],
+  "closing": {
+    "lines": [
+      "CREATOR",
+      "BUILDER",
+      "ALWAYS LEARNING."
+    ]
+  }
 }

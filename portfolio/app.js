@@ -17,7 +17,16 @@
 
   document.title = `${d.short || d.name} | ${d.role}`;
   $('#nm').textContent = d.name;
-  $('#h1').innerHTML = d.hero.headline;
+  if (d.hero.kinetic) {
+    let n = 0;
+    const h1 = $('#h1'); h1.classList.add('k'); h1.setAttribute('aria-label', d.hero.kinetic.join(' '));
+    h1.innerHTML = d.hero.kinetic.map(line => `<span class="kl" aria-hidden="true">${line.split(' ').map(w => `<span class="kw"><span style="--i:${n++}">${esc(w)}</span></span>`).join(' ')}</span>`).join('');
+  } else $('#h1').innerHTML = d.hero.headline;
+  const rh = d.rhythm || [];
+  const unit = rh.map(r => `<span>${esc(r.w)}</span>`).join('');
+  $('#marquee').innerHTML = unit.repeat(8);
+  $('#rhythm').innerHTML = rh.map((r, i) => `<div class="beat"><span class="num">0${i + 1}</span><h2 class="big">${esc(r.w)}</h2><p>${esc(r.d)}</p></div>`).join('');
+  $('#closing-lines').innerHTML = ((d.closing || {}).lines || []).map(l => `<div class="cl"><span>${esc(l)}</span></div>`).join('') + `<p class="who">${esc(d.name)}</p>`;
   $('#lede').textContent = d.hero.lede;
   $('#role').textContent = d.role;
   $('#loc').innerHTML = ph(d.location);
@@ -65,10 +74,21 @@
     return true;
   }
 
+  // scroll-triggered reveals (transform/opacity only)
+  const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold: .12}) : null;
+  function prep() {
+    document.querySelectorAll('h2:not(.big), .card, .reel-box, .about p, .beat, .cl, .who, .gal figure, tbody tr').forEach((el, i) => {
+      if (el.classList.contains('rv')) return;
+      el.classList.add('rv'); el.style.setProperty('--d', ((i % 4) * 0.08) + 's');
+      io ? io.observe(el) : el.classList.add('in');
+    });
+  }
+
   function route() {
     const h = location.hash.slice(1);
     const isCase = h.startsWith('case-') && caseView(h.slice(5));
     $('#main').hidden = isCase; $('#case').hidden = !isCase;
+    prep();
     if (isCase) window.scrollTo(0, 0);
     else if (h) setTimeout(() => document.getElementById(h)?.scrollIntoView(), 0);
   }
