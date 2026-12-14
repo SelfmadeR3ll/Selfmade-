@@ -5,7 +5,9 @@ Sections: work experience education skills terminal about contact  (no argument 
 """
 import json, pathlib, re, shutil, sys, textwrap
 
-d = json.loads((pathlib.Path(__file__).resolve().parent.parent / "site.json").read_text())
+d = json.loads((pathlib.Path(__file__).resolve().parent.parent / "site.json").read_text(encoding="utf-8"))
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8")  # Windows consoles default to a legacy encoding
 W = min(shutil.get_terminal_size((90, 20)).columns, 96)
 tty = sys.stdout.isatty()
 c = lambda code, t: f"\033[{code}m{t}\033[0m" if tty else t
