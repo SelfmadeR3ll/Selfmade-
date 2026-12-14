@@ -26,7 +26,8 @@ def experience():
     head("Experience")
     for e in d["experience"]:
         print(ph(c(BOLD, f"\n  {e['title']}") + f" — {e['org']}"))
-        print(ph(c(DIM, f"  {e['dates']} · {e['place']}")))
+        sub = " · ".join(x for x in (e['dates'], e['place']) if x)
+        if sub: print(ph(c(DIM, "  " + sub)))
         for b in e["bullets"]: print(ph(wrap("• " + b, "    ")))
 def education():
     head("Education")

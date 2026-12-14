@@ -5,20 +5,9 @@
   "role": "AI-assisted video creator & creative producer",
   "location": "San Diego, California | Available for Pacific Time hours",
   "email": "larellbooker@gmail.com",
-  "resume": "",
-  "resumeLabel": "[ADD RESUME FILE]",
-  "socials": [
-    {
-      "label": "YouTube",
-      "url": "",
-      "ph": "[ADD CHANNEL LINKS]"
-    },
-    {
-      "label": "Instagram / TikTok",
-      "url": "",
-      "ph": "[ADD SOCIAL LINKS]"
-    }
-  ],
+  "resume": "LaRell-Williams-Booker-Resume.pdf",
+  "resumeLabel": "Download resume",
+  "socials": [],
   "hero": {
     "headline": "Ideas into visuals.<br>Visuals into <span>content people finish.</span>",
     "lede": "I develop ideas into visual concepts, use AI-assisted tools to explore and refine creative directions, and build consistent content and brand experiences across digital platforms."
@@ -242,7 +231,7 @@
       "kind": "creator",
       "org": "Finance Bros and What If Files",
       "title": "Independent Creator",
-      "dates": "[ADD DATES]",
+      "dates": "",
       "place": "YouTube Shorts · Self-directed",
       "bullets": [
         "Developing two YouTube Shorts channels: Finance Bros (money and business, recurring two-character format) and What If Files (hypothetical, curiosity-driven stories)",
@@ -270,7 +259,7 @@
       "kind": "creator",
       "org": "Depop, eBay and Facebook Marketplace",
       "title": "Independent Reseller",
-      "dates": "[ADD DATES]",
+      "dates": "",
       "place": "Independent commerce",
       "bullets": [
         "Source and list apparel for resale: research comparable prices, write listings, photograph products",
@@ -281,22 +270,12 @@
     {
       "kind": "work",
       "org": "[ADD EMPLOYER]",
-      "title": "Security Officer [ADD JOB TITLE]",
-      "dates": "[ADD DATES]",
-      "place": "[ADD LOCATION]",
+      "title": "Landscaping",
+      "dates": "October 2026 to December 2026 (short-term)",
+      "place": "San Diego, CA",
       "bullets": [
-        "Worked long shifts in security.",
-        "[ADD DUTIES]"
-      ]
-    },
-    {
-      "kind": "work",
-      "org": "Chipotle",
-      "title": "Team Member [CONFIRM TITLE]",
-      "dates": "[ADD DATES]",
-      "place": "[ADD LOCATION]",
-      "bullets": [
-        "[ADD DUTIES]"
+        "Lawn maintenance with close attention to detail",
+        "Worked long hours"
       ]
     },
     {
@@ -304,9 +283,9 @@
       "org": "Mankind Dispensary",
       "title": "Budtender",
       "dates": "May 2026 to August 2026",
-      "place": "[ADD LOCATION]",
+      "place": "San Diego, CA",
       "bullets": [
-        "[ADD RESPONSIBILITIES]"
+        "Cashier: handled customer purchases at the register"
       ]
     },
     {
@@ -320,6 +299,16 @@
         "Helped customers with product education and personalized recommendations",
         "Designed branded clothing, merchandise and promotional products, and contributed to visual merchandising and product presentation",
         "Helped maintain compliance and strong customer relationships"
+      ]
+    },
+    {
+      "kind": "work",
+      "org": "White Star Security",
+      "title": "Security Officer",
+      "dates": "[ADD DATES]",
+      "place": "Santa Rosa, CA · Homeless shelter",
+      "bullets": [
+        "Worked long shifts providing security at a homeless shelter"
       ]
     },
     {
@@ -343,23 +332,13 @@
       ]
     },
     {
-      "kind": "work",
-      "org": "[ADD EMPLOYER]",
-      "title": "Landscaping [ADD JOB TITLE]",
-      "dates": "[ADD DATES] (short-term)",
-      "place": "[ADD LOCATION]",
-      "bullets": [
-        "[ADD DUTIES]"
-      ]
-    },
-    {
       "kind": "additional",
       "org": "Amazon Flex and DoorDash",
       "title": "Delivery",
-      "dates": "[ADD DATES]",
-      "place": "[CONFIRM ARRANGEMENT]",
+      "dates": "",
+      "place": "",
       "bullets": [
-        "Delivery experience. Confirm the exact arrangement and dates before applying."
+        "Delivery work with Amazon Flex and DoorDash"
       ]
     }
   ],

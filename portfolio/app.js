@@ -32,7 +32,7 @@
   $('#xp').innerHTML = Object.keys(kinds).map(k => {
     const rows = d.experience.filter(e => e.kind === k); if (!rows.length) return '';
     return `<h4>${kinds[k]}</h4><div class="xp">${rows.map(e => `
-      <div class="card"><h3>${ph(e.title)} <small>${ph(e.org)} · ${ph(e.dates)} · ${ph(e.place)}</small></h3>
+      <div class="card"><h3>${ph(e.title)} <small>${ph([e.org, e.dates, e.place].filter(Boolean).join(' · '))}</small></h3>
       <ul>${e.bullets.map(b => `<li>${ph(b)}</li>`).join('')}</ul></div>`).join('')}</div>`;
   }).join('');
 
@@ -50,7 +50,7 @@
 
   $('#about').innerHTML = d.about.map(p => `<p>${esc(p)}</p>`).join('');
   $('#em').innerHTML = /@/.test(d.email) ? `<a class="big" href="mailto:${esc(d.email)}">${esc(d.email)}</a>` : `<span class="big">${ph(d.email)}</span>`;
-  $('#links').innerHTML = d.socials.map(s => link(s.url, s.url ? s.label : s.ph)).join('') + (d.resume ? link(d.resume, 'Download resume') : link('', d.resumeLabel));
+  $('#links').innerHTML = d.socials.map(s => link(s.url, s.url ? s.label : s.ph)).join('') + (d.resume ? `<a class="chip" href="${esc(d.resume)}" download>${esc(d.resumeLabel)}</a>` : '');
   $('#loc2').innerHTML = ph(d.location);
 
   function caseView(id) {
