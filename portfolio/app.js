@@ -36,6 +36,7 @@
       <ul>${e.bullets.map(b => `<li>${ph(b)}</li>`).join('')}</ul></div>`).join('')}</div>`;
   }).join('');
 
+  if (d.education) $('#xp').insertAdjacentHTML('beforeend', `<h4>Education</h4><div class="xp">${d.education.map(e => `<div class="card"><h3>${ph(e.school)} <small>${ph(e.detail)} · ${ph(e.place)}</small></h3></div>`).join('')}</div>`);
   $('#fit').innerHTML = `<table><thead><tr><th>What the role needs</th><th>What I bring</th></tr></thead><tbody>${d.fit.map(f => `<tr><td>${esc(f.need)}</td><td>${esc(f.bring)}</td></tr>`).join('')}</tbody></table>`;
   $('#skillgrid').innerHTML = d.skills.map(s => `<div class="card skill"><h3>${esc(s.t)}</h3><p>${esc(s.d)}</p></div>`).join('');
   $('#tools').innerHTML = d.tools.map(g => `<div class="card"><h3>${esc(g.group)}</h3><ul>${g.items.map(i => `<li>${esc(i)}</li>`).join('')}</ul></div>`).join('');

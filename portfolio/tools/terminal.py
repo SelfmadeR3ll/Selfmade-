@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Print the portfolio in the terminal, straight from site.json.
 Usage: python3 tools/terminal.py [section]
-Sections: work experience skills terminal about contact  (no argument = everything)
+Sections: work experience education skills terminal about contact  (no argument = everything)
 """
 import json, pathlib, re, shutil, sys, textwrap
 
@@ -26,6 +26,9 @@ def experience():
         print(ph(c(BOLD, f"\n  {e['title']}") + f" — {e['org']}"))
         print(ph(c(DIM, f"  {e['dates']} · {e['place']}")))
         for b in e["bullets"]: print(ph(wrap("• " + b, "    ")))
+def education():
+    head("Education")
+    for e in d.get("education", []): print(f"  {c(BOLD, e['school'])} — {e['detail']} ({e['place']})")
 def skills():
     head("Skills")
     for s in d["skills"]: print(c(BOLD, f"\n  {s['t']}")); print(wrap(s["d"], "    "))
@@ -47,7 +50,7 @@ def contact():
 
 if __name__ == "__main__":
     print(c(ORANGE + ";" + BOLD, "\n  " + d["name"])); print(c(DIM, "  " + d["role"])); print(wrap(d["hero"]["lede"]))
-    secs = dict(work=work, experience=experience, skills=skills, terminal=terminal, about=about, contact=contact)
+    secs = dict(work=work, experience=experience, education=education, skills=skills, terminal=terminal, about=about, contact=contact)
     pick = sys.argv[1:] or list(secs)
     for k in pick:
         (secs.get(k) or (lambda: print(f"unknown section: {k}")))()
