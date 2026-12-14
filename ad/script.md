@@ -1,18 +1,28 @@
-# Pitch ad: voiceover and motion direction
+# Pitch ad: "Give me the brief" (about 45 seconds, 9:16 and 16:9)
 
-## Voiceover (about 35 seconds)
-"I started teaching myself creative work in my sophomore year of high school.
-I learned by doing: starting with an idea, figuring out how to bring it to life, and refining it until it felt right.
+Every claim below comes from the resume or from things Rell has said. No numbers, no results.
+Confirm before use: the sophomore-year line, and the "partying" line (keep only if it sounds like him).
 
-Since then, I've built my own clothing brand, developed content concepts, and used AI-assisted tools to explore new creative directions.
+## Voiceover (about 120 words)
+"You're not just hiring someone to use tools. You're hiring someone who turns an idea into something people notice.
 
-I bring curiosity, initiative, and the drive to keep learning. Give me a challenge, and I'll find a way to turn the idea into something real."
+I started teaching myself creative skills in my sophomore year of high school. While other people were out partying, I was learning, experimenting, and building, one project at a time.
 
-## Motion graphics direction
-1. Opening: "SELF-TAUGHT" snaps onto screen, then "BUILT BY DOING."
-2. Learning: words, sketches and references move across the screen like a creative process unfolding.
-3. Your work: quick, polished glimpses of Selfmade Club designs, Finance Bros characters, What If Files concepts (own work only).
-4. Approach: kinetic words "LEARN. BUILD. REFINE." hitting on the beat.
-5. Ending: name, then "CREATOR / BUILDER / ALWAYS LEARNING."
+Since 2021, I've run my own brand: a Shopify store, Meta ads, email and SMS, product mockups, and content. I develop ideas with ChatGPT and Claude, explore visuals in Higgsfield, and package short-form with Opus Clip and VidIQ.
 
-Accuracy: every claim must be true. Confirm the sophomore-year line before using it.
+Concepts. Prompts. Visuals. Stories. Brands.
+
+I'm self-taught. I learn by doing. And I keep getting better. Give me the brief. I'll bring the ideas, learn what I need, and build something worth watching."
+
+## Beats (30 fps)
+| Time | On screen | Motion |
+|---|---|---|
+| 0:00-0:05 | YOU'RE NOT JUST HIRING SOMEONE TO USE TOOLS. then snap to: YOU'RE HIRING A BUILDER. | Words slam in on a black background; second line in orange |
+| 0:05-0:12 | SOPHOMORE YEAR. then LEARN, EXPERIMENT, BUILD | Small note fades, then three fast word hits, each bigger than the last |
+| 0:12-0:22 | SINCE 2021: MY OWN BRAND. Selfmade Club, with store, ad creative and mockup images | Quick cuts of real work (placeholders if no files yet), clean labels |
+| 0:22-0:32 | Tool labels: CHATGPT, CLAUDE, HIGGSFIELD, OPUS CLIP, VIDIQ, SHOPIFY, HOSTINGER | Labels pop in one by one in a grid, held steady for reading |
+| 0:32-0:38 | CONCEPTS. PROMPTS. VISUALS. STORIES. BRANDS. | One word per beat, full-screen, orange on the last |
+| 0:38-0:45 | GIVE ME THE BRIEF. then name, then SELF-TAUGHT. BUILT BY DOING. | Hold on the name; end card with email and portfolio link |
+
+## Look
+Black background, white type (Inter Black), one orange accent (#ff5a1f). Big type, lots of space, one idea per beat, ease-out snaps. No stock footage. Only Rell's own work.

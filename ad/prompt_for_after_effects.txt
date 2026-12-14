@@ -1,0 +1,9 @@
+Read ad/script.md in this repo. Goal: build the pitch ad in After Effects, driven from the terminal.
+
+1. Find aerender.exe and AfterFX.exe under C:\Program Files\Adobe and tell me the version and paths.
+2. Write ad/build_pitch.jsx (ExtendScript) that creates a new project with a 1080x1920, 30 fps, 45 second comp called "Pitch_9x16", following the beat table exactly: black background, white Inter Black type (fall back to Arial Black if Inter is not installed), orange accent #ff5a1f, ease-out snap-in animation for each word with keyframes and easing, cuts on the beats. Keep all text inside the safe margins and readable.
+3. For the "my own brand" and tool-label scenes, use any images or videos I put in ad/media/. If the folder is empty, add clearly labeled placeholder layers that say [ADD MY WORK HERE] so I can swap them. Use only my own work.
+4. If ad/voiceover.wav or ad/voiceover.mp3 exists, add it as the audio track. If not, leave an empty audio slot and tell me I need to record the voiceover.
+5. Save the project as ad/pitch.aep and render a few preview stills first (aerender -s/-e with PNG output). Show me the stills and wait for me to say it looks right before the full render.
+6. After I approve: render with aerender, then convert to H.264 MP4 with ffmpeg if available (tell me if it is not and how to install: winget install ffmpeg). Output to ad/out/pitch_9x16.mp4. Then make a 16:9 version too.
+7. Do not invent claims, numbers or work samples. Do not commit or push anything unless I ask.
