@@ -22,8 +22,8 @@ SCRIPT
 [0:14] Table slams in.
   ON SCREEN: "9 YEARS • $2,442 INTEREST • $4,442 TOTAL"
   STACKS: Nine years. Four thousand four hundred forty-two dollars.
-[0:19] Flash looks at a wrapped gift, then at camera.
-  FLASH: This massage chair costs more than my car.
+[0:19] Flash looks at the gift pile, then at camera, defeated.
+  FLASH: Merry Christmas… to the BANK.
 [0:21] STACKS: Pay two hundred a month? Done in a year.
   ON SCREEN: "$200/mo = 12 months, $254 interest"
 [0:24] Both to camera.
