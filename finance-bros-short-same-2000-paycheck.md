@@ -1,6 +1,6 @@
 # Finance Bros Short: "Same $2,000 Paycheck" (Flash vs Stacks)
 
-Format: two-outcomes comparison (our best format). Runtime about 30s (76 words at 150 wpm).
+Format: two-outcomes comparison (our best format). Standalone daily Short (not part of an episode). Runtime about 30s (78 words at 150 wpm).
 
 ## Hooks (scored with hookscore.py)
 1. **73 STRONG (The Statistic):** "You make $2,000 and you're broke by Monday. Why is your friend $14,400 ahead?"
@@ -29,9 +29,9 @@ STACKS: I live with my mom.
 [0:20] ON SCREEN: "$1,200 x 12 MONTHS = $14,400" + small "(before any growth)"
 STACKS: One year. Fourteen thousand four hundred.
 
-[0:23] ON SCREEN: "FOLLOW FOR PART 2 👀" + "Flash or Stacks?"
-FLASH: Next week we both get a ten thousand dollar bonus.
-STACKS: And one of us blows it.
+[0:23] ON SCREEN: Flash grabs the camera, face fills the frame. Big "SUBSCRIBE" button + "NEW MONEY FIGHT EVERY DAY".
+FLASH: Subscribe, or you end up like me.
+STACKS: New money fight every day. Pick a side.
 
 Fine print (on screen at 0:20, and in description): Assumes $2,000/month take-home. $14,400 is money put in, before any returns. Not financial advice.
 
