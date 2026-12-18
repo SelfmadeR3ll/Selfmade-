@@ -42,3 +42,11 @@ Facts below are from memory and MUST be checked against the films/novella before
 ## Production notes
 - Voice: original synthetic narrator voice. Do NOT clone the actor who plays the character.
 - 3D model: needs reference stills from you (character is third-party IP: films/novella). Fan-content risk applies; see chat.
+
+## Channel rules (set by the creator)
+- Every video runs at least 11:00. Target 11:00-12:00 so a retake never drops it below.
+  11:00 at 150 wpm is about 1,650 spoken words; plan ~1,800 to allow pauses and chapter cards.
+- Every video ends with the same close: "Subscribe to the channel, and comment who you want next."
+  Keep it to one spoken line (about 10 seconds) over an end card showing the next-character poll.
+- The mid-video ask (~40% mark) stays as a soft "who should we do next?" only, so the end-of-video
+  ask is the single subscribe ask.

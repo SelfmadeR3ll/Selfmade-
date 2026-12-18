@@ -4,7 +4,7 @@ All wording is original. Structure follows `pinhead-beat-template.md`.
 **Lore check required before recording.** Items marked [VERIFY] are from memory and need confirming against the films/novella. Film continuity is used (Hellraiser, Hellbound, Hellraiser III). No invented numbers; year stamps are placeholders.
 Imagined childhood scenes are fan invention and are written in "you" tone so they never claim to be canon.
 
-Target ~10-11 min at 150 wpm (~1,500-1,650 words). **This draft is only ~550 spoken words (~3.7 min).** It is a structure-first skeleton (lore not yet verified): each chapter needs ~120-150 more words of scenes once the lore is confirmed.
+Target at least 11:00 at 150 wpm (~1,500-1,650 words). **This draft is only ~550 spoken words (~3.7 min).** It is a structure-first skeleton (lore not yet verified): each chapter needs ~120-150 more words of scenes once the lore is confirmed.
 
 ---
 
@@ -102,7 +102,7 @@ He had a name. The box took it. The puzzle gave it back.
 
 ## 10:15 CLOSE
 [ON SCREEN: end card with next-character poll]
-That was your life as Pinhead. Which villain's childhood should we imagine next? Tell us below.
+Subscribe to the channel, and comment who you want next.
 
 **Ship it, or change it?**
 
