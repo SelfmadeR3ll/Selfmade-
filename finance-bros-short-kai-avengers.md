@@ -13,22 +13,22 @@ Spoken as banter (split across Flash/Stacks) so it sounds like two friends chill
 - 7% is an assumed average; real returns go up and down. Not financial advice.
 
 ## Script (~30s, ~80 words)
-[0:00] ON SCREEN: mid-motion, sound hit. Flash and Stacks on the couch, phone in Flash's hand glowing. Big text: "$500K → $0  vs  $500K → $983K"
+[0:00] ON SCREEN: mid-motion, sound hit. Flash and Stacks on the couch, phone in Flash's hand glowing. Big text: "$500K → $0  vs  $500K → $885K INVESTED"
 FLASH: Bro, how much you think Kai made off that Avengers stream?
 STACKS: Nobody knows. But you'd lose five hundred K by Friday.
 [0:05] ON SCREEN: small tag "HYPOTHETICAL: SAY $500,000"
 FLASH: Lies.
 [0:06] ON SCREEN: Flash's fantasy: rapid pops "LAMBO" / "CHAINS FOR THE WHOLE CHAT" / "MANSION PARTY", counter drains to $0.
 FLASH: Lambo. Chains for the whole chat. Party at the mansion. Light work.
-[0:12] ON SCREEN: Stacks adjusts glasses. "6 MONTHS BILLS SAVED" / "REST INVESTED"
+[0:12] ON SCREEN: Stacks adjusts glasses. "$50K SAVED FOR BILLS" / "$450K INVESTED"
 STACKS: I'd save six months of bills. Invest the rest. Then go back to streaming.
-[0:17] ON SCREEN: 10-year timeline, $500K grows to "$983,576" + small "assumes 7% avg yearly, real returns go up and down. Not financial advice."
-STACKS: Ten years, almost a million. Without lifting a finger.
+[0:17] ON SCREEN: 10-year timeline, $450K grows to "$885,218" + small "assumes 7% avg yearly, real returns go up and down. Not financial advice."
+STACKS: Ten years, my four-fifty turns into eight-eighty-five. Without lifting a finger.
 FLASH: So I'm broke and you're still streaming?
 [0:23] ON SCREEN: back to couch frame. "SUBSCRIBE" button.
 FLASH (grabs camera): Subscribe so you don't do what I'd do.
 STACKS: Five hundred K. Lambo or double it?
 
 ## Math check
-500,000 x 1.07^10 = 983,576 (full $500K invested for simplicity; "almost double").
+450,000 x 1.07^10 = 885,218. Plus $50K bills cash = ~$935K total (cash assumed spent on bills is NOT counted as growth; $935K assumes the $50K sat untouched). Use $885K on screen as the invested result.
 Note: if 6 months of bills is pulled out first, the invested amount is a bit less. On screen says "almost a million".
