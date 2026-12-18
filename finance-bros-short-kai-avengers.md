@@ -13,7 +13,7 @@ Spoken as banter (split across Flash/Stacks) so it sounds like two friends chill
 - 7% is an assumed average; real returns go up and down. Not financial advice.
 
 ## Script (~30s, ~80 words)
-[0:00] ON SCREEN: mid-motion, sound hit. Flash and Stacks on the couch, phone in Flash's hand glowing. Big text: "$500K → $0  vs  $500K → $885K INVESTED"
+[0:00] ON SCREEN: mid-motion, sound hit. Flash and Stacks on the couch, phone in Flash's hand glowing. Big text: "FLASH: $500K → $0  vs  STACKS: $885K"
 FLASH: Bro, how much you think Kai made off that Avengers stream?
 STACKS: Nobody knows. But you'd lose five hundred K by Friday.
 [0:05] ON SCREEN: small tag "HYPOTHETICAL: SAY $500,000"
