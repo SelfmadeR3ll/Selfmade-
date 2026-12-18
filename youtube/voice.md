@@ -1,0 +1,31 @@
+# voice.md — Finance Bros (Flash & Stacks)
+
+## Who we are talking to
+One person: a guy aged 25-44 (91% male audience), working a regular job, a paycheck or two away from stress, who has a friend exactly like Flash (or IS Flash). Also some 13-17 viewers, so keep it clean.
+
+## How we actually talk
+Two friends arguing about money, not a teacher. Short lines. Real-friend banter, natural Gen Z / Black American casual speech without forcing slang.
+- FLASH: loud, confident, playful, defensive, funny. "Light work." "Bro." "Scoreboard don't lie." "That's robbery." Sometimes accidentally right.
+- STACKS: calm, dry, sarcastic, petty. Adjusts glasses before a reveal. "Sit down." "That's not how it works." Sometimes gets exposed.
+
+## Words we never use
+"unlock", "game-changer", "dive in", "let's get into it", "financial freedom journey", "hustle culture" lines, guru talk, lectures longer than two sentences.
+
+## Words we do use
+"Bro", "light work", "scoreboard", "sit down", "be honest", "who won?"
+
+## What we will not claim
+- Any number we haven't calculated and verified. Show assumptions on screen (APR, return rate).
+- Guaranteed investment returns. Always "assumes X% average, real returns go up and down."
+- Specific stock/crypto picks. Real brand logos. Negative money claims about real named people.
+- "Not financial advice" in every description.
+
+## Our format
+Animated 3D comedy, no face cam. Shorts 25-35s (HPC: hook 0-3s, progression, climax). Long episodes 8-9 min: cold open on the most explosive moment, scoreboard, a twist every ~60s, each character wins a round, ends on a debate question. No channel intro, no "subscribe" until the end screen.
+
+## SHORTS PREFLIGHT (run before handing over ANY Short script)
+Write the Short in shortcheck format (TITLE/COVER/POST header, [m:ss] ON SCREEN beats, FLASH:/STACKS: lines) and run
+`python3 /home/user/Selfmade-/tools/shortcheck.py <file>`. Only hand it over at READY TO RENDER. The 6 columns:
+1 Topic: two outcomes, same money. 2 Script: 35-55 words (15-22s), payoff every 2-3s, last line echoes first (loop).
+3 Packaging: title <=40 chars with a number/name, cover <=3 words, no repeats. 4 Consistency: post slot set (daily).
+5 First second: huge number top third, motion, sound; first spoken line has the money. 6 No dead air: nothing still/dark >2s, no beat >3s.
