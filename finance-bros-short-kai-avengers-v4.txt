@@ -16,5 +16,6 @@ STACKS: Me. Fifty K for bills. Four-fifty invested.
 STACKS: Ten years. Eight eighty-five. I did nothing.
 [0:16] ON SCREEN: zoom punch, Flash's jaw hits the floor, scoreboard "FLASH 0 — STACKS 1" slams down.
 FLASH: Rich... doing NOTHING?
-[0:18] ON SCREEN: hard cut back to the opening frame "$500,000 → $0 IN 5 DAYS?" + SUBSCRIBE button bounces in.
+[0:18] ON SCREEN: hard cut back to the opening frame "$500,000 → $0 IN 5 DAYS?".
 STACKS: Five hundred K. Lambo or invest?
+[0:20] ON SCREEN: END CARD (2s, no voice): Flash and Stacks side by side pointing at a big bouncing "SUBSCRIBE" button + "NEW MONEY FIGHT EVERY DAY". Cash-register "cha-ching" sound. Last frame matches the first frame's colors so the loop feels seamless. Video ends at ~0:22.
