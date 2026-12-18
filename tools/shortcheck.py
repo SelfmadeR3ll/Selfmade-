@@ -16,7 +16,7 @@ times = [m*60+s for m, s, _ in beats]
 gaps = [b - a for a, b in zip(times, times[1:])]
 first_beat = beats[0][2] if beats else ''
 chk('1 TOPIC: two outcomes', bool(re.search(r'\bvs\b|→', t)), 'needs "X vs Y" or "A → B" outcome on screen')
-chk('2 SCRIPT: 60-80 words', 60 <= words <= 80, f'{words} spoken words (~{words*60//150}s)')
+chk('2 SCRIPT: 35-55 words (15-22s)', 35 <= words <= 55, f'{words} spoken words (~{words*60//150}s)')
 fw = set(re.findall(r"[a-z']+", spoken[0].lower())) if spoken else set()
 lw = set(re.findall(r"[a-z']+", spoken[-1].lower())) if spoken else set()
 common = (fw & lw) - {'the','a','you','i','and','of','to','in','it','or','bro'}
@@ -29,7 +29,7 @@ chk('5 FRAME 1: big number + motion + sound at 0:00',
     and re.search(r'slam|fly|flying|mid-|explod|crash|pop', first_beat, re.I) and re.search(r'sound', first_beat, re.I),
     'beat 0:00 needs $number + "top third/huge" + motion verb + sound')
 chk('5 FIRST LINE has money', bool(spoken) and bool(re.search(r'\$|\d|hundred|thousand|million|billion| k\b', spoken[0], re.I)), spoken[0][:60] if spoken else 'no lines')
-chk('6 NO DEAD AIR: no beat > 4s', bool(gaps) and max(gaps) <= 4, f'longest beat gap {max(gaps) if gaps else "?"}s (rule: every shot changes within 2s, every beat within 4s)')
+chk('6 NO DEAD AIR: no beat > 3s', bool(gaps) and max(gaps) <= 3, f'longest beat gap {max(gaps) if gaps else "?"}s (rule: new beat every 3s or less)')
 w = max(len(n) for n, _, _ in res)
 for n, ok, why in res: print(f"{'PASS' if ok else 'FAIL'}  {n.ljust(w)}  {why}")
 print('\nREADY TO RENDER' if all(ok for _, ok, _ in res) else '\nNOT READY: fix the FAILs first')
