@@ -22,7 +22,8 @@ No NFL logos, team names or uniforms with real marks. Generic jersey. No real pl
 STACKS: You think a million-dollar contract makes you rich. Why do one in six players go broke anyway?
 [ON SCREEN: "~1 IN 6 FILED BANKRUPTCY WITHIN 12 YRS OF RETIRING" + small "NBER study, ~900 players drafted 1996-2003"]
 FLASH: Not me. I'm built different.
-[ON SCREEN: 1-second flash-forward: "STACKS AT 56: $4.5M" vs "FLASH: ???". Freeze. "WHO'S RIGHT?"]
+[ON SCREEN: 1-second flash-forward: "BUFFETT: BILLIONAIRE AT 56" card slides in, then "STACKS AT 56: $4.5M" vs "FLASH: ???". Freeze. "WHO'S RIGHT?"]
+STACKS: And the answer is how Buffett got rich.
 
 ### THE TURN (0:15-0:30)
 [ON SCREEN: scoreboard "FLASH 0 — STACKS 0"]
