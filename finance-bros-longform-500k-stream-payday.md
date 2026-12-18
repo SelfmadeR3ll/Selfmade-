@@ -17,7 +17,7 @@ Trend: "kai avengers" 848K monthly searches (vidIQ, Dec 18). Framing: WHAT IF Fl
 - Stacks: $15K fun (5%), $30K emergency fund, $255K invested.
 - $255K at 7%: 10 yrs $501,624 / 20 yrs $986,770 / 30 yrs $1,941,125.
 
-## Script (~1,150 words ≈ 7:40 spoken; with reaction beats/animation ≈ 8:30-9:00)
+## Script (486 spoken words ≈ 3:15 talk; with reaction beats, stamps and animation ≈ 4:00-4:45. Section times below are rough targets, re-time after render.)
 
 ### COLD OPEN (0:00-0:30)
 [ON SCREEN: sound hit. Flash on the couch, giant check slams into his hands: "$500,000" + tag "WHAT IF". Confetti.]
