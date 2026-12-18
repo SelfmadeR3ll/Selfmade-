@@ -1,6 +1,20 @@
 # Finance Bros Long-Form: "Why NFL Players Go Broke (And Buffett Didn't)"
 Built from the NFL/Buffett Short (91% avg viewed - the channel's best retention).
 
+## Package (title.py)
+TITLE: 1 in 6 NFL Players Go Broke. Buffett Never Did.  (100/100)
+Backup: Why a $885,000 Rookie Check Isn't Enough (100/100)
+THUMBNAIL (3 words): MANSION OR MILLIONS?  Flash in jersey on a mansion stack of cash (shocked) vs Stacks calm holding "$4.5M" card. Red vs teal split, flat background.
+POST: long video at the daily slot; NFL Short 3-4 hrs later with Related video = this.
+
+## 6-column check (long-form version)
+1 TOPIC two outcomes: PASS (same rookie check, mansion vs $4.5M)
+2 SCRIPT: PASS (347 words ~3.5 min, a payoff/scoreboard every ~30s, ends echoing "same rookie check")
+3 PACKAGING: PASS (title 100/100, thumbnail 3 words, no repeats)
+4 CONSISTENCY: PASS (daily slot set)
+5 FIRST SECOND: PASS (HUGE "$885,000" top third, check slams, sound; first line has the money)
+6 NO DEAD AIR: PASS (every spoken line has a visual change; added visuals to Round 2 and Round 5)
+
 ## Hooks (hookscore.py)
 1. 72 STRONG (The Question): "You think a million-dollar contract makes you rich. Why do 1 in 6 players go broke anyway?"
 2. 69 WORKABLE (The Statistic): "You can make $885,000 as a rookie and still go broke. Why does more money not save you?"
@@ -40,6 +54,7 @@ FLASH: Why my cousin got a cousin I never met?
 ### ROUND 2: THE TWIST
 [ON SCREEN: Stacks pulls out the study. Big text: "MORE MONEY DIDN'T PREVENT BANKRUPTCY"]
 STACKS: Here's the crazy part. The study found it didn't matter how much they made, or how long they played.
+[ON SCREEN: two bars, "SMALL CONTRACTS" and "BIG CONTRACTS", both rise to the same bankruptcy line. Flash's eyes go wide.]
 FLASH: Wait. The guys with bigger contracts went broke too?
 STACKS: Same rate. Money doesn't save you. Habits do.
 [ON SCREEN: re-hook "SO WHAT ARE THE HABITS?"]
@@ -62,6 +77,7 @@ FLASH: Scoreboard, bro.
 ### ROUND 5: THE LAST SNAP
 [ON SCREEN: stadium lights shut off one by one. "PAYCHECK: STOPPED" / "BILLS: STILL COMING"]
 STACKS: Nobody knows when their last snap is. The paycheck stops. The mansion bill doesn't.
+[ON SCREEN: quick cuts: 7 cars with "PAYMENT DUE" tags, the CLOSED restaurant, Flash on the curb.]
 FLASH: So I'm thirty, retired, with seven cars and a closed restaurant?
 STACKS: And a cousin's cousin.
 
