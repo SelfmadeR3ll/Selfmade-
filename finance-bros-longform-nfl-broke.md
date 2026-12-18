@@ -15,7 +15,7 @@ Built from the NFL/Buffett Short (91% avg viewed - the channel's best retention)
 ## Rules
 No NFL logos, team names or uniforms with real marks. Generic jersey. No real player likeness or names (except the study + Buffett as public facts). Not financial advice.
 
-## Script (~520 words spoken ≈ 3:30 talk, ~4:30 with beats)
+## Script (339 spoken words ≈ 2:15 talk; ≈ 3:15-3:45 with stamps, reactions and animation)
 
 ### COLD OPEN (0:00-0:15)
 [ON SCREEN: sound hit. Flash in a generic red #1 jersey, a giant check slams into his hands: HUGE "$885,000" top third + "2026 ROOKIE MINIMUM". Confetti, stadium roar.]
