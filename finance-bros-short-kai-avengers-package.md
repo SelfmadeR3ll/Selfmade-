@@ -1,9 +1,11 @@
 # Kai Short Package (as rendered, ~28s, $255K plan -> $501,624)
 
-## Title (title.py 94/100, 36 chars, fits mobile)
-If I Had Kai's Avengers Stream Money
+## Title (title.py 100/100, 39 chars, fits mobile)
+We Spent Kai's Avengers Money in 5 Days
 
-Why not "$500K Kai Stream Money..." (scored 100): it reads like Kai made $500K. Nobody knows his number, so the amount stays on screen with a "WHAT IF" tag, not in the title.
+Backup: If I Had Kai's Avengers Stream Money (90).
+Rejected: "Kai's Avengers Money, Gone in 5 Days?" (100) reads like KAI lost his money. Negative about a real person. "We" makes it clear it's Flash and Stacks.
+Rejected: anything with "$500K" next to Kai's name. Nobody knows his number.
 
 ## Cover / first frame (Shorts feed uses frame 1 as the package)
 Top third, huge: $500,000 -> $0 IN 5 DAYS?
