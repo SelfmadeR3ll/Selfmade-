@@ -1,4 +1,4 @@
-# Kai Short Package (as rendered, ~28s, $255K plan -> $501,624)
+# Kai Short Package (final render: 1080x1920, 28.5s, $255K plan -> $501,624)
 
 ## Title (title.py 100/100, 39 chars, fits mobile)
 We Spent Kai's Avengers Money in 5 Days
