@@ -23,7 +23,7 @@ Trend: "kai avengers" 848K monthly searches (vidIQ, Dec 18). Framing: WHAT IF Fl
 - 4% rule of thumb (a common guideline, not a promise): 4% of $1,941,125 = $77,645 a year.
 - Viewer version: $1,000 bonus after taxes -> $50 fun, $100 emergency, $850 invested -> $1,672 in 10 yrs, $6,470 in 30 yrs.
 
-## Script (~1,130 spoken words ≈ 7:30 talk; with stamps, reactions, animation + 20s end screen ≈ 10:30-11:00)
+## Script (~1,310 spoken words. At your render pace (~0.49s per word) ≈ 10:40 + 20s end screen = 11:00)
 
 ### COLD OPEN (0:00)
 [ON SCREEN: sound hit. Flash on the couch, giant check slams into his hands: "$500,000" + tag "WHAT IF: KAI'S AVENGERS STREAM MONEY". Confetti.]
@@ -48,6 +48,8 @@ STACKS: Big paydays get taxed hard. Federal, state, self-employment. Depending w
 FLASH: I didn't even buy nothing yet!
 [ON SCREEN: a Lambo drives past, a tax bill chasing it.]
 STACKS: Set it aside first, or the bill shows up after the Lambo does.
+FLASH: How much should I set aside?
+STACKS: Ask a tax pro, because it depends where you live. But don't touch it till they tell you.
 FLASH: So the government is my first subscriber.
 STACKS: And they never unsubscribe.
 [ON SCREEN: scoreboard "FLASH 0 — STACKS 1"]
@@ -67,6 +69,7 @@ STACKS: Who's cleaning up?
 FLASH: Day four me. That's his problem.
 [ON SCREEN: "DAY 4" stamp. Flash's mom holding a new house key, crying happy.]
 FLASH: Day four. Bought my mom something nice.
+FLASH: She cried, bro. Happy tears.
 STACKS: Okay, that one I respect.
 [ON SCREEN: "DAY 5" stamp. Counter slams to "$0". Crickets. Flash holding an empty wallet, a moth flies out.]
 FLASH: Day five... who took my money?
@@ -119,9 +122,13 @@ STACKS: ...You were right about fifteen K of it.
 [ON SCREEN: second slice: "EMERGENCY FUND $30,000"]
 STACKS: Next, thirty K sits in savings. Bills for months if streams dry up.
 FLASH: Streams don't dry up.
+STACKS: Everything dries up sometimes. Sponsors leave. Views drop. Life happens.
 STACKS: Ask anybody whose platform changed the rules overnight.
 [ON SCREEN: Flash's phone screen: "STREAM OFFLINE". Flash gasps.]
 FLASH: Don't speak that into existence.
+STACKS: Thirty K covers your bills for months. No panic, no selling, no asking your cousin for money.
+FLASH: My cousin would never give me money.
+STACKS: Exactly. So you give it to yourself first.
 STACKS: That's why the thirty K exists. So you never have to sell your investments at the worst time.
 FLASH: Boring.
 STACKS: Think of it like a spare tire. You don't want to use it. But the day you need it, you're glad it's there.
@@ -156,6 +163,9 @@ FLASH: So you lost eighty-seven K!
 STACKS: On paper. I only lose it if I sell.
 [ON SCREEN: calendar flips. "AUG 2020: NEW HIGH". Chart climbs back up.]
 STACKS: About five months later it was back to a new high. The people who panicked sold at the bottom. The people who did nothing were fine.
+FLASH: Bro, if I saw my money drop eighty-seven K, I'd be screaming in the chat.
+STACKS: That's why I don't check it every day. I check it like once a year.
+FLASH: Once a YEAR? I check my phone every four seconds.
 FLASH: So doing nothing is... a skill?
 STACKS: The hardest one. That's why the emergency fund matters. I never had to touch this.
 FLASH: I would've sold at the bottom, bought a chain with what's left, and called it a hedge.
@@ -188,6 +198,10 @@ STACKS: And the pile keeps working while you spend.
 FLASH: Hold on. Even year one, what does two fifty-five make?
 [ON SCREEN: "YEAR 1 GROWTH: ~$17,850"]
 STACKS: About seventeen K, if it averages seven percent.
+FLASH: Seventeen K for sitting there?
+STACKS: For sitting there. And it gets bigger every year, because the growth starts growing too.
+FLASH: The money is having kids.
+STACKS: ...Basically.
 FLASH: So the money gets a job and I get the day off.
 STACKS: ...Okay that's a good way to say it.
 [ON SCREEN: scoreboard "FLASH 3 — STACKS 4"]
@@ -215,6 +229,8 @@ FLASH: Same rules?
 STACKS: Same rules, smaller numbers.
 [ON SCREEN: pie: "FUN $50" / "EMERGENCY $100" / "INVESTED $850"]
 STACKS: Fifty fun. A hundred to savings. Eight fifty invested.
+FLASH: Fifty dollars of fun? That's one pizza.
+STACKS: A good pizza. Guilt free.
 FLASH: Eight fifty don't do nothing.
 [ON SCREEN: "10 YEARS: $1,672" ... "30 YEARS: $6,470". Small: "assumes 7% avg yearly"]
 STACKS: Ten years, about sixteen seventy. Thirty years, about sixty-four seventy. From one bonus.
@@ -231,6 +247,9 @@ FLASH: And invest in yourself. That one's mine.
 [ON SCREEN: split screen. "FLASH: DAY 5 = $0" vs "STACKS: YEAR 30 = ~$1.94 MILLION". Final score "FLASH 4 — STACKS 5"]
 STACKS: Same five hundred K. You: broke by day five. Me: almost two million.
 FLASH: Four points, though. I almost had you.
+STACKS: You earned them. Gifts not loans, fun money, investing in the channel. Real points.
+FLASH: So next time I win.
+STACKS: Next time, bring a budget.
 STACKS: Almost don't pay the bills.
 
 ### CLOSE (10:20)

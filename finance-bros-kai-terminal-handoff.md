@@ -1,17 +1,15 @@
 # PASTE THIS WHOLE FILE INTO THE TERMINAL (FinanceBros folder)
 
 ## Instructions for terminal Claude
+0. TOTAL LENGTH: 11:00 start to finish (between 10:50 and 11:10), including the 20-second end screen. If the render comes out short, add reaction beats, zoom punches and stamps between lines. Never add silence or still frames. Report the final length with ffprobe.
 1. Build the LONG video from the "LONG-FORM SCRIPT" below (16:9, CAM_LONG). Target length: about 11 minutes. Same Flash/Stacks rigs, same set.
    Follow every [ON SCREEN] note. Keep the "WHAT IF" tag on screen any time $500K shows.
    Something must change on screen every 2-3 seconds (cut, zoom, pop-up, stamp). Make every "RE-HOOK" text big and loud.
    Add a 20-second end screen at the end (space for the YouTube end-screen boxes).
-2. Then make the SHORT from the "SHORT SCRIPT" below (9:16, CAM_SHORT).
-   - Reuse assets from the long video (check, Lambo, chains, $0 counter, Stacks's number race, scoreboard) so it matches.
-   - Do NOT just crop the long video. Build it fresh from the Short beats, quick cuts, about 20s of talk + 2s end card (~22s total).
-   - Run tools/shortcheck.py on the Short script first. Only render if it says READY TO RENDER.
+2. The Kai Short is ALREADY DONE and posted. Do not remake it. Only build the 11-minute long video.
 3. Follow CLAUDE.md rules 1-10: frame 1 = huge number in the top third, character already moving, sound hit. First line has the money. No still or dark shot longer than 2s.
 4. Hard rules: don't draw Kai, no Marvel/Avengers logos or characters, nothing negative about Kai, "Not financial advice" on screen during the money math. Clean language.
-5. Save as kai_500k_long_1080.mp4 and kai_500k_short_1080.mp4. Make a frame-1 screenshot of each, and write down the real start time of every round so I can fix the chapters. Do NOT upload anything; I post myself.
+5. Save as kai_500k_long_11min_1080.mp4 (keep the old 3:47 file). Make a frame-1 screenshot, and write down the real start time of every round so I can fix the chapters. Do NOT upload anything; I post myself.
 
 POSTING: long video first. Short 3-4 hours later, with Related video set to the long one.
 
@@ -43,7 +41,7 @@ Trend: "kai avengers" 848K monthly searches (vidIQ, Dec 18). Framing: WHAT IF Fl
 - 4% rule of thumb (a common guideline, not a promise): 4% of $1,941,125 = $77,645 a year.
 - Viewer version: $1,000 bonus after taxes -> $50 fun, $100 emergency, $850 invested -> $1,672 in 10 yrs, $6,470 in 30 yrs.
 
-## Script (~1,130 spoken words ≈ 7:30 talk; with stamps, reactions, animation + 20s end screen ≈ 10:30-11:00)
+## Script (~1,310 spoken words. At your render pace (~0.49s per word) ≈ 10:40 + 20s end screen = 11:00)
 
 ### COLD OPEN (0:00)
 [ON SCREEN: sound hit. Flash on the couch, giant check slams into his hands: "$500,000" + tag "WHAT IF: KAI'S AVENGERS STREAM MONEY". Confetti.]
@@ -68,6 +66,8 @@ STACKS: Big paydays get taxed hard. Federal, state, self-employment. Depending w
 FLASH: I didn't even buy nothing yet!
 [ON SCREEN: a Lambo drives past, a tax bill chasing it.]
 STACKS: Set it aside first, or the bill shows up after the Lambo does.
+FLASH: How much should I set aside?
+STACKS: Ask a tax pro, because it depends where you live. But don't touch it till they tell you.
 FLASH: So the government is my first subscriber.
 STACKS: And they never unsubscribe.
 [ON SCREEN: scoreboard "FLASH 0 — STACKS 1"]
@@ -87,6 +87,7 @@ STACKS: Who's cleaning up?
 FLASH: Day four me. That's his problem.
 [ON SCREEN: "DAY 4" stamp. Flash's mom holding a new house key, crying happy.]
 FLASH: Day four. Bought my mom something nice.
+FLASH: She cried, bro. Happy tears.
 STACKS: Okay, that one I respect.
 [ON SCREEN: "DAY 5" stamp. Counter slams to "$0". Crickets. Flash holding an empty wallet, a moth flies out.]
 FLASH: Day five... who took my money?
@@ -139,9 +140,13 @@ STACKS: ...You were right about fifteen K of it.
 [ON SCREEN: second slice: "EMERGENCY FUND $30,000"]
 STACKS: Next, thirty K sits in savings. Bills for months if streams dry up.
 FLASH: Streams don't dry up.
+STACKS: Everything dries up sometimes. Sponsors leave. Views drop. Life happens.
 STACKS: Ask anybody whose platform changed the rules overnight.
 [ON SCREEN: Flash's phone screen: "STREAM OFFLINE". Flash gasps.]
 FLASH: Don't speak that into existence.
+STACKS: Thirty K covers your bills for months. No panic, no selling, no asking your cousin for money.
+FLASH: My cousin would never give me money.
+STACKS: Exactly. So you give it to yourself first.
 STACKS: That's why the thirty K exists. So you never have to sell your investments at the worst time.
 FLASH: Boring.
 STACKS: Think of it like a spare tire. You don't want to use it. But the day you need it, you're glad it's there.
@@ -176,6 +181,9 @@ FLASH: So you lost eighty-seven K!
 STACKS: On paper. I only lose it if I sell.
 [ON SCREEN: calendar flips. "AUG 2020: NEW HIGH". Chart climbs back up.]
 STACKS: About five months later it was back to a new high. The people who panicked sold at the bottom. The people who did nothing were fine.
+FLASH: Bro, if I saw my money drop eighty-seven K, I'd be screaming in the chat.
+STACKS: That's why I don't check it every day. I check it like once a year.
+FLASH: Once a YEAR? I check my phone every four seconds.
 FLASH: So doing nothing is... a skill?
 STACKS: The hardest one. That's why the emergency fund matters. I never had to touch this.
 FLASH: I would've sold at the bottom, bought a chain with what's left, and called it a hedge.
@@ -208,6 +216,10 @@ STACKS: And the pile keeps working while you spend.
 FLASH: Hold on. Even year one, what does two fifty-five make?
 [ON SCREEN: "YEAR 1 GROWTH: ~$17,850"]
 STACKS: About seventeen K, if it averages seven percent.
+FLASH: Seventeen K for sitting there?
+STACKS: For sitting there. And it gets bigger every year, because the growth starts growing too.
+FLASH: The money is having kids.
+STACKS: ...Basically.
 FLASH: So the money gets a job and I get the day off.
 STACKS: ...Okay that's a good way to say it.
 [ON SCREEN: scoreboard "FLASH 3 — STACKS 4"]
@@ -235,6 +247,8 @@ FLASH: Same rules?
 STACKS: Same rules, smaller numbers.
 [ON SCREEN: pie: "FUN $50" / "EMERGENCY $100" / "INVESTED $850"]
 STACKS: Fifty fun. A hundred to savings. Eight fifty invested.
+FLASH: Fifty dollars of fun? That's one pizza.
+STACKS: A good pizza. Guilt free.
 FLASH: Eight fifty don't do nothing.
 [ON SCREEN: "10 YEARS: $1,672" ... "30 YEARS: $6,470". Small: "assumes 7% avg yearly"]
 STACKS: Ten years, about sixteen seventy. Thirty years, about sixty-four seventy. From one bonus.
@@ -251,6 +265,9 @@ FLASH: And invest in yourself. That one's mine.
 [ON SCREEN: split screen. "FLASH: DAY 5 = $0" vs "STACKS: YEAR 30 = ~$1.94 MILLION". Final score "FLASH 4 — STACKS 5"]
 STACKS: Same five hundred K. You: broke by day five. Me: almost two million.
 FLASH: Four points, though. I almost had you.
+STACKS: You earned them. Gifts not loans, fun money, investing in the channel. Real points.
+FLASH: So next time I win.
+STACKS: Next time, bring a budget.
 STACKS: Almost don't pay the bills.
 
 ### CLOSE (10:20)
@@ -277,29 +294,3 @@ STACKS: Five hundred K. Lambo or two million? Tell us in the comments.
 09:35 The 8 rules
 10:20 Lambo or two million?
 
----
-
-# SHORT SCRIPT (run through tools/shortcheck.py first)
-```
-TITLE: If I Had Kai's Avengers Stream Money
-COVER: $0 BY FRIDAY?
-POST: today, then 1 Short every day same time
-
-[0:00] ON SCREEN: HUGE "$500,000" fills the top third + "→ $0 IN 5 DAYS?" + small "WHAT IF". Giant check slams into Flash's hands mid-scream, cash flying, sound hit. Stacks on the right shaking his head.
-STACKS: You'd lose five hundred K of Avengers stream money in five days.
-[0:03] ON SCREEN: "DAY 1" stamp, Lambo crashes into frame, counter drops.
-FLASH: Day one, Lambo.
-[0:05] ON SCREEN: "DAY 2" stamp, chains rain on a crowd, counter drops.
-FLASH: Day two, chains for the chat.
-[0:07] ON SCREEN: "DAY 5" stamp, counter SLAMS to giant red "$0", wallet flips, a moth flies out.
-FLASH: Day five... who took my money?
-[0:10] ON SCREEN: whip-pan to Stacks, glasses flash. "$50K BILLS" pops, "$450K INVESTED" pops.
-STACKS: Me. Fifty K for bills. Four-fifty invested.
-[0:13] ON SCREEN: years race 1→10 with ticking, number races to "$885,218". Small: "what if. assumes 7% avg yearly, real returns go up and down. Not financial advice."
-STACKS: Ten years. Eight eighty-five. I did nothing.
-[0:16] ON SCREEN: zoom punch, Flash's jaw hits the floor, scoreboard "FLASH 0 — STACKS 1" slams down.
-FLASH: Rich... doing NOTHING?
-[0:18] ON SCREEN: hard cut back to the opening frame "$500,000 → $0 IN 5 DAYS?".
-STACKS: Five hundred K. Lambo or invest?
-[0:20] ON SCREEN: END CARD (2s, no voice): Flash and Stacks side by side pointing at a big bouncing "SUBSCRIBE" button + "NEW MONEY FIGHT EVERY DAY". Cash-register "cha-ching" sound. Last frame matches the first frame's colors so the loop feels seamless. Video ends at ~0:22.
-```

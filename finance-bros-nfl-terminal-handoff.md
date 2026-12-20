@@ -1,6 +1,7 @@
 # PASTE THIS WHOLE FILE INTO THE TERMINAL (FinanceBros folder)
 
 ## Instructions for terminal Claude
+0. TOTAL LENGTH: 11:00 start to finish (between 10:50 and 11:10), including the 20-second end screen. If the render comes out short, add reaction beats, zoom punches and stamps between lines. Never add silence or still frames. Report the final length with ffprobe.
 1. Build the NFL LONG video from the script below. 1920x1080 (16:9), CAM_LONG. Target about 11 minutes. Same Flash/Stacks rigs and set.
 2. Follow every [ON SCREEN] note. Something changes on screen every 2-3 seconds (cut, zoom, pop-up, stamp). Make every RE-HOOK text big and loud.
 3. ALL on-screen text and the scoreboard at least TWICE as big as the Kai long video. Readable on a phone.
@@ -41,13 +42,13 @@ No NFL logos, team names or real uniforms. Generic red #1 jersey. No real player
 
 ## 6-column check
 1 TOPIC: PASS (same rookie check: broke vs $4.5M)
-2 SCRIPT: PASS (~1,240 words, a payoff or scoreboard change every ~40s, 12 rounds, close race 5-4)
+2 SCRIPT: PASS (~1,300 words, a payoff or scoreboard change every ~40s, 12 rounds, close race 5-4)
 3 PACKAGING: PASS (title 100/100, MANSION OR MILLIONS?)
 4 CONSISTENCY: PASS (daily slot)
 5 FIRST SECOND: PASS (HUGE "$885,000" top third, check slams, sound hit, money in line 1)
 6 NO DEAD AIR: PASS (visual on every line, RE-HOOKs marked)
 
-## Script (~1,240 spoken words. Your Kai render ran ~0.49s per word, so ≈ 10:10 talk + reactions + 20s end screen ≈ 10:45-11:00)
+## Script (~1,300 spoken words. At your render pace (~0.49s per word) ≈ 10:40 + 20s end screen = 11:00)
 
 ### COLD OPEN (0:00)
 [ON SCREEN: sound hit. Flash in a generic red #1 jersey, a giant check slams into his hands: HUGE "$885,000" top third + "2026 ROOKIE MINIMUM". Confetti, stadium roar.]
@@ -107,6 +108,8 @@ STACKS: What's the restaurant called?
 FLASH: ...He ain't name it yet.
 STACKS: What does it serve?
 FLASH: Vibes.
+STACKS: How much did you put in?
+FLASH: Enough that he calls me "partner."
 STACKS: Vibes ain't on a menu.
 FLASH: It's a concept, bro. You wouldn't get it.
 [ON SCREEN: restaurant sign falls off, "CLOSED". Counter dropping.]
@@ -200,6 +203,9 @@ STACKS: Cool. Let's see what ten years of waiting costs.
 STACKS: Same six hundred K. Start now, four and a half million. Wait ten years, two point three.
 [ON SCREEN: gap flashes red: "-$2,245,542"]
 FLASH: Waiting cost me TWO MILLION?!
+STACKS: Two million, two hundred forty-five thousand. For waiting.
+FLASH: I could buy a whole other restaurant with that.
+STACKS: Please don't.
 STACKS: The last years do the heavy lifting. You only get them if you start early.
 FLASH: But I'm young. I got time.
 STACKS: That's exactly why. Young is the time. Every year you wait, you lose your best years of growth.
@@ -248,6 +254,9 @@ FLASH: And you still take care of your mom.
 STACKS: And you still take care of your mom.
 [ON SCREEN: split screen "FLASH: BROKE AT 30" vs "STACKS: $4.5M AT 56". Final "FLASH 4 — STACKS 5"]
 FLASH: Four points though. I almost had you.
+STACKS: You did good. Gifts not loans, mom first, a real plan after football. Those were real points.
+FLASH: So I'm smart now?
+STACKS: You're four-fifths smart.
 STACKS: Almost don't pay the mansion bill.
 
 ### CLOSE (10:05)
