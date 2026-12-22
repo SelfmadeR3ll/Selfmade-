@@ -30,6 +30,10 @@ chk('5 FRAME 1: big number + motion + sound at 0:00',
     'beat 0:00 needs $number + "top third/huge" + motion verb + sound')
 chk('5 FIRST LINE has money', bool(spoken) and bool(re.search(r'\$|\d|hundred|thousand|million|billion| k\b', spoken[0], re.I)), spoken[0][:60] if spoken else 'no lines')
 chk('6 NO DEAD AIR: no beat > 3s', bool(gaps) and max(gaps) <= 3, f'longest beat gap {max(gaps) if gaps else "?"}s (rule: new beat every 3s or less)')
+tw = [m*60+sec for m, sec, body in beats if re.search(r'TWIST', body)]
+chk('7 TWIST by 0:05 (tag the beat TWIST)', bool(tw) and tw[0] <= 5, f'twist at 0:{tw[0]:02d}' if tw else 'no beat tagged TWIST')
+ec = [m*60+sec for m, sec, body in beats if re.search(r'END CARD', body)]
+chk('8 LENGTH: end card starts by 0:18 (~20s total)', bool(ec) and ec[0] <= 18, f'end card at 0:{ec[0]:02d}' if ec else 'no END CARD beat')
 w = max(len(n) for n, _, _ in res)
 for n, ok, why in res: print(f"{'PASS' if ok else 'FAIL'}  {n.ljust(w)}  {why}")
 print('\nREADY TO RENDER' if all(ok for _, ok, _ in res) else '\nNOT READY: fix the FAILs first')

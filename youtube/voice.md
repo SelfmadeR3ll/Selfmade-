@@ -29,3 +29,8 @@ Write the Short in shortcheck format (TITLE/COVER/POST header, [m:ss] ON SCREEN 
 1 Topic: two outcomes, same money. 2 Script: 35-55 words (15-22s), payoff every 2-3s, last line echoes first (loop).
 3 Packaging: title <=40 chars with a number/name, cover <=3 words, no repeats. 4 Consistency: post slot set (daily).
 5 First second: huge number top third, motion, sound; first spoken line has the money. 6 No dead air: nothing still/dark >2s, no beat >3s.
+
+## EVERY VIDEO RULE (set by the user, Dec 22)
+- Every Short: 20 seconds total (end card starts by 0:18), and the TWIST lands by 0:05. Spending/setup montage max 2 seconds.
+- Every long video: 11:00 start to finish (~1,300 spoken words at the render pace of ~0.49s/word), 12 rounds, re-hook every ~90s.
+- shortcheck.py enforces: TWIST beat <= 0:05, END CARD <= 0:18.
