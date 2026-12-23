@@ -5,6 +5,8 @@
 - Every Short: 1080x1920, 20 seconds total, end card starts by 0:18, TWIST by 0:05, setup montage max 2 seconds.
 - Every long video: 1920x1080, 11:00 start to finish (10:50-11:10) including a 20s end screen. If short, add reaction beats, zooms, stamps. Never silence or still frames.
 - All on-screen text and scoreboards big enough to read on a phone. End cards say "NEW MONEY FIGHT EVERY DAY" (never weekly).
+- First spoken word of every Short is "You", said to camera (talk to the viewer, not about yourself).
+- Cut any line that only explains. End on the punch, then the loop line, then the end card.
 - Frame 1: huge number in the top third, character already moving, sound hit. Nothing still or dark longer than 2 seconds.
 - No real people, no brand logos, "Not financial advice" on screen during money math. Clean language.
 - After every render: run ffprobe (width, height, duration) and save a frame-1 screenshot. For long videos, write down the real start time of every round. Do NOT upload anything.
@@ -27,7 +29,7 @@ POST: daily slot, same time as the Kai Short
 TREND: "how to save money" 593K searches, +110% (vidIQ, Dec 22)
 
 [0:00] ON SCREEN: HUGE "$2,000" fills the top third + "→ $0 BY MONDAY?". Paycheck slams into Flash's hand, cash flying, sound hit. Stacks on the right shaking his head.
-FLASH: Two thousand dollar check. Gone by Monday.
+FLASH (to camera): You get a two thousand dollar check. Gone by Monday.
 [0:02] ON SCREEN: 3 hard cuts, 0.6s each: shoes box flies in, food delivery bag slams down, counter crashes to red "$0".
 FLASH: Shoes. Food. Broke.
 [0:04] ON SCREEN: TWIST. Whip-pan to Stacks, glasses flash. His $2,000 bill splits into 5 slices with a pop.
@@ -53,7 +55,7 @@ POST: daily slot, same time every day
 IDEA: vidIQ Daily Idea "Why Fake Rich People Go Broke: 3 Traps" (Very high, Dec 22)
 
 [0:00] ON SCREEN: HUGE "$800/MONTH" fills the top third + "→ TO LOOK RICH?". Flash leans on a shiny car, chains swinging, cash flying, sound hit. Stacks in a plain grey hoodie on the right.
-FLASH: Eight hundred a month to look rich? Worth it.
+FLASH (to camera): You spend eight hundred a month to look rich?
 [0:02] ON SCREEN: 3 hard cuts, 0.6s each: car payment slip, designer bag, card swipe. Flash's phone flips: bank balance red "$0".
 FLASH: Car. Drip. Card. Broke.
 [0:04] ON SCREEN: TWIST. Whip-pan to Stacks in the plain hoodie. His phone pops up: "INVESTED: $800/MO". Glasses flash.
@@ -62,8 +64,7 @@ STACKS: Same eight hundred. I invest it.
 STACKS: Ten years. One thirty-eight K.
 [0:09] ON SCREEN: tow truck drags Flash's shiny car out of frame. Flash chasing it.
 FLASH: Wait... who's actually rich?
-[0:12] ON SCREEN: zoom punch, big "FLASH 0 — STACKS 1" slams across the full width, sound hit.
-STACKS: Looking rich costs money. Being rich makes it.
+[0:12] ON SCREEN: zoom punch, big "FLASH 0 — STACKS 1" slams across the full width, sound hit. Flash's jaw drops. No line, just the sound hit.
 [0:15] ON SCREEN: hard cut back to the opening frame "$800/MONTH → TO LOOK RICH?" vs "$138,468".
 STACKS: Eight hundred a month. Look rich, or get rich?
 [0:18] ON SCREEN: END CARD (2s, no voice): Flash and Stacks pointing at a big bouncing "SUBSCRIBE" + "NEW MONEY FIGHT EVERY DAY". Cha-ching. Last frame matches frame 1. Ends ~0:20.

@@ -34,6 +34,7 @@ tw = [m*60+sec for m, sec, body in beats if re.search(r'TWIST', body)]
 chk('7 TWIST by 0:05 (tag the beat TWIST)', bool(tw) and tw[0] <= 5, f'twist at 0:{tw[0]:02d}' if tw else 'no beat tagged TWIST')
 ec = [m*60+sec for m, sec, body in beats if re.search(r'END CARD', body)]
 chk('8 LENGTH: end card starts by 0:18 (~20s total)', bool(ec) and ec[0] <= 18, f'end card at 0:{ec[0]:02d}' if ec else 'no END CARD beat')
+chk('9 FIRST WORD = "You" (talk to them)', bool(spoken) and spoken[0].lower().startswith('you'), spoken[0][:50] if spoken else 'no lines')
 w = max(len(n) for n, _, _ in res)
 for n, ok, why in res: print(f"{'PASS' if ok else 'FAIL'}  {n.ljust(w)}  {why}")
 print('\nREADY TO RENDER' if all(ok for _, ok, _ in res) else '\nNOT READY: fix the FAILs first')

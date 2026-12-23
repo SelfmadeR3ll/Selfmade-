@@ -34,3 +34,5 @@ Write the Short in shortcheck format (TITLE/COVER/POST header, [m:ss] ON SCREEN 
 - Every Short: 20 seconds total (end card starts by 0:18), and the TWIST lands by 0:05. Spending/setup montage max 2 seconds.
 - Every long video: 11:00 start to finish (~1,300 spoken words at the render pace of ~0.49s/word), 12 rounds, re-hook every ~90s.
 - shortcheck.py enforces: TWIST beat <= 0:05, END CARD <= 0:18.
+- Every Short's first spoken word is "You", said to camera. Talk to the viewer, not about yourself. (shortcheck.py check 9)
+- Cut any line that only explains. End on the punch, then the loop line, then the end card.
