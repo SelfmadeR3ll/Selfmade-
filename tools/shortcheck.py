@@ -28,7 +28,7 @@ chk('5 FRAME 1: big number + motion + sound at 0:00',
     bool(beats) and times[0] == 0 and re.search(r'\$[\d,]+', first_beat) and re.search(r'TOP THIRD|HUGE|FILLS', first_beat, re.I)
     and re.search(r'slam|fly|flying|mid-|explod|crash|pop', first_beat, re.I) and re.search(r'sound', first_beat, re.I),
     'beat 0:00 needs $number + "top third/huge" + motion verb + sound')
-chk('5 FIRST LINE has money', bool(spoken) and bool(re.search(r'\$|\d|hundred|thousand|million|billion| k\b', spoken[0], re.I)), spoken[0][:60] if spoken else 'no lines')
+chk('5 FIRST LINE has money', bool(spoken) and bool(re.search(r'\$|\d|hundred|thousand|million|billion|dollar| k\b', spoken[0], re.I)), spoken[0][:60] if spoken else 'no lines')
 chk('6 NO DEAD AIR: no beat > 3s', bool(gaps) and max(gaps) <= 3, f'longest beat gap {max(gaps) if gaps else "?"}s (rule: new beat every 3s or less)')
 tw = [m*60+sec for m, sec, body in beats if re.search(r'TWIST', body)]
 chk('7 TWIST by 0:05 (tag the beat TWIST)', bool(tw) and tw[0] <= 5, f'twist at 0:{tw[0]:02d}' if tw else 'no beat tagged TWIST')
