@@ -36,3 +36,6 @@ Write the Short in shortcheck format (TITLE/COVER/POST header, [m:ss] ON SCREEN 
 - shortcheck.py enforces: TWIST beat <= 0:05, END CARD <= 0:18.
 - Every Short's first spoken word is "You", said to camera. Talk to the viewer, not about yourself. (shortcheck.py check 9)
 - Cut any line that only explains. End on the punch, then the loop line, then the end card.
+
+## WINNING FORMAT (proven Dec 24: Fake Rich Short 51.4% stayed, ~71% viewed, 987 views in 15h; top 3 older Shorts are the same shape)
+"Two bros, same money, different result." Every Short: You + same $X (0:00) -> Flash spends it in 2s -> TWIST Stacks does one smart thing (by 0:05) -> number grows -> Flash reaction -> FLASH 0 — STACKS 1 -> loop line -> end card. Titles: "Same $X ___: $0 vs $Y". Long videos paused 3 weeks (Shorts avg 833 views vs long 37).
