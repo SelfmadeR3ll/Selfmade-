@@ -41,3 +41,10 @@ Write the Short in shortcheck format (TITLE/COVER/POST header, [m:ss] ON SCREEN 
 "Two bros, same money, different result." Every Short: You + same $X (0:00) -> Flash spends it in 2s -> TWIST Stacks does one smart thing (by 0:05) -> number grows -> Flash reaction -> FLASH 0 — STACKS 1 -> loop line -> end card. Titles: "Same $X ___: $0 vs $Y". Long videos paused 3 weeks (Shorts avg 833 views vs long 37).
 - TEST RESULT (Dec 25): Bonus Short posted WITHOUT the "You..." hook line: 25% stayed (vs 51% Fake Rich with it), same 0:14 avg for those who stayed. The hook line stays in every Short. Speed up by talking OVER the action, never by cutting the line.
 - FAKE RICH at 36h (Dec 25): 1.2K views (15% above usual, second wave at ~30h), 53.1% stayed, 71.3% viewed, retention >100% until ~0:05 then slides. Posted title: "Why looking rich is the fastest way to stay poor" (bold-claim title beat a number title here). Winners = relatable identity topic + "You" accusation hook + twist by 0:05 + loop.
+
+## ENGAGEMENT RULES (every Short, added Dec 25)
+1. ON-SCREEN COMMENT QUESTION: in the loop beat (~0:15 until the end card), big bottom-third text "COMMENT: FLASH or STACKS? 👇". One-word answer only. Never over money numbers.
+2. TAG LINE: smaller "TAG YOUR FLASH 😂" under it (for shares).
+3. SEASON SCORE: under the "FLASH 0 — STACKS 1" slam, the running "SEASON 1: FLASH x — STACKS y" ticks up. Post in episode order. Once in a while Flash WINS an episode (e.g. Stacks too cheap to enjoy anything); still verified math.
+4. LET FLASH HAVE A POINT: give Flash one real argument ("I actually ENJOY my car") so viewers pick sides. Math still wins.
+5. FIRST HOUR: pin the comment ("Flash or Stacks? 👇" / "Tag your Flash"), reply to and heart every comment, sometimes in character ("Stacks here. Scoreboard don't lie 🤓").

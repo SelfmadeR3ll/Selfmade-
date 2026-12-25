@@ -1,6 +1,6 @@
 TITLE: Why Panic Selling Costs You $3,400
 COVER: SELL OR HOLD?
-POST: daily slot, same time every day
+POST: daily slot, same time every day. SEASON 1 EPISODE 4 (post in episode order so the season score is right)
 FORMAT: winning format WITH the "You..." hook line (bonus test without it: 25% stayed vs 51% with it)
 TOPIC: short-term (panic selling) vs long-term (holding)
 HOOK (hookscore.py 64, The Statistic; old hook scored 43): the choice and the $3,400 cost are in the first line, the answer is not.
@@ -17,7 +17,7 @@ STACKS: Five months later? Back to a new high.
 FLASH: I lost thirty-four hundred for NOTHING?
 [0:12] ON SCREEN: Stacks shrugs, spoon in mouth. Text pops: "THE LOSS IS REAL WHEN YOU SELL".
 STACKS: You only lock in the loss when you sell.
-[0:14] ON SCREEN: zoom punch, big "FLASH 0 — STACKS 1" slams across the full width, sound hit. Flash's jaw drops.
-[0:15] ON SCREEN: hard cut back to the opening frame "$10,000 INVESTED → CRASH -34%" vs "SELL: $6,600 / WAIT: $10,000+".
+[0:14] ON SCREEN: zoom punch, big "FLASH 0 — STACKS 1" slams across the full width, sound hit. Right under it, smaller, the SEASON SCORE ticks up: "SEASON 1: FLASH 0 — STACKS 3" → "STACKS 4" (episode 4). Flash's jaw drops.
+[0:15] ON SCREEN: hard cut back to the opening frame "$10,000 INVESTED → CRASH -34%" vs "SELL: $6,600 / WAIT: $10,000+". ENGAGEMENT (bottom third, never over the money numbers): big "COMMENT: FLASH or STACKS? 👇" + smaller "TAG YOUR FLASH 😂". Both stay up until the end card.
 STACKS: Same ten thousand. Sell and lose thirty-four hundred, or wait?
 [0:18] ON SCREEN: END CARD (2s, no voice): Flash and Stacks pointing at a big bouncing "SUBSCRIBE" + "NEW MONEY FIGHT EVERY DAY". Cha-ching. Last frame matches frame 1. Ends ~0:20.

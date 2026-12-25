@@ -1,6 +1,6 @@
 TITLE: Why AI Won't Make You $100 a Day
 COVER: SCAM OR RAISE?
-POST: daily slot, same time every day
+POST: daily slot, same time every day. SEASON 1 EPISODE 3 (post in episode order so the season score is right)
 FORMAT: winning recipe (call-out hook + same tool, two results + twist by 0:05 + loop)
 HOOK (hookscore.py 74 STRONG, The Question): same tool, two bros, a loss and a gain, then "How?"
 RULES: $997 course and $5,000 raise are EXAMPLES, labeled on screen. No real AI brand logos or names, no real course or person. We don't say AI can't help you earn; we say get-rich-quick courses aren't the way.
@@ -17,7 +17,7 @@ STACKS: Five K more a year.
 FLASH: Zero?!
 [0:12] ON SCREEN: text slams: "AI DOESN'T PAY YOU. IT MAKES YOU WORTH MORE."
 STACKS: AI won't pay you. It gets you paid.
-[0:14] ON SCREEN: zoom punch, big "FLASH 0 — STACKS 1" slams across the full width, sound hit. Flash's jaw drops.
-[0:15] ON SCREEN: hard cut back to the opening frame "-$997 vs +$5,000 / SAME AI. 2 BROS.".
+[0:14] ON SCREEN: zoom punch, big "FLASH 0 — STACKS 1" slams across the full width, sound hit. Right under it, smaller, the SEASON SCORE ticks up: "SEASON 1: FLASH 0 — STACKS 2" → "STACKS 3" (episode 3). Flash's jaw drops.
+[0:15] ON SCREEN: hard cut back to the opening frame "-$997 vs +$5,000 / SAME AI. 2 BROS.". ENGAGEMENT (bottom third, never over the money numbers): big "COMMENT: FLASH or STACKS? 👇" + smaller "TAG YOUR FLASH 😂". Both stay up until the end card.
 STACKS: Same AI. Lose nine ninety-seven, or raise?
 [0:18] ON SCREEN: END CARD (2s, no voice): Flash and Stacks pointing at a big bouncing "SUBSCRIBE" + "NEW MONEY FIGHT EVERY DAY". Cha-ching. Last frame matches frame 1. Ends ~0:20.
