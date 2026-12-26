@@ -2,7 +2,7 @@
 import * as THREE from "three";
 import { worldMat } from "../../kit/light";
 import { paintedWood } from "../../kit/painted_wood";
-import { buildCube } from "./cube";
+import { buildCube, faceCanvas, tex } from "./cube";
 
 export const OFFSET = { room: 0, market: 30, hall: 60, inside: 90 } as const;
 const box = (w: number, h: number, d: number, mat: THREE.Material, p: [number, number, number]) => { const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat); m.position.set(...p); m.castShadow = true; m.receiveShadow = true; return m; };
@@ -30,9 +30,9 @@ export const buildMarket = () => {
   const awn = new THREE.Mesh(new THREE.BoxGeometry(3.4, 0.08, 1.8), worldMat("#c4453a")); awn.position.set(X, 3.0, -1.9); awn.rotation.x = 0.25; g.add(awn);
   for (const [dx, dz] of [[-2.6, -1.2], [2.4, -1.4], [-2.2, -2.2]] as [number, number][]) g.add(box(0.7, 0.7, 0.7, wood, [X + dx, 0.35, dz]));
   const cube = buildCube(0.4, 0.8); cube.position.set(X, 0.94, 0); g.add(cube);
-  const lamp = new THREE.PointLight("#ffb050", 4, 8, 1.6); lamp.position.set(X + 0.8, 2.2, 0.4); g.add(lamp);
+  const lamp = new THREE.PointLight("#ffb050", 4, 8, 1.6); lamp.position.set(X + 1.9, 2.9, -0.8); g.add(lamp);
   const bulb = new THREE.Mesh(new THREE.SphereGeometry(0.1, 12, 12), new THREE.MeshBasicMaterial({ color: "#ffd27a" })); bulb.position.copy(lamp.position); bulb.userData.noInk = true; g.add(bulb);
-  return { g, lamp: [X + 0.8, 2.2, 0.4] as [number, number, number] };
+  return { g, lamp: [X + 1.9, 2.9, -0.8] as [number, number, number] };
 };
 
 export const buildHall = () => {
@@ -65,16 +65,22 @@ export const buildChains = (parent: THREE.Object3D) => {
 };
 
 export const buildInside = () => {
-  const g = new THREE.Group(), X = OFFSET.inside, plates: THREE.Mesh[] = [];
-  const dark = worldMat("#2c2050"), gold = worldMat("#e0a83a", { emissive: "#ffb83a", e: 0.9 }), brass = worldMat("#b8862e", { shine: 0.8 });
-  g.add(flat(8, 8, dark, [-Math.PI / 2, 0, 0], [X, -1.5, 0]), flat(8, 8, dark, [Math.PI / 2, 0, 0], [X, 4, 0]));
-  for (const [rx, ry, p] of [[0, 0, [X, 1.25, -4]], [0, Math.PI, [X, 1.25, 4]], [0, Math.PI / 2, [X - 4, 1.25, 0]], [0, -Math.PI / 2, [X + 4, 1.25, 0]]] as [number, number, [number, number, number]][]) g.add(flat(8, 5.5, dark, [rx, ry, 0], p));
-  // glowing maze lines on the floor (the inside face of the cube)
-  for (let i = 0; i < 14; i++) { const w = 0.06, l = 1 + (i * 37 % 5) * 0.6, horiz = i % 2 === 0; g.add(box(horiz ? l : w, 0.03, horiz ? w : l, gold, [X - 3 + (i * 53 % 60) / 10, -1.47, -3 + (i * 29 % 60) / 10])); }
-  // sliding plates: each moves along x on rails; gears turn
-  for (let i = 0; i < 6; i++) { const p = box(1.8, 0.5, 0.5, brass, [X, i * 0.45 - 1, -1.4 + (i % 3) * 1.4]); g.add(p); plates.push(p); }
-  const gears: THREE.Mesh[] = []; for (let i = 0; i < 4; i++) { const t = new THREE.Mesh(new THREE.CylinderGeometry(0.55, 0.55, 0.14, 12), brass); t.rotation.x = Math.PI / 2; t.position.set(X - 2.4 + i * 1.6, 1.4 + (i % 2) * 0.8, -3.7); t.castShadow = true; g.add(t); gears.push(t); }
-  const l1 = new THREE.PointLight("#ffb83a", 6, 14, 1.4); l1.position.set(X, 2.6, 0); g.add(l1);
-  const l2 = new THREE.PointLight("#9a7aff", 2, 10, 1.6); l2.position.set(X + 2, 0.5, 2); g.add(l2);
-  return { g, plates, gears, update: (F: number) => { plates.forEach((p, i) => { p.position.x = X + Math.sin(F * 0.05 + i * 1.3) * 1.6; }); gears.forEach((t, i) => { t.rotation.y = F * 0.06 * (i % 2 ? -1 : 1); }); } };
+  const g = new THREE.Group(), X = OFFSET.inside, plates: THREE.Mesh[] = [], gears: THREE.Mesh[] = [];
+  const mazeMat = (seed: number, e: number) => new THREE.MeshStandardMaterial({ map: tex(faceCanvas(seed, false)), emissiveMap: tex(faceCanvas(seed, true)), emissive: new THREE.Color("#ffb83a"), emissiveIntensity: e, roughness: 0.5, metalness: 0.1 });
+  const brass = worldMat("#c8962e", { shine: 0.8 }), dark = worldMat("#241a44");
+  // floor = the inside of one face (big glowing maze); four tall walls = four more faces; a ceiling = the sixth
+  g.add(flat(8, 8, mazeMat(11, 1.6), [-Math.PI / 2, 0, 0], [X, 0, 0]));
+  g.add(flat(8, 8, mazeMat(17, 0.9), [Math.PI / 2, 0, 0], [X, 5, 0]));
+  for (const [ry, p2] of [[0, [X, 2.5, -4]], [Math.PI, [X, 2.5, 4]], [Math.PI / 2, [X - 4, 2.5, 0]], [-Math.PI / 2, [X + 4, 2.5, 0]]] as [number, [number, number, number]][]) g.add(flat(8, 5, mazeMat(23 + Math.round(ry * 3), 1.1), [0, ry, 0], p2));
+  // six sliding plates in dark channels, each with a numeral on top
+  const NUM = ["I", "II", "III", "IV", "V", "VI"];
+  for (let i = 0; i < 6; i++) { const z = -2.5 + i * 1.0;
+    g.add(box(7, 0.04, 0.9, worldMat("#3a2a10", { emissive: "#7a5410", e: 0.8 }), [X, 0.02, z]));
+    const pl = box(2.2, 0.4, 0.8, worldMat("#e0ac3a", { emissive: "#ffb83a", e: 0.4, shine: 0.6 }), [X, 0.24, z]); g.add(pl); plates.push(pl);
+    const lab = sign(NUM[i], 0.7, 0.5, "#c8962e", "#2a1a08", [0, 0.206, 0]); lab.rotation.x = -Math.PI / 2; pl.add(lab); }
+  // a ring of turning gears in the middle and two pillars
+  for (let i = 0; i < 3; i++) { const t = new THREE.Mesh(new THREE.CylinderGeometry(0.7 - i * 0.15, 0.7 - i * 0.15, 0.16, 14), brass); t.position.set(X + (i - 1) * 1.8, 2.2 + (i % 2) * 0.5, -3.7); t.rotation.x = Math.PI / 2; t.castShadow = true; g.add(t); gears.push(t); }
+  const l1 = new THREE.PointLight("#ffb83a", 26, 22, 1.2); l1.position.set(X, 3.4, 0); g.add(l1);
+  const l2 = new THREE.PointLight("#ffd9a0", 9, 14, 1.4); l2.position.set(X + 1.5, 1.2, 2.5); g.add(l2);
+  return { g, plates, gears, update: (F: number) => { plates.forEach((p, i) => { p.position.x = X + Math.sin(F * 0.06 + i * 1.1) * 2.2; }); gears.forEach((t, i) => { t.rotation.y = F * 0.07 * (i % 2 ? -1 : 1); }); } };
 };

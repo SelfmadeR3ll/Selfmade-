@@ -52,12 +52,19 @@ export const mountWorld = (scene: THREE.Scene, gl: THREE.WebGLRenderer) => {
   const places: Record<Place, THREE.Object3D> = { room: root, market: mk.g, hall: hl.g, inside: ins.g };
   for (const k of ["market", "hall", "inside"] as const) { inkOutline(places[k], { width: 0.02, min: 3.2, max: 7 }); }
   scene.add(root, mk.g, hl.g, ins.g);
+  // the pin grid: a see-through grid with a silver pin at every crossing, laid over the visitor's face (a billboard)
+  const pc = document.createElement("canvas"); pc.width = pc.height = 512; { const g = pc.getContext("2d")!; g.translate(256, 256); g.beginPath(); g.arc(0, 0, 250, 0, 7); g.clip(); g.translate(-256, -256);
+    g.strokeStyle = "rgba(24,20,40,0.9)"; g.lineWidth = 6; for (let i = 32; i < 512; i += 64) { g.beginPath(); g.moveTo(i, 0); g.lineTo(i, 512); g.moveTo(0, i); g.lineTo(512, i); g.stroke(); }
+    for (let x = 32; x < 512; x += 64) for (let y = 32; y < 512; y += 64) { g.fillStyle = "#e8eaf6"; g.strokeStyle = "#16121f"; g.lineWidth = 4; g.beginPath(); g.arc(x, y, 9, 0, 7); g.fill(); g.stroke(); } }
+  const pt = new THREE.CanvasTexture(pc); pt.colorSpace = THREE.SRGBColorSpace;
+  const pins = new THREE.Mesh(new THREE.PlaneGeometry(0.5, 0.5), new THREE.MeshBasicMaterial({ map: pt, transparent: true, depthWrite: false })); pins.visible = false; pins.userData.noInk = true; pins.renderOrder = 5; hl.g.add(pins);
   const BG: Record<Place, string> = { room: "#1d2d66", market: "#2c3b7a", hall: "#120d2a", inside: "#0d0a1c" };
   const LAMP: Record<Place, [number, number, number]> = { room: [cx, TABLE.top + 0.25, cz], market: mk.lamp, hall: hl.lamp, inside: [OFFSET.inside, 2.4, 0] };
   const LCOL: Record<Place, string> = { room: "#ffb050", market: "#ffb050", hall: "#ff7a3a", inside: "#ffb83a" };
   const AMB: Record<Place, [string, string]> = { room: ["#c6d2f6", "#7284c0"], market: ["#c6d2f6", "#7a88c8"], hall: ["#c8c4f6", "#9a96d8"], inside: ["#e0d0f6", "#9a8ad0"] };
   const chars = new THREE.Group(); chars.scale.setScalar(D_SCALE); scene.add(chars);
-  return { root, L, chars, cube, chainsFn, hallCube: hl.cube, hallGlow: hl.glow,
+  const setPins = (h: [number, number, number] | null, camPos: THREE.Vector3) => { pins.visible = !!h; if (!h) return; const c = new THREE.Vector3(...h), dir = camPos.clone().sub(c).normalize(); pins.position.copy(c.add(dir.multiplyScalar(0.27))); pins.lookAt(camPos); };
+  return { root, L, chars, cube, chainsFn, setPins, hallCube: hl.cube, hallGlow: hl.glow,
     setPlace: (p: Place) => { (Object.keys(places) as Place[]).forEach((k) => { places[k].visible = k === p; }); scene.background = new THREE.Color(BG[p]); },
     update: (F: number, cam: THREE.PerspectiveCamera) => { scene.userData.camera = cam; L.fit(cam, 26, 10); INK.color.set("#070b1e");
       candle.intensity = 3.2 * (1 + 0.05 * Math.sin(F * 0.7) + 0.03 * Math.sin(F * 1.9)); flame.scale.y = 1.5 + 0.12 * Math.sin(F * 0.8); ins.update(F); hl.cube.rotation.y = 0.5 + F * 0.02; },

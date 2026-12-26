@@ -1,5 +1,5 @@
 // Pinhead Short · LAYOUT: where things are, as plain numbers. Metres. x right, y up, z towards the camera. 1 D (head width) = D_SCALE m.
-export const FPS = 30, WIDTH = 1080, HEIGHT = 1920, FRAMES = 1939;
+export const FPS = 30, WIDTH = 1080, HEIGHT = 1920, FRAMES = 1936;
 export const D_SCALE = 0.5;
 export const m2D = (m: number) => m / D_SCALE;
 

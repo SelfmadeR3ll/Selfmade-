@@ -6,7 +6,7 @@ import { useThree } from "@react-three/fiber";
 import * as THREE from "three";
 import { buildCharacter, disposeCharacter, type Env } from "../../kit/character/build";
 import { mountWorld } from "./world";
-import { castAt } from "./pose";
+import { castAt, visitorHeadM } from "./pose";
 import { camAt, placeAt, segAt } from "./shots";
 import { WIDTH, HEIGHT, FRAMES } from "./layout";
 import { WORDS, TOTAL } from "./words";
@@ -25,6 +25,7 @@ const Inner: React.FC = () => {
   // chains (hall rows 9-12, held to row 18): 0 -> 7 links, the last ones fly in
   const k = place !== "hall" ? 0 : row < 9 ? 0 : row === 9 ? 7 * Math.min(1, (F - (segAt(F).f0)) / 90) : row <= 17 ? 7 : row === 18 ? 7 : 0;
   W.chainsFn(row >= 9 && row <= 18 ? Math.max(k, row > 9 ? 7 : k) : 0, new THREE.Vector3(OFFSET.hall, 1.15, -0.1), F);
+  W.setPins(place === "hall" ? visitorHeadM(F) : null, cam.position);
   const camD = W.chars.worldToLocal(cam.position.clone()), keyD = W.L.sunDir.clone();
   const env: Env = { cam: [camD.x, camD.y, camD.z], light: [keyD.x, keyD.y, keyD.z], shadow: "#0a1026", shadowStrength: 0.5, shadowLength: 1.0 };
   useLayoutEffect(() => {

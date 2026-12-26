@@ -4,7 +4,8 @@ import { blinkAt } from "../../kit/character/motion";
 import type { Style3 } from "../../kit/character/build";
 import { CAPTAIN, FRIEND_A, FRIEND_B, VISITOR } from "./cast";
 import { TABLE, CAPTAIN_AT, D_SCALE, m2D } from "./layout";
-import { SENT, TOTAL } from "./words";
+import { SENT, TOTAL, WORDS } from "./words";
+import { talk } from "../../kit/character/motion";
 import { segAt, type Place } from "./shots";
 import { OFFSET } from "./places";
 
@@ -29,8 +30,9 @@ const down = (turn: number) => (c: V3): Arms => ({ R: local(c, turn, 0.62, -0.1,
 /** the captain behind the table, both hands flat on it (rows 1-3, 6, 7) */
 export function captainTable(f: number): Pose3 {
   const g = 0.04, y = m2D(TABLE.top + HAND_R + 0.001), zt = m2D(TABLE.at[1] - TABLE.d / 2 + 0.12), W = f < 20 ? 0 : Math.sin(f * 0.2);
-  const p = stand(f, CAPTAIN.face, CAPTAIN_AT[0], CAPTAIN_AT[1], g, () => ({ R: [m2D(0.3), y, zt], L: [m2D(-0.3), y, zt] }), { lean: 0.1, tilt: 0.08 });
-  return { ...p, bend: [0, 0.08 + 0.008 * W] };
+  const rw = segAt(f).row, fc: Face = rw <= 3 ? { ...CAPTAIN.face, lid: 0.8, brows: { ang: -0.15, height: -0.03 } } : rw === 6 ? { ...CAPTAIN.face, mouth: "smirk", lid: 0.35 } : rw === 7 ? { ...CAPTAIN.face, lid: 0.1, brows: { ang: -0.2, height: 0.06 }, mouth: "line" } : CAPTAIN.face;
+  const p = stand(f, fc, CAPTAIN_AT[0], CAPTAIN_AT[1], g, () => ({ R: [m2D(0.3), y, zt], L: [m2D(-0.3), y, zt] }), { lean: 0.1, tilt: 0.08 });
+  return { ...p, bend: [0, 0.08 + 0.008 * W], head: { ...(p.head ?? {}), tilt: 0.14 + 0.05 * Math.sin(f * 0.08), turn: 0.12 * Math.sin(f * 0.05), dy: -0.03 } };
 }
 export const captainAt = (place: Place, F: number): Pose3 | null => {
   const f = F, row = segAt(F).row;
@@ -45,7 +47,8 @@ export const captainAt = (place: Place, F: number): Pose3 | null => {
 };
 export const friend = (which: "A" | "B", F: number): Pose3 => {
   const A = which === "A", row = segAt(F).row, f = F, laugh = row === 4 || row === 5 || row === 11, x = OFFSET.market + (A ? -1.2 : 1.25), turn = A ? 0.55 : -0.55;
-  return stand(f, { ...(A ? FRIEND_A : FRIEND_B).face, mouth: laugh ? "laugh" : "smile", eyes: laugh ? "arc" : "moon" }, x, -0.9, turn,
+  const i0 = SENT[4].i0, tk = A && row === 5 ? talk(f, WORDS.slice(i0, i0 + 3)) : null, fa: Face = tk?.talking ? { ...FRIEND_A.face, mouth: "talk", talk: tk.mouth, eyes: "moon" } : { ...(A ? FRIEND_A : FRIEND_B).face, mouth: laugh ? "laugh" : "smile", eyes: laugh ? "arc" : "moon" };
+  return stand(f, fa, x, -0.9, turn,
     (c) => ({ R: local(c, turn, 0.55, 0.3 + (laugh ? 0.2 * Math.sin(f * 1.2) : 0), 0.4), L: local(c, turn, -0.55, laugh ? 0.5 : -0.1, 0.3) }), { shake: laugh ? 1 : 0, tilt: A ? 0.1 : -0.1, blink: A ? [30, 66] : [38, 70] });
 };
 /** the visitor: walks in from the dark (row 17), stands over the captain, then stands alone (row 19) */
@@ -61,3 +64,7 @@ export const castAt = (F: number, place: Place): { pose: Pose3; style: Style3 }[
   if (place === "hall") { const v = visitorAt(F); if (v) out.push({ pose: v, style: VISITOR.style }); }
   return out;
 };
+
+/** the visitor's head centre in world metres (for the pin grid laid over its face) */
+export const visitorHeadM = (F: number): [number, number, number] | null => { const v = visitorAt(F); if (!v) return null;
+  return [v.hips[0] * D_SCALE, (v.hips[1] + DIM.chin + DIM.headH / 2 + 0.02) * D_SCALE, v.hips[2] * D_SCALE]; };

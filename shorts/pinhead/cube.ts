@@ -2,7 +2,7 @@
 import * as THREE from "three";
 import { roundedBox } from "../../kit/materials";
 
-const faceCanvas = (seed: number, glow: boolean) => {
+export const faceCanvas = (seed: number, glow: boolean) => {
   const S = 512, c = document.createElement("canvas"); c.width = c.height = S; const g = c.getContext("2d")!;
   let s = seed * 9301 + 49297; const rnd = () => { s = (s * 9301 + 49297) % 233280; return s / 233280; };
   g.fillStyle = glow ? "#000" : "#17110f"; g.fillRect(0, 0, S, S);
@@ -17,7 +17,7 @@ const faceCanvas = (seed: number, glow: boolean) => {
   g.beginPath(); g.arc(S / 2, S / 2, 40, 0, 7); g.lineWidth = 8; g.stroke();            // a ring in the middle of each face
   return c;
 };
-const tex = (c: HTMLCanvasElement, srgb = true) => { const t = new THREE.CanvasTexture(c); if (srgb) t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; return t; };
+export const tex = (c: HTMLCanvasElement, srgb = true) => { const t = new THREE.CanvasTexture(c); if (srgb) t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; return t; };
 
 /** the cube, origin at the centre of its base. `glow` 0-1 = how bright the gold lines are */
 export const buildCube = (size: number, glow = 1) => {
