@@ -48,3 +48,9 @@ Write the Short in shortcheck format (TITLE/COVER/POST header, [m:ss] ON SCREEN 
 3. SEASON SCORE: under the "FLASH 0 — STACKS 1" slam, the running "SEASON 1: FLASH x — STACKS y" ticks up. Post in episode order. Once in a while Flash WINS an episode (e.g. Stacks too cheap to enjoy anything); still verified math.
 4. LET FLASH HAVE A POINT: give Flash one real argument ("I actually ENJOY my car") so viewers pick sides. Math still wins.
 5. FIRST HOUR: pin the comment ("Flash or Stacks? 👇" / "Tag your Flash"), reply to and heart every comment, sometimes in character ("Stacks here. Scoreboard don't lie 🤓").
+
+## BLUNT COMMENT LINES (rotate; blunt, never fake promises/threats/false facts)
+- "Be honest. You're Flash. 👇"  - "Defend Flash. I dare you. 👇"  - "Number only. 👇"
+- "Stacks is corny. Change my mind. 👇"  - "Wrong answers get roasted. 👇"  - "How many you got open rn? Be honest 👇"
+- "Your peace or $50K? Defend it 👇"  - "DRIP or RICH? Pick one 👇"
+TOPIC RULE (Dec 26 data): everyday money you LIVE (paycheck, looking rich, delivery, rent, apps) beats investing ideas you have to THINK about (10 best days: 32% stayed). Lead with everyday; wrap investing in an everyday hook.
