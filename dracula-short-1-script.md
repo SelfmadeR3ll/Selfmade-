@@ -3,7 +3,7 @@
 Status: DRAFT for your approval (kit stop 1+2). Lore: the invitation rule is in Stoker's 1897 novel (public domain); we do NOT claim Stoker invented it (Carmilla may predate it).
 
 ## Voice script (one sentence per line)
-You said two words at your own front door, and a stranger walked in.
+POV: Nobody tells you a vampire cannot enter your home until one person says one word, and your whole family will die when they do.
 It was a cold night, and you lived there with your brother.
 Someone knocked three times, and through the glass you saw a pale gentleman smiling in the dark.
 Your gut said no, but your brother laughed, "It's only a doorstep."
