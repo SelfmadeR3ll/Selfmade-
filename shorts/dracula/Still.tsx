@@ -6,7 +6,6 @@ import { useThree } from "@react-three/fiber";
 import * as THREE from "three";
 import { buildCharacter, disposeCharacter, type Env } from "../../kit/character/build";
 import { mountWorld } from "./world";
-import { stillCast } from "./pose";
 import type { Place, Shot } from "./layout";
 
 const Inner: React.FC<{ place: Place; shot: Shot; f: number }> = ({ place, shot, f }) => {
@@ -16,11 +15,11 @@ const Inner: React.FC<{ place: Place; shot: Shot; f: number }> = ({ place, shot,
   useEffect(() => { advance(performance.now()); requestAnimationFrame(() => { advance(performance.now()); continueRender(handle); }); }, [handle, advance]);
   W.setPlace(place);
   cam.position.set(...shot.pos); cam.up.set(0, 1, 0); cam.lookAt(new THREE.Vector3(...shot.target)); cam.fov = shot.fov; cam.near = 0.05; cam.far = 200; cam.updateProjectionMatrix(); cam.updateMatrixWorld();
-  W.update(f, cam);
+  W.update(f, cam, { open: 0, lamp: 1, glowStep: 0, glowHall: 0 });
   const camD = W.chars.worldToLocal(cam.position.clone()), keyD = W.L.sunDir.clone();
   const env: Env = { cam: [camD.x, camD.y, camD.z], light: [keyD.x, keyD.y, keyD.z], shadow: "#0a1026", shadowStrength: 0.5, shadowLength: 1.0 };
   useLayoutEffect(() => {
-    const gs = stillCast(place, f).map((c) => buildCharacter(c.pose, c.style, env)); gs.forEach((g) => W.chars.add(g)); W.siteLight(W.chars, place); invalidate();
+    const gs = [].map((c) => buildCharacter(c.pose, c.style, env)); gs.forEach((g) => W.chars.add(g)); W.siteLight(W.chars, place); invalidate();
     return () => gs.forEach((g) => { W.chars.remove(g); disposeCharacter(g); });
   });
   return null;
