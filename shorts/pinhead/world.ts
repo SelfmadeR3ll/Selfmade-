@@ -5,6 +5,8 @@ import { paintedWood } from "../../kit/painted_wood";
 import { inkOutline, INK } from "../../kit/ink";
 import { applySiteLight, type Lamp } from "../../kit/character/paint";
 import { buildCube } from "./cube";
+import { buildMarket, buildHall, buildInside, buildChains, OFFSET } from "./places";
+import type { Place } from "./shots";
 import { ROOM, TABLE, CUBE, CANDLE, D_SCALE } from "./layout";
 
 const box = (w: number, h: number, d: number, mat: THREE.Material, p: [number, number, number]) => { const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat); m.position.set(...p); m.castShadow = true; m.receiveShadow = true; return m; };
@@ -46,15 +48,21 @@ export const mountWorld = (scene: THREE.Scene, gl: THREE.WebGLRenderer) => {
   root.add(holder, wax, flame, candle);
   root.traverse((o) => { if ((o as THREE.Mesh).isMesh) (o as THREE.Mesh).receiveShadow = true; });
   inkOutline(root, { width: 0.02, min: 3.2, max: 7 });
-  scene.add(root);
+  const mk = buildMarket(), hl = buildHall(), ins = buildInside(), chainsFn = buildChains(hl.g);
+  const places: Record<Place, THREE.Object3D> = { room: root, market: mk.g, hall: hl.g, inside: ins.g };
+  for (const k of ["market", "hall", "inside"] as const) { inkOutline(places[k], { width: 0.02, min: 3.2, max: 7 }); }
+  scene.add(root, mk.g, hl.g, ins.g);
+  const BG: Record<Place, string> = { room: "#1d2d66", market: "#2c3b7a", hall: "#120d2a", inside: "#0d0a1c" };
+  const LAMP: Record<Place, [number, number, number]> = { room: [cx, TABLE.top + 0.25, cz], market: mk.lamp, hall: hl.lamp, inside: [OFFSET.inside, 2.4, 0] };
+  const LCOL: Record<Place, string> = { room: "#ffb050", market: "#ffb050", hall: "#ff7a3a", inside: "#ffb83a" };
+  const AMB: Record<Place, [string, string]> = { room: ["#c6d2f6", "#7284c0"], market: ["#c6d2f6", "#7a88c8"], hall: ["#c8c4f6", "#9a96d8"], inside: ["#e0d0f6", "#9a8ad0"] };
   const chars = new THREE.Group(); chars.scale.setScalar(D_SCALE); scene.add(chars);
-  const candlePos = new THREE.Vector3(cx, TABLE.top + 0.25, cz);
-  return { root, L, chars, cube,
+  return { root, L, chars, cube, chainsFn, hallCube: hl.cube, hallGlow: hl.glow,
+    setPlace: (p: Place) => { (Object.keys(places) as Place[]).forEach((k) => { places[k].visible = k === p; }); scene.background = new THREE.Color(BG[p]); },
     update: (F: number, cam: THREE.PerspectiveCamera) => { scene.userData.camera = cam; L.fit(cam, 26, 10); INK.color.set("#070b1e");
-      candle.intensity = 3.2 * (1 + 0.05 * Math.sin(F * 0.7) + 0.03 * Math.sin(F * 1.9)); flame.scale.y = 1.5 + 0.12 * Math.sin(F * 0.8);
-      cube.rotation.y = 0.5 + F * 0.0; },
-    siteLight: (group: THREE.Object3D) => { const p = group.worldToLocal(candlePos.clone());
-      const lamps: Lamp[] = [{ pos: [p.x, p.y, p.z], color: "#ffb050", strength: 1.25, reach: 5 / D_SCALE }];
-      applySiteLight(group, { color: "#c6d2f6", ambient: "#7284c0", lamps }); },
+      candle.intensity = 3.2 * (1 + 0.05 * Math.sin(F * 0.7) + 0.03 * Math.sin(F * 1.9)); flame.scale.y = 1.5 + 0.12 * Math.sin(F * 0.8); ins.update(F); hl.cube.rotation.y = 0.5 + F * 0.02; },
+    siteLight: (group: THREE.Object3D, p: Place, boost = 1) => { const q = group.worldToLocal(new THREE.Vector3(...LAMP[p]));
+      const lamps: Lamp[] = [{ pos: [q.x, q.y, q.z], color: LCOL[p], strength: 1.25 * boost, reach: 5 / D_SCALE }];
+      applySiteLight(group, { color: AMB[p][0], ambient: AMB[p][1], lamps }); },
   };
 };
