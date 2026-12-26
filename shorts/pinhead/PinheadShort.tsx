@@ -1,6 +1,6 @@
 // Pinhead Short · THE SHOT. Order inside every frame: camera → light with that camera → characters (a pure function of the frame).
 import React, { useEffect, useLayoutEffect, useMemo, useState } from "react";
-import { AbsoluteFill, Audio, continueRender, delayRender, staticFile, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Audio, continueRender, delayRender, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { ThreeCanvas } from "@remotion/three";
 import { useThree } from "@react-three/fiber";
 import * as THREE from "three";
@@ -9,21 +9,21 @@ import { mountWorld } from "./world";
 import { castAt, visitorHeadM } from "./pose";
 import { camAt, placeAt, segAt, forceSeg } from "./shots";
 import { WIDTH, HEIGHT, FRAMES } from "./layout";
-import { WORDS, TOTAL } from "./words";
+import { WORDS, TOTAL, SENT } from "./words";
 import { OFFSET } from "./places";
 
-const Inner: React.FC<{ F: number; seg: number | null }> = ({ F, seg }) => {
+const Inner: React.FC<{ F: number; seg: number | null; camO?: MapItem["cam"] }> = ({ F, seg, camO }) => {
   forceSeg(seg);
   const { camera, scene, gl, advance, invalidate } = useThree(), cam = camera as THREE.PerspectiveCamera;
   const W = useMemo(() => mountWorld(scene, gl), [scene, gl]);
   const [handle] = useState(() => delayRender("room"));
   useEffect(() => { advance(performance.now()); requestAnimationFrame(() => { advance(performance.now()); continueRender(handle); }); }, [handle, advance]);
-  const place = placeAt(F), s = camAt(F), row = segAt(F).row;
+  const place = placeAt(F), s = camO ?? camAt(F), row = segAt(F).row;
   W.setPlace(place);
   cam.position.set(...s.pos); cam.up.set(0, 1, 0); cam.lookAt(new THREE.Vector3(...s.target)); cam.fov = s.fov; cam.near = 0.05; cam.far = 200; cam.updateProjectionMatrix(); cam.updateMatrixWorld();
   W.update(F, cam);
   // chains (hall rows 9-12, held to row 18): 0 -> 7 links, the last ones fly in
-  const k = place !== "hall" ? 0 : row < 9 ? 0 : row === 9 ? 7 * Math.min(1, (F - (segAt(F).f0)) / 90) : row <= 17 ? 7 : row === 18 ? 7 : 0;
+  const k = place !== "hall" ? 0 : row < 9 ? 0 : row === 9 ? 7 * Math.min(1, (F - SENT[8].f0) / 90) : row <= 17 ? 7 : row === 18 ? 7 : 0;
   W.chainsFn(row >= 9 && row <= 18 ? Math.max(k, row > 9 ? 7 : k) : 0, new THREE.Vector3(OFFSET.hall, 1.15, -0.1), F);
   W.setPins(place === "hall" ? visitorHeadM(F) : null, cam.position);
   const camD = W.chars.worldToLocal(cam.position.clone()), keyD = W.L.sunDir.clone();
@@ -48,13 +48,13 @@ const Subscribe: React.FC<{ F: number }> = ({ F }) => {
   return <div style={{ position: "absolute", left: 50, right: 50, top: 210, textAlign: "center", fontFamily: "Impact, 'Arial Black', sans-serif", fontSize: 64, lineHeight: 1.1, color: "#ffd24a", WebkitTextStroke: "7px #0a0a14", paintOrder: "stroke fill", textTransform: "uppercase" }}>Subscribe, and comment who you want next</div>;
 };
 
-export type MapItem = { F: number; seg?: number };
+export type MapItem = { F: number; seg?: number; cam?: { pos: [number, number, number]; target: [number, number, number]; fov: number } };
 /** map: render only these frames (in this order): a normal frame, or a "tail" = frame F drawn as if shot `seg` still continued */
 export const PinheadShort: React.FC<{ noCaptions?: boolean; audio?: boolean; map?: MapItem[] }> = ({ noCaptions, audio = true, map }) => {
-  const cf = useCurrentFrame(), it = map ? map[Math.min(cf, map.length - 1)] : { F: cf, seg: undefined }, F = it.F;
+  const { width, height } = useVideoConfig(), cf = useCurrentFrame(), it = map ? map[Math.min(cf, map.length - 1)] : { F: cf, seg: undefined }, F = it.F;
   return (
   <AbsoluteFill style={{ backgroundColor: "#1d2d66" }}>
-    <ThreeCanvas width={WIDTH} height={HEIGHT} shadows gl={{ antialias: true, stencil: false }} camera={{ fov: 44, near: 0.05, far: 200 }}><Inner F={F} seg={it.seg ?? null} /></ThreeCanvas>
+    <ThreeCanvas width={width} height={height} shadows gl={{ antialias: true, stencil: false }} camera={{ fov: 44, near: 0.05, far: 200 }}><Inner F={F} seg={it.seg ?? null} camO={(it as MapItem).cam} /></ThreeCanvas>
     <AbsoluteFill style={{ background: "radial-gradient(ellipse 80% 70% at 50% 48%, rgba(0,0,0,0) 62%, rgba(5,8,30,0.35) 100%)", pointerEvents: "none" }} />
     {!noCaptions && <Captions F={F} />}{!noCaptions && <Subscribe F={F} />}
     {audio && <Audio src={staticFile("pinhead_voice.wav")} />}
