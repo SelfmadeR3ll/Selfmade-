@@ -21,7 +21,7 @@ Well, the box is a contract.
 Each face is a clause, and each twist signs another line.
 It offers the one thing you wanted, to feel something, like a drug that never wears off.
 The price is that it never lets you stop.
-The visitors who answer call themselves explorers, and you just became their favourite experiment. [VERIFY: how the films describe the Cenobites]
+The visitors who answer call themselves explorers, and you just became their favourite experiment. [lore checked: "explorers" is the Cenobites' own film self-description; "experiment" is our flavour, not canon]
 Hooks pull, pins push, and your old face folds away like paper.
 What is left stands in the dark, a grid of pins across its skull.
 Then the room goes quiet, and on the table the box waits for the next curious hand.
