@@ -27,7 +27,7 @@ What is left stands in the dark, a grid of pins across its skull.
 Then the room goes quiet, and on the table the box waits for the next curious hand.
 
 ## Count (measured, not by eye)
-235 spoken words, 20 sentences (longest 20), about 64 s at 3.65 words per second. Kit G list: words 205-235 PASS; sentences 14-21 PASS; hook 13 words PASS; first turn at word 21 PASS; mocker at about 27% PASS; question aloud (6 words) PASS; mechanism block 57% start, 43 words PASS; one character line PASS; figure "six faces" PASS; no dates or names PASS; last sentence 17 words PASS.
+235 spoken words, 20 sentences (longest 20), about 64 s at 3.65 words per second. Kit G list: words 205-235 PASS; sentences 14-21 PASS; hook 13 words PASS; first turn at word 21 PASS; mocker at about 27% PASS; question aloud (6 words) PASS; mechanism block starts at 57.4% (kit wants 58-75%, so 0.6 points early, FAIL by a hair), 43 words PASS; one character line PASS; figure "six faces" PASS; no dates or names PASS; last sentence 17 words PASS.
 Not kit-compliant on purpose: the on-screen subscribe line (kit says no call to action and no on-screen text).
 
 ## Six-column check (your rules)
