@@ -6,30 +6,29 @@ Format follows `references/script.md` of the kit (205-235 words, "You + past-ten
 ## Voice script (one sentence per line)
 
 You survived a war, then opened a puzzle box that peeled you apart.
-You see, the box was never a toy.
-It was a door, and every twist of the cube unlocks a lock you cannot see.
-But you do not know that yet.
+You see, the box was never a toy, but you do not know that yet.
 You are a captain, tired and empty, hunting for any feeling left.
 Your friends laugh when you buy the strange little cube.
 "It's a toy," they say.
-You smile and turn it that night, alone.
-Click. Slide. Twist.
-Nothing happens. The room stays silent.
-Then the walls fold open.
-Chains whip out of the dark and hook into your skin.
-You feel every second of it, and the box counts each one.
+You smile and turn its six faces that night, alone.
+Click, slide, twist, and nothing happens.
+The room goes silent, then the walls fold open.
+Chains whip out of the dark and hook into your skin, one by one, like fish hooks into a net.
+You feel every single second of it, and the box counts each one.
+You scream for the friends who laughed at you in the market, but nobody ever comes.
 But why would anyone build this?
 Well, the box is a contract.
-It offers the one thing you wanted, to feel something, and the price is that it never lets you stop.
-The visitors who answer are not demons. [VERIFY: how the films describe the Cenobites]
-They are explorers, and you just became their favourite experiment.
-Hooks pull. Pins push. Your old face folds away like paper.
+Each face is a clause, and each twist signs another line.
+It offers the one thing you wanted, to feel something, like a drug that never wears off.
+The price is that it never lets you stop.
+The visitors who answer call themselves explorers, and you just became their favourite experiment. [VERIFY: how the films describe the Cenobites]
+Hooks pull, pins push, and your old face folds away like paper.
 What is left stands in the dark, a grid of pins across its skull.
-Then the room goes quiet again.
-On the table, the box is waiting for the next curious hand.
+Then the room goes quiet, and on the table the box waits for the next curious hand.
 
-## Count (measured with wc, not by eye)
-208 spoken words (`wc -w`, tags removed). Kit target is 205-235, so G1 passes. About 57 s at 3.65 words per second.
+## Count (measured, not by eye)
+235 spoken words, 20 sentences (longest 20), about 64 s at 3.65 words per second. Kit G list: words 205-235 PASS; sentences 14-21 PASS; hook 13 words PASS; first turn at word 21 PASS; mocker at about 27% PASS; question aloud (6 words) PASS; mechanism block 57% start, 43 words PASS; one character line PASS; figure "six faces" PASS; no dates or names PASS; last sentence 17 words PASS.
+Not kit-compliant on purpose: the on-screen subscribe line (kit says no call to action and no on-screen text).
 
 ## Six-column check (your rules)
 | Column | Status | How |
