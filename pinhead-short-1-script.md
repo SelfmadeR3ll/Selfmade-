@@ -1,0 +1,61 @@
+# Short 1: "You Opened the Box" (60 s, vertical, for the cartoon-shorts-kit)
+
+Status: DRAFT. Fan-made fable. Lore marked [VERIFY] is not yet checked against the films.
+Format follows `references/script.md` of the kit (205-235 words, "You + past-tense" hook, loop ending, no names or dates).
+
+## Voice script (one sentence per line)
+
+You survived a war, then opened a puzzle box that peeled you apart.
+You see, the box was never a toy.
+It was a door, and every twist of the cube unlocks a lock you cannot see.
+But you do not know that yet.
+You are a captain, tired and empty, hunting for any feeling left.
+Your friends laugh when you buy the strange little cube.
+"It's a toy," they say.
+You smile and turn it that night, alone.
+Click. Slide. Twist.
+Nothing happens. The room stays silent.
+Then the walls fold open.
+Chains whip out of the dark and hook into your skin.
+You feel every second of it, and the box counts each one.
+But why would anyone build this?
+Well, the box is a contract.
+It offers the one thing you wanted, to feel something, and the price is that it never lets you stop.
+The visitors who answer are not demons. [VERIFY: how the films describe the Cenobites]
+They are explorers, and you just became their favourite experiment.
+Hooks pull. Pins push. Your old face folds away like paper.
+What is left stands in the dark, a grid of pins across its skull.
+Then the room goes quiet again.
+On the table, the box is waiting for the next curious hand.
+
+## Count (measured with wc, not by eye)
+208 spoken words (`wc -w`, tags removed). Kit target is 205-235, so G1 passes. About 57 s at 3.65 words per second.
+
+## Six-column check (your rules)
+| Column | Status | How |
+|---|---|---|
+| 1 Topic: two outcomes | PASS | Feel something vs. pay for it forever |
+| 2 Script: payoffs + loop | PASS | A turn about every 8-10 s (laugh, click, walls open, chains, reveal, face folds). Last image is the box, same as the first frame |
+| 3 Packaging | TODO | Title and thumbnail still to be written and scored (`/yt-package`) |
+| 4 Consistency | TODO | Post 3-4 h after the long video. Daily time still not chosen by you |
+| 5 First second | PASS (plan) | Frame 1: HUGE glowing cube centre screen, bass hit, first line says "peeled you apart" |
+| 6 No dead air | PASS (plan) | New visual every 2-3 s. See shot notes |
+
+## Conflict to decide (your call)
+Your rule: every video ends with "Subscribe to the channel, and comment who you want next."
+The kit's loop needs the video to cut dead on the box image with no outro.
+Plan used here: keep the spoken script a clean loop, and show the subscribe line as on-screen text over the last 1.5 s plus a pinned comment. If you want it spoken, it goes after the last line and the loop breaks.
+
+## Shot notes (about 20 beats)
+1. 0-3 s: giant cube, spins, glints. Bass hit.
+2. Soldier silhouette in trench smoke, then close-up of him holding the cube.
+3. Cube's faces rotate, a faint line of light.
+4. Baby-in-crib flash (channel signature, 0.5 s) then cut to the adult captain.
+5. Friends laugh at a market stall; one shrugs "toy".
+6. Night room, lamp flicker. Captain turns the cube. Click, slide, twist as sound effects.
+7. Silence beat (almost-still frame), then the walls fold open.
+8. Chains burst in, hook the coat.
+9. Whip to the cube with a clause glowing on each face (the contract).
+10. Visitors step out of the dark.
+11. Face folds away like paper, pin-grid silhouette.
+12. Quiet room, table, the cube, same framing as shot 1. End text: Subscribe to the channel, and comment who you want next.
