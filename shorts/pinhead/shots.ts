@@ -43,7 +43,10 @@ export const SEGS: Seg[] = (() => { const out: Seg[] = [];
   SENT.forEach((s, r) => { const end = r + 1 < SENT.length ? SENT[r + 1].f0 : TOTAL, start = r === 0 ? 0 : s.f0, specs = ROWS[r], tot = specs.reduce((a, b) => a + (b.w ?? 1), 0); let f = start;
     specs.forEach((spec, i) => { const f1 = i === specs.length - 1 ? end : f + Math.round(((end - start) * (spec.w ?? 1)) / tot); out.push({ f0: f, f1, spec, row: r + 1, idx: i }); f = f1; }); });
   return out; })();
-export const segAt = (F: number) => SEGS.find((s) => F >= s.f0 && F < s.f1) ?? SEGS[SEGS.length - 1];
+let FORCED: number | null = null;
+/** render a frame as if still inside shot number `i` (used for the dissolve tails); null = normal */
+export const forceSeg = (i: number | null) => { FORCED = i; };
+export const segAt = (F: number) => FORCED !== null ? SEGS[FORCED] : (SEGS.find((s) => F >= s.f0 && F < s.f1) ?? SEGS[SEGS.length - 1]);
 /** hard cut to the market for a flash inside row 11 ("the friends who laughed"): handled by the ROWS above (M wide) */
 export const placeAt = (F: number): Place => segAt(F).spec.place;
 
@@ -61,6 +64,8 @@ const mixV = (a: V, b: V, t: number): V => [a[0] + (b[0] - a[0]) * t, a[1] + (b[
 export const camAt = (F: number): CamShot => {
   const sg = segAt(F), u = Math.min(1, Math.max(0, (F - sg.f0) / Math.max(1, sg.f1 - sg.f0 - 1))), az = sg.spec.az ?? 0;
   let c = camFor(sg.spec.place, sg.spec.kind, az, u);
+  if (F >= sg.f1) { const c1 = camFor(sg.spec.place, sg.spec.kind, az, 1), c0 = camFor(sg.spec.place, sg.spec.kind, az, 0.9), e = (F - (sg.f1 - 1)) / Math.max(1, (sg.f1 - sg.f0 - 1) * 0.1);   // keep drifting at the shot's own speed
+    c = { pos: add(c1.pos, [(c1.pos[0] - c0.pos[0]) * e, (c1.pos[1] - c0.pos[1]) * e, (c1.pos[2] - c0.pos[2]) * e]), target: c1.target, fov: c1.fov + (c1.fov - c0.fov) * e }; }
   if (sg.row === 20) { const c0 = camAt0, k = ease(Math.min(1, Math.max(0, (F - (TOTAL - 36)) / 35))); c = { pos: mixV(c.pos, c0.pos, k), target: mixV(c.target, c0.target, k), fov: c.fov + (c0.fov - c.fov) * k }; }
   return c;
 };

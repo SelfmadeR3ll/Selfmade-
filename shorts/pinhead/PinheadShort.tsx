@@ -7,13 +7,13 @@ import * as THREE from "three";
 import { buildCharacter, disposeCharacter, type Env } from "../../kit/character/build";
 import { mountWorld } from "./world";
 import { castAt, visitorHeadM } from "./pose";
-import { camAt, placeAt, segAt } from "./shots";
+import { camAt, placeAt, segAt, forceSeg } from "./shots";
 import { WIDTH, HEIGHT, FRAMES } from "./layout";
 import { WORDS, TOTAL } from "./words";
 import { OFFSET } from "./places";
 
-const Inner: React.FC = () => {
-  const F = useCurrentFrame();
+const Inner: React.FC<{ F: number; seg: number | null }> = ({ F, seg }) => {
+  forceSeg(seg);
   const { camera, scene, gl, advance, invalidate } = useThree(), cam = camera as THREE.PerspectiveCamera;
   const W = useMemo(() => mountWorld(scene, gl), [scene, gl]);
   const [handle] = useState(() => delayRender("room"));
@@ -36,23 +36,26 @@ const Inner: React.FC = () => {
 };
 
 /** word-by-word subtitles: the word being said, big, bottom third */
-const Captions: React.FC = () => {
-  const F = useCurrentFrame(), i = WORDS.findIndex((w) => F >= w.f0 && F < w.f1), w = i >= 0 ? WORDS[i] : null;
+const Captions: React.FC<{ F: number }> = ({ F }) => {
+  const i = WORDS.findIndex((w) => F >= w.f0 && F < w.f1), w = i >= 0 ? WORDS[i] : null;
   if (!w) return null;
   return <div style={{ position: "absolute", left: 40, right: 40, bottom: 330, textAlign: "center", fontFamily: "Impact, 'Arial Black', sans-serif", fontSize: 118, lineHeight: 1, color: "#fff",
     textTransform: "uppercase", WebkitTextStroke: "10px #0a0a14", paintOrder: "stroke fill", letterSpacing: 2 }}>{w.t.replace(/[.,!?"]/g, "")}</div>;
 };
 /** the closing line (decision: end overlay 1.5 s, plus pinned comment) */
-const Subscribe: React.FC = () => {
-  const F = useCurrentFrame(); if (F < TOTAL - 45) return null;
+const Subscribe: React.FC<{ F: number }> = ({ F }) => {
+  if (F < TOTAL - 45) return null;
   return <div style={{ position: "absolute", left: 50, right: 50, top: 210, textAlign: "center", fontFamily: "Impact, 'Arial Black', sans-serif", fontSize: 64, lineHeight: 1.1, color: "#ffd24a", WebkitTextStroke: "7px #0a0a14", paintOrder: "stroke fill", textTransform: "uppercase" }}>Subscribe, and comment who you want next</div>;
 };
 
-export const PinheadShort: React.FC<{ noCaptions?: boolean; audio?: boolean }> = ({ noCaptions, audio = true }) => (
+export type MapItem = { F: number; seg?: number };
+/** map: render only these frames (in this order): a normal frame, or a "tail" = frame F drawn as if shot `seg` still continued */
+export const PinheadShort: React.FC<{ noCaptions?: boolean; audio?: boolean; map?: MapItem[] }> = ({ noCaptions, audio = true, map }) => {
+  const cf = useCurrentFrame(), it = map ? map[Math.min(cf, map.length - 1)] : { F: cf, seg: undefined }, F = it.F;
+  return (
   <AbsoluteFill style={{ backgroundColor: "#1d2d66" }}>
-    <ThreeCanvas width={WIDTH} height={HEIGHT} shadows gl={{ antialias: true, stencil: false }} camera={{ fov: 44, near: 0.05, far: 200 }}><Inner /></ThreeCanvas>
+    <ThreeCanvas width={WIDTH} height={HEIGHT} shadows gl={{ antialias: true, stencil: false }} camera={{ fov: 44, near: 0.05, far: 200 }}><Inner F={F} seg={it.seg ?? null} /></ThreeCanvas>
     <AbsoluteFill style={{ background: "radial-gradient(ellipse 80% 70% at 50% 48%, rgba(0,0,0,0) 62%, rgba(5,8,30,0.35) 100%)", pointerEvents: "none" }} />
-    {!noCaptions && <Captions />}{!noCaptions && <Subscribe />}
+    {!noCaptions && <Captions F={F} />}{!noCaptions && <Subscribe F={F} />}
     {audio && <Audio src={staticFile("pinhead_voice.wav")} />}
-  </AbsoluteFill>
-);
+  </AbsoluteFill>); };
