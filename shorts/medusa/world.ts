@@ -60,7 +60,7 @@ const buildCave = () => {
   const floor = new THREE.Mesh(new THREE.PlaneGeometry(CAVE.w + 2, 14), new THREE.MeshStandardMaterial({ map: ft, roughness: 0.9 })); floor.rotation.x = -Math.PI / 2; floor.position.set(0, 0, z0 + 7); floor.receiveShadow = true; g.add(floor);
   const wt = wallTex(); wt.wrapS = wt.wrapT = THREE.RepeatWrapping; wt.repeat.set(2, 1);
   for (const s of [-1, 1]) { const w = new THREE.Mesh(new THREE.PlaneGeometry(12, CAVE.h), new THREE.MeshBasicMaterial({ map: wt, color: "#d8d0e0" })); w.rotation.y = -s * Math.PI / 2; w.position.set(s * CAVE.w / 2, CAVE.h / 2, z0 + 6); g.add(w); }
-  const ceil = new THREE.Mesh(new THREE.PlaneGeometry(CAVE.w, 12), new THREE.MeshBasicMaterial({ map: wt, color: "#cdbfe0", side: THREE.DoubleSide })); ceil.rotation.x = Math.PI / 2; ceil.position.set(0, CAVE.h, z0 + 6); g.add(ceil);
+  const ceilT = canvasTex(256, 512, (g) => { const gr = g.createLinearGradient(0, 0, 0, 512); gr.addColorStop(0, "#241a3c"); gr.addColorStop(1, "#6a4f7e"); g.fillStyle = gr; g.fillRect(0, 0, 256, 512); for (let i = 0; i < 30; i++) { g.fillStyle = "rgba(255,190,120,0.10)"; g.beginPath(); g.ellipse(rnd(i) * 256, 300 + rnd(i + 4) * 200, 40, 14, 0, 0, 7); g.fill(); } }); const ceil = new THREE.Mesh(new THREE.PlaneGeometry(CAVE.w, 12), new THREE.MeshBasicMaterial({ map: ceilT, side: THREE.DoubleSide })); ceil.rotation.x = Math.PI / 2; ceil.position.set(0, CAVE.h, z0 + 6); g.add(ceil);
   g.add(buildLedge());
   for (const [x, z, s] of [[-3.1, -1.4, 1], [3.0, -1.0, 1.2], [-2.6, -4.6, 0.8]] as [number, number, number][]) { const r = new THREE.Mesh(new THREE.DodecahedronGeometry(0.5 * s, 0), worldMat(rnd(x) > 0.5 ? ROCK : ROCK2)); r.position.set(x, 0.3 * s, z); r.scale.y = 0.7; r.castShadow = true; g.add(r); }
   const glowL = new THREE.PointLight("#ffb060", 5, 11, 1.4); glowL.position.set(0, 2.2, z0 + 1.2); g.add(glowL);
@@ -75,7 +75,7 @@ const buildProps = () => {
   const peg = new THREE.Group(), white = "#fbf6ea"; peg.add(ball(0.5, white, [0, 0, 0], [1.2, 0.55, 0.5]), ball(0.24, white, [0.7, 0.35, 0], [1.4, 0.9, 0.8]), ball(0.2, white, [0.98, 0.52, 0], [1.4, 0.8, 0.8]));
   for (const [lx, lz] of [[-0.45, 0.2], [-0.45, -0.2], [0.45, 0.2], [0.45, -0.2]]) { const l = new THREE.Mesh(new THREE.CylinderGeometry(0.055, 0.04, 0.55, 8), worldMat(white)); l.position.set(lx, -0.45, lz); peg.add(l); }
   const mane = ball(0.18, "#8fd0ff", [0.55, 0.52, 0], [1.3, 1.2, 0.6]); peg.add(mane);
-  const wings = [-1, 1].map((s) => { const w = new THREE.Group(); const wm = ball(0.5, "#ffffff", [0, 0.42, 0], [0.5, 0.9, 0.08]); w.add(wm); w.position.set(-0.05, 0.25, s * 0.2); peg.add(w); return w; });
+  const wings = [-1, 1].map((s) => { const w = new THREE.Group(); const wm = ball(0.5, "#ffffff", [0.05, 0.5, 0], [0.32, 0.95, 0.07]); w.add(wm); w.position.set(-0.05, 0.25, s * 0.2); peg.add(w); return w; });
   peg.scale.setScalar(1.1);
   const head = new THREE.Group(); head.add(ball(0.26, GREEN, [0, 0, 0], [1, 1.1, 1]));
   const eyes = [-1, 1].map((s) => { const e = ball(0.06, "#1a1230", [s * 0.1, 0.04, 0.23], [1.2, 0.4, 0.3]); head.add(e); return e; });
@@ -108,7 +108,7 @@ export const mountWorld = (scene: THREE.Scene, gl: THREE.WebGLRenderer) => {
       pr.puff.visible = st.puff.k > 0 && st.puff.k < 1; pr.puff.position.set(...st.puff.at); pr.puff.scale.setScalar(0.4 + 1.6 * st.puff.k); pr.puff.children.forEach((c) => { ((c as THREE.Mesh).material as THREE.MeshStandardMaterial).transparent = true; ((c as THREE.Mesh).material as THREE.MeshStandardMaterial).opacity = Math.max(0, 1 - st.puff.k); });
       pr.shield2.visible = st.shield2.vis; pr.shield2.position.set(...st.shield2.at); },
     siteLight: (group: THREE.Object3D, boost = 1) => { const q = group.worldToLocal(new THREE.Vector3(...cave.lamp));
-      const lamps: Lamp[] = [{ pos: [q.x, q.y, q.z], color: "#ffb050", strength: 1.1 * boost, reach: 7 / D_SCALE }]; applySiteLight(group, { color: "#ffe2c0", ambient: "#a08a9a", lamps }); },
+      const qb = group.worldToLocal(new THREE.Vector3(0, 1.7, -4.6)), lamps: Lamp[] = [{ pos: [q.x, q.y, q.z], color: "#ffb050", strength: 1.1 * boost, reach: 7 / D_SCALE }, { pos: [qb.x, qb.y, qb.z], color: "#ff8a40", strength: 1.3 * boost, reach: 9 / D_SCALE }]; applySiteLight(group, { color: "#ffe2c0", ambient: "#a08a9a", lamps }); },
   };
 };
 export { inkMat, paintMat };
