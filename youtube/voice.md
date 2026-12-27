@@ -54,3 +54,10 @@ Write the Short in shortcheck format (TITLE/COVER/POST header, [m:ss] ON SCREEN 
 - "Stacks is corny. Change my mind. 👇"  - "Wrong answers get roasted. 👇"  - "How many you got open rn? Be honest 👇"
 - "Your peace or $50K? Defend it 👇"  - "DRIP or RICH? Pick one 👇"
 TOPIC RULE (Dec 26 data): everyday money you LIVE (paycheck, looking rich, delivery, rent, apps) beats investing ideas you have to THINK about (10 best days: 32% stayed). Lead with everyday; wrap investing in an everyday hook.
+
+## STORY + TEACH RULE (added Dec 27, user feedback: "stale, not teaching, just says the topic")
+Every Short must have all three:
+1. SOMETHING HAPPENS: a story that escalates (Flash tries, fails, tries again), not just two bros stating numbers.
+2. THE VIEWER LEARNS ONE USABLE THING: a step, a rule or a move they can do today, shown big on screen (STEP 1/2/3). The number is the proof, not the lesson.
+3. A CHARACTER JOKE near the end (Flash's dumb try, Flash's real point, or a twist ending).
+Length: 25-35s allowed for story Shorts (the November story Shorts got 63-90% viewed). Comment question asks the viewer something about THEM ("what skill could you sell?"), not just "Flash or Stacks?".
