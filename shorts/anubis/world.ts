@@ -61,22 +61,25 @@ const buildScale = () => {
   const fe = new THREE.Group(); fe.position.set(0, 0.04, 0);
   const vane = new THREE.Mesh(new THREE.SphereGeometry(1, 16, 12), new THREE.MeshStandardMaterial({ color: "#fbf6ea", roughness: 0.8 })); vane.scale.set(0.06, 0.3, 0.012); vane.position.y = 0.34; fe.add(vane);
   const quill = new THREE.Mesh(new THREE.CylinderGeometry(0.006, 0.006, 0.72, 6), worldMat("#bba97d")); quill.position.y = 0.3; fe.add(quill); fe.rotation.z = -0.12; pans[1].add(fe);
-  return { g, beam, pans, tilt: (a: number) => { beam.rotation.z = a; for (const p of pans) p.rotation.z = -a; }, lamp: [X, 1.6, Z + 0.3] as [number, number, number] };
+  const panWorld = (a: number): [number, number, number] => [X + (-SCALE.arm) * Math.cos(a) + 0.82 * Math.sin(a), SCALE.beamY + (-SCALE.arm) * Math.sin(a) - 0.82 * Math.cos(a), Z];
+  return { g, beam, pans, heart, panWorld, tilt: (a: number) => { beam.rotation.z = a; for (const p of pans) p.rotation.z = -a; }, lamp: [X, 1.6, Z + 0.3] as [number, number, number] };
 };
 const buildAmmit = (X: number, Z: number) => {
   const g = new THREE.Group(), tan = worldMat("#c98a3e"), hide = worldMat("#7d5b46"), croc = worldMat("#4f8a4a"), mane = worldMat("#6b3f1f"), teeth = new THREE.MeshBasicMaterial({ color: "#fbf6ea" });
   const body = new THREE.Mesh(new THREE.SphereGeometry(1, 18, 14), tan); body.scale.set(0.5, 0.3, 0.26); body.position.set(0, 0.42, 0);
   const rump = new THREE.Mesh(new THREE.SphereGeometry(1, 18, 14), hide); rump.scale.set(0.3, 0.3, 0.3); rump.position.set(0.46, 0.38, 0);
   const ma = new THREE.Mesh(new THREE.SphereGeometry(1, 16, 12), mane); ma.scale.set(0.2, 0.26, 0.24); ma.position.set(-0.36, 0.52, 0);
-  const snout = box(0.5, 0.12, 0.17, croc, [-0.74, 0.58, 0]), jaw = box(0.46, 0.06, 0.15, croc, [-0.72, 0.46, 0]); jaw.rotation.z = -0.18; snout.rotation.z = 0.05;
+  const snout = box(0.5, 0.12, 0.17, croc, [-0.74, 0.58, 0]); snout.rotation.z = 0.05;
+  const jawPivot = new THREE.Group(); jawPivot.position.set(-0.5, 0.5, 0); const jaw = box(0.46, 0.06, 0.15, croc, [-0.22, 0, 0]); jawPivot.add(jaw);
   const brow = new THREE.Mesh(new THREE.SphereGeometry(1, 12, 10), croc); brow.scale.set(0.14, 0.1, 0.16); brow.position.set(-0.5, 0.65, 0);
   const eye = new THREE.Mesh(new THREE.SphereGeometry(0.035, 8, 8), new THREE.MeshBasicMaterial({ color: "#ffd24a" })); eye.position.set(-0.5, 0.7, 0.12);
   const eye2 = eye.clone(); eye2.position.z = -0.12;
-  g.add(body, rump, ma, snout, jaw, brow, eye, eye2);
+  g.add(body, rump, ma, snout, jawPivot, brow, eye, eye2);
   for (let i = 0; i < 6; i++) { const t = new THREE.Mesh(new THREE.ConeGeometry(0.016, 0.06, 5), teeth); t.position.set(-0.55 - i * 0.07, 0.52, i % 2 ? 0.05 : -0.05); t.rotation.z = Math.PI; g.add(t); }
+  for (let i = 0; i < 5; i++) { const t = new THREE.Mesh(new THREE.ConeGeometry(0.016, 0.06, 5), teeth); t.position.set(-0.08 - i * 0.07, 0.035, i % 2 ? 0.05 : -0.05); jawPivot.add(t); }
   for (const [lx, lz] of [[-0.25, 0.12], [-0.25, -0.12], [0.5, 0.14], [0.5, -0.14]]) g.add(box(0.1, 0.34, 0.1, tan, [lx, 0.17, lz]));
   const tail = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.05, 0.5, 8), hide); tail.position.set(0.82, 0.42, 0); tail.rotation.z = 1.1; g.add(tail);
-  g.position.set(X, 0, Z); g.scale.setScalar(0.72); return g;
+  g.position.set(X, 0, Z); g.scale.setScalar(0.72); return { g, jawPivot };
 };
 const buildBrazier = (x: number, z: number) => { const g = new THREE.Group(), met = worldMat("#4a3a22");
   g.add(box(0.5, 0.06, 0.5, met, [x, 0.03, z]));
@@ -99,14 +102,19 @@ const buildHall = () => {
     c.fillRect(0, 500, 1024, 24); c.fillStyle = TURQ; c.fillRect(0, 524, 1024, 10); c.fillStyle = RED; c.fillRect(0, 490, 1024, 10); });
   const ceil = new THREE.Mesh(new THREE.PlaneGeometry(HALL.w, 10), new THREE.MeshBasicMaterial({ map: cTex, side: THREE.DoubleSide })); ceil.rotation.x = Math.PI / 2; ceil.position.set(0, HALL.h, z0 + 5); g.add(ceil);
   g.add(box(HALL.w, 0.18, 2.2, worldMat("#b78a4e"), [0, 0.09, z0 + 1.1]));                                                                     // the judges' step along the wall
-  const ct = columnTex(); for (const x of [-2.15, 2.15]) for (const z of [-3.5, -0.4]) { const c = new THREE.Mesh(new THREE.CylinderGeometry(0.26, 0.3, HALL.h, 20), new THREE.MeshStandardMaterial({ map: ct, roughness: 0.8 })); c.position.set(x, HALL.h / 2, z); c.castShadow = true; g.add(c);
+  const ct = columnTex(); for (const x of [-2.15, 2.15]) for (const z of [-3.5]) { const c = new THREE.Mesh(new THREE.CylinderGeometry(0.26, 0.3, HALL.h, 20), new THREE.MeshStandardMaterial({ map: ct, roughness: 0.8 })); c.position.set(x, HALL.h / 2, z); c.castShadow = true; g.add(c);
     const cap = new THREE.Mesh(new THREE.ConeGeometry(0.42, 0.34, 20), worldMat(TURQ)); cap.rotation.x = Math.PI; cap.position.set(x, HALL.h - 0.17, z); g.add(cap); }
   const sc = buildScale(); g.add(sc.g);
-  const am = buildAmmit(0.55, -0.9); g.add(am);
-  const b1 = buildBrazier(-1.55, -2.7), b2 = buildBrazier(1.55, -2.7); g.add(b1.g, b2.g);
-  return { g, sc, b1, b2, lamp: sc.lamp };
+  const am = buildAmmit(0.55, -0.9); g.add(am.g);
+  const b1 = buildBrazier(-1.45, -3.7), b2 = buildBrazier(1.45, -3.7); g.add(b1.g, b2.g);
+  const free = new THREE.Mesh(heartGeo(), new THREE.MeshStandardMaterial({ color: "#e0303a", roughness: 0.4, emissive: "#5a0a10" })); free.visible = false; g.add(free);
+  const glow = new THREE.Mesh(new THREE.SphereGeometry(0.34, 20, 16), new THREE.MeshBasicMaterial({ color: "#ffd36a", transparent: true, opacity: 0, depthWrite: false })); g.add(glow);
+  const lec = new THREE.Group(); lec.add(box(0.5, 0.06, 0.4, worldMat("#8a5a34"), [0, 0.98, 0]), box(0.08, 0.95, 0.08, worldMat("#8a5a34"), [0, 0.48, 0]), box(0.42, 0.01, 0.3, new THREE.MeshBasicMaterial({ color: "#f4ead0" }), [0, 1.025, 0.02])); lec.position.set(1.45, 0, -2.75); g.add(lec);
+  return { g, sc, b1, b2, lamp: sc.lamp, am, free, glow };
 };
 
+export type S = { tilt: number; heart: "pan" | "free" | "none"; heartAt: [number, number, number]; beatRate: number; glow: number; ammitX: number; jaw: number; ammitLift: number };
+export const S0: S = { tilt: 0.06, heart: "pan", heartAt: [0, 0, 0], beatRate: 0.2, glow: 0, ammitX: 0.55, jaw: 0, ammitLift: 0 };
 export const mountWorld = (scene: THREE.Scene, gl: THREE.WebGLRenderer) => {
   gl.toneMapping = THREE.NeutralToneMapping; gl.toneMappingExposure = 1.0;
   const P = palette("#f6e6c0", "#e3a24a", "#ffb050");
@@ -116,10 +124,16 @@ export const mountWorld = (scene: THREE.Scene, gl: THREE.WebGLRenderer) => {
   scene.add(hall.g); scene.background = new THREE.Color("#233a78");
   const chars = new THREE.Group(); chars.scale.setScalar(D_SCALE); scene.add(chars);
   return { L, chars, hall,
-    update: (F: number, cam: THREE.PerspectiveCamera, st: { tilt: number } = { tilt: 0.06 }) => { L.fit(cam, 26, 10); INK.color.set("#1a1230"); hall.sc.tilt(st.tilt);
-      for (const b of [hall.b1, hall.b2]) { const k = 1 + 0.08 * Math.sin(F * 0.6 + b.g.position.x) + 0.05 * Math.sin(F * 1.7); b.fl.scale.set(1, k, 1); b.light.intensity = 3.2 * k; } },
+    update: (F: number, cam: THREE.PerspectiveCamera, st: S = S0) => { L.fit(cam, 26, 10); INK.color.set("#1a1230"); hall.sc.tilt(st.tilt);
+      for (const b of [hall.b1, hall.b2]) { const k = 1 + 0.08 * Math.sin(F * 0.6 + b.g.position.x) + 0.05 * Math.sin(F * 1.7); b.fl.scale.set(1, k, 1); b.light.intensity = 3.2 * k; }
+      const beat = 1 + 0.14 * Math.pow(Math.max(0, Math.sin(F * st.beatRate)), 3), rest = hall.sc.panWorld(st.tilt);
+      hall.sc.heart.visible = st.heart === "pan"; hall.sc.heart.scale.setScalar(0.3 * (st.heart === "pan" ? beat : 1));
+      hall.free.visible = st.heart === "free"; if (st.heart === "free") { hall.free.position.set(...st.heartAt); hall.free.scale.setScalar(0.3 * beat); hall.free.rotation.y = 0.5 * Math.sin(F * 0.1); }
+      hall.glow.position.set(rest[0], rest[1] + 0.17, rest[2]); (hall.glow.material as THREE.MeshBasicMaterial).opacity = st.glow * (0.55 + 0.45 * Math.sin(F * 0.5)); hall.glow.scale.setScalar(1 + 0.2 * Math.sin(F * 0.5));
+      hall.am.g.position.x = st.ammitX; hall.am.jawPivot.rotation.z = st.jaw; hall.am.g.position.y = st.ammitLift; },
     siteLight: (group: THREE.Object3D, boost = 1) => { const q = group.worldToLocal(new THREE.Vector3(...hall.lamp));
       const lamps: Lamp[] = [{ pos: [q.x, q.y, q.z], color: "#ffb050", strength: 1.2 * boost, reach: 6 / D_SCALE }]; applySiteLight(group, { color: "#ffe8c0", ambient: "#a88c68", lamps }); },
   };
 };
 export { inkMat, paintMat };
+export const heartRest = (a: number): [number, number, number] => { const p: [number, number, number] = [SCALE.x + (-SCALE.arm) * Math.cos(a) + 0.82 * Math.sin(a), SCALE.beamY + (-SCALE.arm) * Math.sin(a) - 0.82 * Math.cos(a) + 0.17, SCALE.z]; return p; };

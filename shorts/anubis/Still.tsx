@@ -5,30 +5,20 @@ import { ThreeCanvas } from "@remotion/three";
 import { useThree } from "@react-three/fiber";
 import * as THREE from "three";
 import { buildCharacter, disposeCharacter, type Env } from "../../kit/character/build";
-import { INK } from "../../kit/ink";
-import { mountWorld } from "./world";
+import { addEars } from "./heads";
+import { mountWorld, S0 } from "./world";
 import { stand, relaxed, dl } from "./pose";
 import { local, type V3 } from "../../kit/character/skeleton";
 import { YOU, JACKAL } from "./cast";
 import type { Shot } from "./layout";
 
-/** the jackal's two tall ears, added on top of the built head (the head position comes from the solved skeleton) */
-const addEars = (g: THREE.Group, gold: string) => {
-  const head = (g.userData.joints?.head ?? null) as THREE.Vector3 | null; if (!head) return;
-  for (const s of [-1, 1]) {
-    const ear = new THREE.Group(), cone = new THREE.Mesh(new THREE.ConeGeometry(0.17, 0.78, 4), new THREE.MeshBasicMaterial({ color: "#2b2833" })), inner = new THREE.Mesh(new THREE.ConeGeometry(0.09, 0.54, 4), new THREE.MeshBasicMaterial({ color: gold }));
-    const shell = new THREE.Mesh(new THREE.ConeGeometry(0.17, 0.78, 4), new THREE.MeshBasicMaterial({ color: INK.color, side: THREE.BackSide })); shell.scale.set(1.28, 1.1, 1.28);
-    inner.position.set(0, -0.06, 0.1); inner.scale.set(1, 1, 0.5); ear.add(shell, cone, inner);
-    ear.position.set(head.x + s * 0.27, head.y + 0.62, head.z - 0.05); ear.rotation.z = -s * 0.12; ear.rotation.y = Math.PI / 4; g.add(ear);
-  }
-};
 const Inner: React.FC<{ shot: Shot; f: number }> = ({ shot, f }) => {
   const { camera, scene, gl, advance, invalidate } = useThree(), cam = camera as THREE.PerspectiveCamera;
   const W = useMemo(() => mountWorld(scene, gl), [scene, gl]);
   const [handle] = useState(() => delayRender("anubis"));
   useEffect(() => { advance(performance.now()); requestAnimationFrame(() => { advance(performance.now()); continueRender(handle); }); }, [handle, advance]);
   cam.position.set(...shot.pos); cam.up.set(0, 1, 0); cam.lookAt(new THREE.Vector3(...shot.target)); cam.fov = shot.fov; cam.near = 0.05; cam.far = 200; cam.updateProjectionMatrix(); cam.updateMatrixWorld();
-  W.update(f, cam, { tilt: 0.1 });
+  W.update(f, cam, { ...S0, tilt: 0.1 });
   const camD = W.chars.worldToLocal(cam.position.clone()), keyD = W.L.sunDir.clone();
   const env: Env = { cam: [camD.x, camD.y, camD.z], light: [keyD.x, keyD.y, keyD.z], shadow: "#3a2410", shadowStrength: 0.5, shadowLength: 1.0 };
   useLayoutEffect(() => {
