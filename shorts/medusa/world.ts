@@ -4,6 +4,7 @@ import { palette, mountLight, worldMat } from "../../kit/light";
 import { inkOutline, INK } from "../../kit/ink";
 import { applySiteLight, inkMat, paintMat, type Lamp } from "../../kit/character/paint";
 import { CAVE, D_SCALE } from "./layout";
+import { addSnakes } from "./heads";
 
 const box = (w: number, h: number, d: number, mat: THREE.Material, p: [number, number, number]) => { const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat); m.position.set(...p); m.castShadow = true; m.receiveShadow = true; return m; };
 export const canvasTex = (w: number, h: number, draw: (g: CanvasRenderingContext2D) => void) => { const c = document.createElement("canvas"); c.width = w; c.height = h; draw(c.getContext("2d")!); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t; };
@@ -59,15 +60,35 @@ const buildCave = () => {
   const floor = new THREE.Mesh(new THREE.PlaneGeometry(CAVE.w + 2, 14), new THREE.MeshStandardMaterial({ map: ft, roughness: 0.9 })); floor.rotation.x = -Math.PI / 2; floor.position.set(0, 0, z0 + 7); floor.receiveShadow = true; g.add(floor);
   const wt = wallTex(); wt.wrapS = wt.wrapT = THREE.RepeatWrapping; wt.repeat.set(2, 1);
   for (const s of [-1, 1]) { const w = new THREE.Mesh(new THREE.PlaneGeometry(12, CAVE.h), new THREE.MeshBasicMaterial({ map: wt, color: "#d8d0e0" })); w.rotation.y = -s * Math.PI / 2; w.position.set(s * CAVE.w / 2, CAVE.h / 2, z0 + 6); g.add(w); }
-  const ceil = new THREE.Mesh(new THREE.PlaneGeometry(CAVE.w, 12), new THREE.MeshBasicMaterial({ map: wt, color: "#9c94ac", side: THREE.DoubleSide })); ceil.rotation.x = Math.PI / 2; ceil.position.set(0, CAVE.h, z0 + 6); g.add(ceil);
+  const ceil = new THREE.Mesh(new THREE.PlaneGeometry(CAVE.w, 12), new THREE.MeshBasicMaterial({ map: wt, color: "#cdbfe0", side: THREE.DoubleSide })); ceil.rotation.x = Math.PI / 2; ceil.position.set(0, CAVE.h, z0 + 6); g.add(ceil);
   g.add(buildLedge());
   for (const [x, z, s] of [[-3.1, -1.4, 1], [3.0, -1.0, 1.2], [-2.6, -4.6, 0.8]] as [number, number, number][]) { const r = new THREE.Mesh(new THREE.DodecahedronGeometry(0.5 * s, 0), worldMat(rnd(x) > 0.5 ? ROCK : ROCK2)); r.position.set(x, 0.3 * s, z); r.scale.y = 0.7; r.castShadow = true; g.add(r); }
   const glowL = new THREE.PointLight("#ffb060", 5, 11, 1.4); glowL.position.set(0, 2.2, z0 + 1.2); g.add(glowL);
   const torch = new THREE.PointLight("#6fd08a", 1.4, 6, 1.6); torch.position.set(-0.6, 1.6, -2.2); g.add(torch);
   return { g, lamp: [0, 2.0, -1.5] as [number, number, number] };
 };
-export type S = { shieldAt: [number, number, number]; shieldShow: boolean };
-export const S0: S = { shieldAt: [0.03, 1.0, 1.15], shieldShow: true };
+
+const ball = (r: number, c: string, p: [number, number, number], sc: [number, number, number] = [1, 1, 1]) => { const m = new THREE.Mesh(new THREE.SphereGeometry(r, 16, 12), worldMat(c)); m.position.set(...p); m.scale.set(...sc); return m; };
+/** props that move: blade, winged horse, Medusa's head, sack, puff of smoke, Athena's shield */
+const buildProps = () => {
+  const blade = new THREE.Group(); const bl = new THREE.Mesh(new THREE.BoxGeometry(0.07, 0.95, 0.025), worldMat("#e6e9ee", { shine: 0.9 })); bl.position.y = 0.55; const gd = box(0.26, 0.05, 0.05, worldMat("#e3b13c"), [0, 0.06, 0]), hd = box(0.05, 0.18, 0.05, worldMat("#6b3f1f"), [0, -0.04, 0]); blade.add(bl, gd, hd);
+  const peg = new THREE.Group(), white = "#fbf6ea"; peg.add(ball(0.5, white, [0, 0, 0], [1.2, 0.55, 0.5]), ball(0.24, white, [0.7, 0.35, 0], [1.4, 0.9, 0.8]), ball(0.2, white, [0.98, 0.52, 0], [1.4, 0.8, 0.8]));
+  for (const [lx, lz] of [[-0.45, 0.2], [-0.45, -0.2], [0.45, 0.2], [0.45, -0.2]]) { const l = new THREE.Mesh(new THREE.CylinderGeometry(0.055, 0.04, 0.55, 8), worldMat(white)); l.position.set(lx, -0.45, lz); peg.add(l); }
+  const mane = ball(0.18, "#8fd0ff", [0.55, 0.52, 0], [1.3, 1.2, 0.6]); peg.add(mane);
+  const wings = [-1, 1].map((s) => { const w = new THREE.Group(); const wm = ball(0.5, "#ffffff", [0, 0.42, 0], [0.5, 0.9, 0.08]); w.add(wm); w.position.set(-0.05, 0.25, s * 0.2); peg.add(w); return w; });
+  peg.scale.setScalar(1.1);
+  const head = new THREE.Group(); head.add(ball(0.26, GREEN, [0, 0, 0], [1, 1.1, 1]));
+  const eyes = [-1, 1].map((s) => { const e = ball(0.06, "#1a1230", [s * 0.1, 0.04, 0.23], [1.2, 0.4, 0.3]); head.add(e); return e; });
+  const glowEyes = [-1, 1].map((s) => { const e = new THREE.Mesh(new THREE.SphereGeometry(0.075, 10, 8), new THREE.MeshBasicMaterial({ color: "#ffe14a" })); e.position.set(s * 0.1, 0.04, 0.25); e.visible = false; head.add(e); return e; });
+  const hs = new THREE.Group(); hs.userData.joints = { head: new THREE.Vector3(0, 0.05, 0) }; addSnakes(hs, 8, 5, 0.6, 0); head.add(hs);
+  const sack = new THREE.Group(); sack.add(ball(0.3, "#8a6a42", [0, 0, 0], [1, 1.15, 1]), ball(0.1, "#6b4a28", [0, 0.34, 0], [1, 0.8, 1])); const sackGlow = new THREE.Mesh(new THREE.SphereGeometry(0.46, 16, 12), new THREE.MeshBasicMaterial({ color: "#8dff9a", transparent: true, opacity: 0, depthWrite: false })); sack.add(sackGlow);
+  const puff = new THREE.Group(); for (let i = 0; i < 6; i++) puff.add(ball(0.22, "#f1ecf7", [Math.cos(i * 1.05) * 0.3, Math.sin(i * 2.1) * 0.22, Math.sin(i * 1.05) * 0.2]));
+  const shield2 = buildShield(true);
+  return { blade, peg, wings, head, glowEyes, hs, sack, sackGlow, puff, shield2, eyes };
+};
+export type P3 = [number, number, number];
+export type S = { shield: { at: P3; vis: boolean }; blade: { at: P3; rot: number; vis: boolean }; peg: { at: P3; vis: boolean; flap: number }; head: { at: P3; vis: boolean; glow: boolean; k: number }; sack: { at: P3; vis: boolean; glow: number }; puff: { at: P3; k: number }; shield2: { at: P3; vis: boolean } };
+export const S0: S = { shield: { at: [0.03, 1.0, 1.15], vis: true }, blade: { at: [0, 0, 0], rot: 0, vis: false }, peg: { at: [0, 0, 0], vis: false, flap: 0 }, head: { at: [0, 0, 0], vis: false, glow: false, k: 1 }, sack: { at: [0, 0, 0], vis: false, glow: 0 }, puff: { at: [0, 0, 0], k: 0 }, shield2: { at: [0, 0, 0], vis: false } };
 export const mountWorld = (scene: THREE.Scene, gl: THREE.WebGLRenderer) => {
   gl.toneMapping = THREE.NeutralToneMapping; gl.toneMappingExposure = 1.0;
   const P = palette("#f6d7b4", "#e08a58", "#ffb050");
@@ -76,9 +97,16 @@ export const mountWorld = (scene: THREE.Scene, gl: THREE.WebGLRenderer) => {
   cave.g.traverse((o) => { if ((o as THREE.Mesh).isMesh) (o as THREE.Mesh).receiveShadow = true; }); inkOutline(cave.g, { width: 0.02, min: 3.2, max: 7 });
   scene.add(cave.g); scene.background = new THREE.Color("#2c2548");
   const chars = new THREE.Group(); chars.scale.setScalar(D_SCALE); scene.add(chars);
-  const shield = buildShield(true); scene.add(shield);
+  const shield = buildShield(true); scene.add(shield); const pr = buildProps(); inkOutline(pr.blade, { width: 0.02, min: 3, max: 6 }); inkOutline(pr.peg, { width: 0.02, min: 3, max: 6 }); inkOutline(pr.head, { width: 0.02, min: 3, max: 6 }); inkOutline(pr.sack, { width: 0.02, min: 3, max: 6 });
+  scene.add(pr.blade, pr.peg, pr.head, pr.sack, pr.puff, pr.shield2);
   return { L, chars, cave, shield,
-    update: (F: number, cam: THREE.PerspectiveCamera, st: S = S0) => { L.fit(cam, 26, 10); INK.color.set("#1a1230"); shield.position.set(...st.shieldAt); shield.visible = true; shield.rotation.y = 0.0; void F; },
+    update: (F: number, cam: THREE.PerspectiveCamera, st: S = S0) => { L.fit(cam, 26, 10); INK.color.set("#1a1230"); shield.position.set(...st.shield.at); shield.visible = st.shield.vis; void F;
+      pr.blade.visible = st.blade.vis; pr.blade.position.set(...st.blade.at); pr.blade.rotation.z = st.blade.rot;
+      pr.peg.visible = st.peg.vis; pr.peg.position.set(...st.peg.at); pr.peg.rotation.z = 0.35; for (const [i, w2] of pr.wings.entries()) w2.rotation.x = (i ? 1 : -1) * (0.35 + 0.5 * Math.sin(st.peg.flap));
+      pr.head.visible = st.head.vis; pr.head.position.set(...st.head.at); pr.head.scale.setScalar(st.head.k); pr.glowEyes.forEach((e) => { e.visible = st.head.glow; }); pr.eyes.forEach((e) => { e.visible = !st.head.glow; });
+      pr.sack.visible = st.sack.vis; pr.sack.position.set(...st.sack.at); (pr.sackGlow.material as THREE.MeshBasicMaterial).opacity = st.sack.glow;
+      pr.puff.visible = st.puff.k > 0 && st.puff.k < 1; pr.puff.position.set(...st.puff.at); pr.puff.scale.setScalar(0.4 + 1.6 * st.puff.k); pr.puff.children.forEach((c) => { ((c as THREE.Mesh).material as THREE.MeshStandardMaterial).transparent = true; ((c as THREE.Mesh).material as THREE.MeshStandardMaterial).opacity = Math.max(0, 1 - st.puff.k); });
+      pr.shield2.visible = st.shield2.vis; pr.shield2.position.set(...st.shield2.at); },
     siteLight: (group: THREE.Object3D, boost = 1) => { const q = group.worldToLocal(new THREE.Vector3(...cave.lamp));
       const lamps: Lamp[] = [{ pos: [q.x, q.y, q.z], color: "#ffb050", strength: 1.1 * boost, reach: 7 / D_SCALE }]; applySiteLight(group, { color: "#ffe2c0", ambient: "#a08a9a", lamps }); },
   };
