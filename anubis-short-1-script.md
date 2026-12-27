@@ -1,10 +1,10 @@
 # Short 3 — "POV: Your Heart Is Weighed Against One Feather" (working title)
 
-Channel: Sixty Seconds of Dread · 18 sentences · 231 spoken words · 62.8 s (Kokoro `bm_lewis`, speed 1.3)
-Hook score (hookscore.py): 59 WORKABLE, Contrarian Flip, STAKES 74. Beats 43 for the plain version.
+Channel: Sixty Seconds of Dread · 18 sentences · 218 spoken words · Kokoro `bm_lewis`, speed 1.3
+Hook (shortened at the user's request, 24 -> 11 words): hookscore 55 WORKABLE, Contrarian Flip. The longer 24-word version scored 59.
 
 ## Narration
-1. POV: Nobody tells you your heart gets weighed against one feather after you die, and if it is heavier, you will never wake up.
+1. POV: Nobody tells you one feather decides if you die forever.
 2. You died in your sleep, and woke in a hall of pale stone.
 3. Forty-two judges watched as a jackal-headed god led you to a golden scale.
 4. He reached into your chest, and lifted out your beating heart.
