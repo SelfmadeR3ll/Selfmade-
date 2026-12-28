@@ -78,4 +78,4 @@ Write titles in this shape first; use title.py only to check length and the cove
 3. Reply to the best comment with a Short (YouTube "reply with a video"): Flash and Stacks react to the commenter's answer.
 4. A Posts-tab poll the day a debate Short goes up (same question, 2 options).
 Flash's wrong take should be one people WANT to correct ("rent is throwing money away"): honest disagreement, never fake facts.
-5. MID-VIDEO SUBSCRIBE GAG (Dec 28): a 2s corner joke right after the twist (~0:08-0:12), never over the money numbers. Flash makes a silly promise ("SUBSCRIBE = WIN THE LOTTERY"), Stacks corrects it on screen ("NO. = REAL MONEY TIPS"). Stacks must always correct it, so we never promise anything fake.
+5. MID-VIDEO SUBSCRIBE GAG (Dec 28): a 2s corner joke right after the twist (~0:08-0:12), never over the money numbers. Flash SAYS a silly promise out loud ("Subscribe and win the lottery!"), Stacks SAYS the correction ("That's not how that works.") and stamps the sign "NO. = REAL MONEY TIPS". Spoken beats on-screen text. Stacks must always correct it, so we never promise anything fake.
