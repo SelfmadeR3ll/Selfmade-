@@ -61,3 +61,8 @@ Every Short must have all three:
 2. THE VIEWER LEARNS ONE USABLE THING: a step, a rule or a move they can do today, shown big on screen (STEP 1/2/3). The number is the proof, not the lesson.
 3. A CHARACTER JOKE near the end (Flash's dumb try, Flash's real point, or a twist ending).
 Length: 25-35s allowed for story Shorts (the November story Shorts got 63-90% viewed). Comment question asks the viewer something about THEM ("what skill could you sell?"), not just "Flash or Stacks?".
+
+## DATA LOG (Dec 28)
+- Stayed to watch: Fake Rich 53.1, Tax Refund 50.6 (got a 2nd wave ~26h, 1.1K), Paycheck 46.8, AI 44.8, Side Hustles 44.2 (30s story+teach), 10 Best Days 32.4, Two Bros $1,000 25.0.
+- SPENDING topics (looking rich, refund, paycheck) beat EARNING topics (AI, side hustles) at the door. Lead with spending topics; use earning topics sparingly.
+- Second waves come ~26-37h after posting. Never judge a Short before 48h.
