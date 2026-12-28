@@ -71,3 +71,10 @@ Length: 25-35s allowed for story Shorts (the November story Shorts got 63-90% vi
 The user's rewrites beat the tool's picks. Shape: "Why you're staying broke with that $3,000 refund" / "Why looking rich is the fastest way to stay poor".
 = "Why" + talks to YOU + broke/poor + one specific everyday thing (+ a $ number when it fits). Plain talk, like a friend calling you out.
 Write titles in this shape first; use title.py only to check length and the cover-word overlap.
+
+## ENGAGEMENT UPGRADE (Dec 28: likes ~1% of views, comments ~0-1 per Short)
+1. SAY the question out loud in the last spoken line (not only on screen), and make it answerable in 1-3 words or about THEM ("rent or own?", "what did you do with your refund?").
+2. YOU PICK THE NEXT EPISODE: end-card text "COMMENT FLASH'S NEXT MISTAKE 👇". Actually make the top answer and credit it ("you picked this"). Never promise what we won't make.
+3. Reply to the best comment with a Short (YouTube "reply with a video"): Flash and Stacks react to the commenter's answer.
+4. A Posts-tab poll the day a debate Short goes up (same question, 2 options).
+Flash's wrong take should be one people WANT to correct ("rent is throwing money away"): honest disagreement, never fake facts.
