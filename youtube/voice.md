@@ -66,3 +66,8 @@ Length: 25-35s allowed for story Shorts (the November story Shorts got 63-90% vi
 - Stayed to watch: Fake Rich 53.1, Tax Refund 50.6 (got a 2nd wave ~26h, 1.1K), Paycheck 46.8, AI 44.8, Side Hustles 44.2 (30s story+teach), 10 Best Days 32.4, Two Bros $1,000 25.0.
 - SPENDING topics (looking rich, refund, paycheck) beat EARNING topics (AI, side hustles) at the door. Lead with spending topics; use earning topics sparingly.
 - Second waves come ~26-37h after posting. Never judge a Short before 48h.
+
+## TITLE RULE (Dec 28, from the user's own winning titles)
+The user's rewrites beat the tool's picks. Shape: "Why you're staying broke with that $3,000 refund" / "Why looking rich is the fastest way to stay poor".
+= "Why" + talks to YOU + broke/poor + one specific everyday thing (+ a $ number when it fits). Plain talk, like a friend calling you out.
+Write titles in this shape first; use title.py only to check length and the cover-word overlap.
