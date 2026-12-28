@@ -8,7 +8,7 @@ const STY = (top: string, band: string, skin: string, hair: string | null, extra
 /** YOU: sleepover pyjamas (purple top, pale collar), messy brown hair, wide worried eyes. */
 export const HERO: CastMember = { id: "hero", style: STY("#7a5cc4", "#e8d4ff", "#FFF3E3", "#3b2a22", { width: 1.05 }), face: { eyes: "O", lid: 0, mouth: "o", mouthScale: 0.8, brows: { ang: 0.3, height: 0.1 } } };
 /** BLOODY MARY: a pale grey-white figure with long black hair and a torn night-gown, glowing blank eyes. Original design. */
-export const MARY: CastMember = { id: "mary", style: { ...STY("#cfd6e6", "#8a93ab", "#dfe8f2", "#0e0c14", { width: 1.2, size: 1.3 }), hair: { color: "#0e0c14", theta: 1.6 } } as Style3, face: { eyes: "blank", lid: 0, mouth: "line", mouthScale: 0.8, brows: { ang: 0, height: 0 } } };
+export const MARY: CastMember = { id: "mary", style: { ...STY("#7d869e", "#4a5068", "#a9b6c8", "#0e0c14", { width: 1.2, size: 1.3 }), hair: { color: "#0e0c14", theta: 1.6 } } as Style3, face: { eyes: "blank", lid: 0, mouth: "line", mouthScale: 0.8, brows: { ang: 0, height: 0 } } };
 /** two FRIENDS at the door (pyjamas, giggling). */
 export const FRIEND_A: CastMember = { id: "fa", style: STY("#3fa39a", "#f4ead0", "#f0cba8", "#6b3f1f", { width: 1.0 }), face: { eyes: "moon", lid: 0.1, mouth: "smile", mouthScale: 1.0, brows: { ang: 0, height: 0.05 } } };
 export const FRIEND_B: CastMember = { id: "fb", style: STY("#d86a8c", "#f4ead0", "#e0b48c", "#1d1b26", { width: 1.0 }), face: { eyes: "moon", lid: 0.1, mouth: "smile", mouthScale: 1.0, brows: { ang: 0, height: 0.05 } } };
