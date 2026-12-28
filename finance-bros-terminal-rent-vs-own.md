@@ -1,7 +1,7 @@
 # PASTE INTO THE TERMINAL (FinanceBros folder)
 New Short: rent vs own. v2 STORY + TEACH, ~25s (end card at 0:25). shortcheck FAILS checks 2 and 8 ON PURPOSE (length test); every other check must pass.
 This one is a DRAW: the slam reads "IT'S A DRAW 🤝" and the season score does NOT change (read season_score.json, show it unchanged).
-MUST be visible: the mid-video SUBSCRIBE gag at 0:10 (Flash's lottery sign gets stamped "NO. = REAL MONEY TIPS" by Stacks, it is a JOKE, the stamp must be readable; both lines are SPOKEN, Stacks' correction must be heard), the mortgage statement "$1,750 → BANK. $246 → YOUR HOUSE.", the YEAR 1 counter ending on "$20,903 INTEREST vs $3,047 HOUSE", "STACKS' RULE" card, "COMMENT: RENT or OWN? 👇" + "TAG YOUR 'RENT IS A WASTE' FRIEND 😂" from 0:21 to the end card, and the fine print.
+MUST be visible: the mid-video SUBSCRIBE gag at 0:10 (big red SUBSCRIBE button CENTERED between Flash and Stacks, flashing and bouncing; Flash's lottery sign gets stamped "NO. = REAL MONEY TIPS" by Stacks, it is a JOKE, the stamp must be readable; both lines are SPOKEN, Stacks' correction must be heard), the mortgage statement "$1,750 → BANK. $246 → YOUR HOUSE.", the YEAR 1 counter ending on "$20,903 INTEREST vs $3,047 HOUSE", "STACKS' RULE" card, "COMMENT: RENT or OWN? 👇" + "TAG YOUR 'RENT IS A WASTE' FRIEND 😂" from 0:21 to the end card, and the fine print.
 Numbers are verified, use them exactly. No bank logos or names. Keep it clean.
 First second: "$1,996/MO" and the SOLD sign already moving at frame 1; "You" starts at 0:00.
 Save as rent_vs_own_short_1080.mp4, 1080x1920. Show ffprobe + screenshots at 0:00, 0:05, 0:09, 0:12, 0:15, 0:18, 0:21, 0:25. Do NOT upload.
@@ -22,7 +22,7 @@ STACKS: Your first payment? Seventeen fifty to the bank. Two forty-six to your h
 [0:07] ON SCREEN: Flash's smile freezes, his keys drop, record-scratch sound.
 [0:09] ON SCREEN: counter climbs "YEAR 1: $20,903 INTEREST vs $3,047 HOUSE". A bank piggy bank gets fat, Flash's house piggy bank stays tiny.
 (no voice: the counter and a cha-ching do the talking)
-[0:10] ON SCREEN (MID-VIDEO SUBSCRIBE GAG, 2s, corner overlay, never over the counter): Flash pops in holding a sign "SUBSCRIBE = WIN THE LOTTERY 🎰". Stacks slaps a red stamp on it: "NO. = REAL MONEY TIPS 🤓". A small subscribe button bounces.
+[0:10] ON SCREEN (MID-VIDEO SUBSCRIBE GAG, 2s): Flash and Stacks stand side by side. A BIG red SUBSCRIBE button sits in the CENTER of the screen BETWEEN them, FLASHING (blinks bright/dim) and BOUNCING the whole time. The YEAR 1 counter stays readable at the top, the button never covers it. Flash pops in holding a sign "SUBSCRIBE = WIN THE LOTTERY 🎰". Stacks slaps a red stamp on it: "NO. = REAL MONEY TIPS 🤓".
 FLASH: Subscribe and win the lottery!
 STACKS: That's not how that works.
 [0:12] ON SCREEN: Flash's water heater bursts, water everywhere, bill slaps his face: "REPAIR: $1,500 + TAXES + INSURANCE". Stacks calls his landlord on speaker: "On it."
