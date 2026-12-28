@@ -55,7 +55,7 @@ const buildRoom = () => {
   const door = new THREE.Mesh(new THREE.PlaneGeometry(0.7, 2.1), new THREE.MeshBasicMaterial({ color: "#ffe9b8", transparent: true, opacity: 0.9 })); door.position.set(ROOM.w / 2 - 0.02, 1.05, z0 + 3.0); door.rotation.y = -Math.PI / 2; door.visible = false; g.add(door);
   return { g, mr, fog, door, rl, mirrorLamp: [0, 1.6, z0 - 0.4] as [number, number, number], zBack: z0 + dz };
 };
-export type S = { candleAt: [number, number, number]; fog: number; flicker: number; dread?: number };
+export type S = { candleAt: [number, number, number]; fog: number; flicker: number; dread?: number; hand?: { vis: boolean; x: number; y: number; k: number; splay: number } };
 export const S0: S = { candleAt: [0.5, 1.0, -0.4], fog: 0, flicker: 1 };
 export const mountWorld = (scene: THREE.Scene, gl: THREE.WebGLRenderer) => {
   gl.toneMapping = THREE.NeutralToneMapping; gl.toneMappingExposure = 1.0;
@@ -64,11 +64,14 @@ export const mountWorld = (scene: THREE.Scene, gl: THREE.WebGLRenderer) => {
   const room = buildRoom(), candle = buildCandle();
   room.g.traverse((o) => { if ((o as THREE.Mesh).isMesh) (o as THREE.Mesh).receiveShadow = true; }); inkOutline(room.g, { width: 0.02, min: 3.2, max: 7 }); inkOutline(candle.g, { width: 0.02, min: 3, max: 6 });
   scene.add(room.g, candle.g); scene.background = new THREE.Color("#141a30");
+  const hand = new THREE.Group(), hm = worldMat("#d4cdd6"); const palm = new THREE.Mesh(new THREE.SphereGeometry(0.09, 14, 10), hm); palm.scale.set(1, 1.15, 0.4); hand.add(palm); const fingers: THREE.Mesh[] = [];
+  for (let i = 0; i < 5; i++) { const f = new THREE.Mesh(new THREE.CylinderGeometry(0.016, 0.02, 0.16, 8), hm); f.userData.a = (i - 2) * 0.32; f.userData.i = i; hand.add(f); fingers.push(f); }
+  inkOutline(hand, { width: 0.02, min: 3, max: 6 }); hand.visible = false; hand.position.z = ROOM.back + 0.07; scene.add(hand);
   const chars = new THREE.Group(); chars.scale.setScalar(D_SCALE); scene.add(chars);
   const refl = new THREE.Group(); refl.scale.setScalar(0.42); refl.position.set(MIRROR.x, MIRROR.y0, room.zBack + 0.6); scene.add(refl);
   return { L, chars, refl, room, candle,
     update: (F: number, cam: THREE.PerspectiveCamera, st: S = S0) => { L.fit(cam, 26, 10); INK.color.set("#0c1020"); candle.g.position.set(...st.candleAt);
-      const k = st.flicker * (1 + 0.1 * Math.sin(F * 0.7) + 0.06 * Math.sin(F * 1.9)); candle.flame.scale.set(1, k, 1); candle.light.intensity = 16 * k; (room.fog.material as THREE.MeshBasicMaterial).opacity = st.fog; room.rl.intensity = 9 * (st.dread ?? 0); },
+      const k = st.flicker * (1 + 0.1 * Math.sin(F * 0.7) + 0.06 * Math.sin(F * 1.9)); candle.flame.scale.set(1, k, 1); candle.light.intensity = 16 * k; (room.fog.material as THREE.MeshBasicMaterial).opacity = st.fog; room.rl.intensity = 9 * (st.dread ?? 0); const h = st.hand; hand.visible = !!h?.vis; if (h) { hand.position.x = h.x; hand.position.y = h.y; hand.scale.setScalar(h.k); fingers.forEach((f) => { const a = f.userData.a * (0.6 + 0.9 * h.splay) + (f.userData.i === 0 ? -0.5 : 0); f.position.set(Math.sin(a) * 0.15, 0.07 + Math.cos(a) * 0.1, 0); f.rotation.z = -a; }); } },
     siteLight: (group: THREE.Object3D, boost = 1) => { const q = group.worldToLocal(new THREE.Vector3(...candle.g.position.toArray().map((v, i) => (i === 1 ? v + 0.3 : v)) as [number, number, number]));
       const lamps: Lamp[] = [{ pos: [q.x, q.y, q.z], color: "#ff9a48", strength: 1.3 * boost, reach: 5 / D_SCALE }]; applySiteLight(group, { color: "#c4d4ff", ambient: "#7f8fb8", lamps }); },
   };
