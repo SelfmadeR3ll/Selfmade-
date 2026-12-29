@@ -48,8 +48,8 @@ def gallop():
         c=(thud()*0.6 if i%2==0 else thud()*0.4)[:int(SR*0.3)]; o=int(SR*0.16*i); out[o:o+len(c)]+=c[:len(out)-o]*(0.6+0.4*i/14)
     return out
 def stomp(): n=int(SR*0.5); t=np.arange(n)/SR; return (np.sin(2*np.pi*(70+40*np.exp(-t*25))*t)*env(n,0.002,0.08)+0.4*bp(noise(n),100,500)*env(n,0.001,0.04)).astype(np.float32)
-cues=[(0.0,thud,-4),(0.0,whoosh,-14),(s0(2),whoosh,-16),(s0(3),stomp,-8),(s0(3)+0.55,stomp,-8),(s0(3)+1.1,stomp,-8),(s0(3)+1.65,stomp,-8),(s0(3)+2.2,stomp,-8)]
-cues+=[(s0(4)+0.2,ding,-14),(s0(5),growl,-10),(s0(5)+0.1,whoosh,-14),(s0(6),shimmer,-16),(s0(7),whoosh,-14),(EA-0.1,thud,-5),(EA,growl,-9),(EA+0.05,hiss,-14)]
+cues=[(0.0,thud,-4),(0.0,whoosh,-14),(s0(2),whoosh,-16),(s0(6),stomp,-8),(s0(6)+0.55,stomp,-8),(s0(6)+1.1,stomp,-8),(s0(6)+1.65,stomp,-8)]
+cues+=[(s0(3)+0.2,ding,-14),(s0(4),growl,-10),(s0(4)+0.1,whoosh,-14),(s0(5),shimmer,-16),(s0(5)+0.2,ding,-16),(s0(7),whoosh,-14),(EA-0.1,thud,-5),(EA,growl,-9),(EA+0.05,hiss,-14)]
 cues+=[(HV-1.2,gallop,-9),(HV,thud,-4),(s0(9)-0.1,whoosh,-11),(AL-0.05,thud,-3),(AL,clank,-9),(AL+0.1,growl,-11),(s0(10),grind,-12),(SP,whoosh,-12),(SW-0.1,thud,-6),(SW,creak,-11),(SW+0.1,shimmer,-13),(s0(11),ping,-14),(s1(11)-0.05,thud,-4)]
 sfx=np.zeros(N,np.float32); vr=np.sqrt(np.mean(voice**2))
 for t,fn,db in cues:

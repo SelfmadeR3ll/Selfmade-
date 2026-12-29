@@ -23,9 +23,9 @@ const skull = () => { const g = new THREE.Group(); const bone = worldMat("#e0d9c
   const eyeM = new THREE.MeshBasicMaterial({ color: "#9dff8a" }); for (const s of [-1, 1]) { const e = new THREE.Mesh(new THREE.SphereGeometry(0.05, 8, 8), eyeM); e.position.set(s * 0.075, 0.02, 0.15); g.add(e); const gl = new THREE.Mesh(new THREE.SphereGeometry(0.09, 8, 8), new THREE.MeshBasicMaterial({ color: "#9dff8a", transparent: true, opacity: 0.14, depthWrite: false })); gl.position.copy(e.position); g.add(gl); }
   g.add(cr, jaw); return g; };
 const buildHut = () => { const g = new THREE.Group(), dark = worldMat("#2b1c12"), leg = worldMat("#8a6a42"), claw = worldMat("#c9b88a");
-  const L = HUT.leg, lt = logTex(); lt.wrapS = lt.wrapT = THREE.RepeatWrapping;
-  for (const s of [-1, 1]) { const up = new THREE.Mesh(new THREE.CylinderGeometry(0.1, 0.13, L * 0.55, 8), leg); up.position.set(s * 0.6, L * 0.74, 0.05); up.rotation.z = s * 0.22; const lo = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.09, L * 0.6, 8), leg); lo.position.set(s * 0.72, L * 0.3, 0.14); lo.rotation.z = -s * 0.1; g.add(up, lo);
-    for (let k = -1; k <= 1; k++) { const toe = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.06, 0.55, 6), claw); toe.rotation.x = Math.PI / 2 - 0.15; toe.rotation.z = k * 0.5; toe.position.set(s * 0.72 + k * 0.18, 0.05, 0.38); g.add(toe); } }
+  const L = HUT.leg, lt = logTex(), legs: THREE.Group[] = []; lt.wrapS = lt.wrapT = THREE.RepeatWrapping;
+  for (const s of [-1, 1]) { const hip = new THREE.Vector3(s * 0.6, L, 0.05), lgG = new THREE.Group(); lgG.position.copy(hip); g.add(lgG); legs.push(lgG); const up = new THREE.Mesh(new THREE.CylinderGeometry(0.1, 0.13, L * 0.55, 8), leg); up.position.set(s * 0.6, L * 0.74, 0.05); up.rotation.z = s * 0.22; const lo = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.09, L * 0.6, 8), leg); lo.position.set(s * 0.72, L * 0.3, 0.14); lo.rotation.z = -s * 0.1; up.position.sub(hip); lo.position.sub(hip); lgG.add(up, lo);
+    for (let k = -1; k <= 1; k++) { const toe = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.06, 0.55, 6), claw); toe.rotation.x = Math.PI / 2 - 0.15; toe.rotation.z = k * 0.5; toe.position.set(s * 0.72 + k * 0.18, 0.05, 0.38); toe.position.sub(hip); lgG.add(toe); } }
   const body = new THREE.Mesh(new THREE.BoxGeometry(2.0, 1.4, 1.8), new THREE.MeshStandardMaterial({ map: lt, roughness: 0.95 })); body.position.y = L + 0.75;
   const tt = thatchTex(); tt.wrapS = tt.wrapT = THREE.RepeatWrapping; tt.repeat.set(2, 2);
   const roof = new THREE.Mesh(new THREE.CylinderGeometry(1.45, 1.45, 2.5, 22, 1, true, Math.PI / 2, Math.PI), new THREE.MeshBasicMaterial({ map: tt, side: THREE.DoubleSide, color: "#a8c08a" })); roof.rotation.x = Math.PI / 2; roof.position.y = L + 1.45; roof.scale.set(1.15, 1, 0.8);
@@ -33,7 +33,7 @@ const buildHut = () => { const g = new THREE.Group(), dark = worldMat("#2b1c12")
   const door = new THREE.Mesh(new THREE.BoxGeometry(0.62, 1.0, 0.06), new THREE.MeshBasicMaterial({ color: "#ffb347" })); door.position.set(0, L + 0.6, 0.92);
   const frame = new THREE.Mesh(new THREE.BoxGeometry(0.74, 1.12, 0.05), dark); frame.position.set(0, L + 0.6, 0.9);
   for (const s of [-1, 1]) { const w2 = new THREE.Mesh(new THREE.BoxGeometry(0.34, 0.34, 0.05), new THREE.MeshBasicMaterial({ color: "#ffd27a" })); w2.position.set(s * 0.72, L + 1.05, 0.92); g.add(w2); }
-  g.add(body, roof, frame, door); g.position.set(HUT.x, 0, HUT.z); return g; };
+  g.add(body, roof, frame, door); g.userData.legs = legs; g.position.set(HUT.x, 0, HUT.z); return g; };
 const buildFence = () => { const g = new THREE.Group(), wood = worldMat("#3a2a1c"), bone = worldMat("#d8d0b8");
   for (let i = -9; i <= 9; i++) { if (Math.abs(i) * 0.55 < FENCE.gate) continue; const x = i * 0.55 + (rnd(i + 7) - 0.5) * 0.25, z = FENCE.z + Math.abs(i) * 0.04 + (rnd(i + 8) - 0.5) * 0.3, h = 1.2 + rnd(i + 40) * 0.8, tilt = (rnd(i + 9) - 0.5) * 0.3;
     const grp = new THREE.Group(); grp.position.set(x, 0, z); grp.rotation.z = tilt; const p = new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.06, h, 7), wood); p.position.y = h / 2; const sk = skull(); sk.position.y = h + 0.14; sk.scale.setScalar(1.1 + rnd(i) * 0.35); sk.rotation.y = (rnd(i + 3) - 0.5) * 0.9;
@@ -53,9 +53,9 @@ const buildScene = () => {
   const fogs: THREE.Mesh[] = []; for (let i = 0; i < 5; i++) { const f = new THREE.Mesh(new THREE.PlaneGeometry(40, 2.4), new THREE.MeshBasicMaterial({ color: "#b8d28a", transparent: true, opacity: 0.06 + 0.025 * i, depthWrite: false })); f.position.set(0, 0.6 + 0.1 * i, -5.5 - i * 2.2); g.add(f); fogs.push(f); }
   return { g, hut, lampHut, lampSk, fogs };
 };
-export type R = { x: number; z: number; y: number; vis: boolean; ry: number };
-export type S = { flicker: number; riders: R[]; hutY: number; hutSway: number; hutRot: number; flare: number };
-export const S0: S = { flicker: 1, riders: [0, 1, 2].map(() => ({ x: 0, z: -9, y: 0, vis: false, ry: 0 })), hutY: 0, hutSway: 0, hutRot: 0, flare: 0 };
+export type R = { x: number; z: number; y: number; vis: boolean; ry: number; gait: number; amp: number };
+export type S = { flicker: number; riders: R[]; hutY: number; hutSway: number; hutRot: number; flare: number; hutGait: number; hutAmp: number };
+export const S0: S = { flicker: 1, riders: [0, 1, 2].map(() => ({ x: 0, z: -9, y: 0, vis: false, ry: 0, gait: 0, amp: 0 })), hutY: 0, hutSway: 0, hutRot: 0, flare: 0, hutGait: 0, hutAmp: 0 };
 export const mountWorld = (scene: THREE.Scene, gl: THREE.WebGLRenderer) => {
   gl.toneMapping = THREE.NeutralToneMapping; gl.toneMappingExposure = 1.0;
   const P = palette("#8fb4d8", "#3d5a80", "#ffb060");
@@ -66,7 +66,8 @@ export const mountWorld = (scene: THREE.Scene, gl: THREE.WebGLRenderer) => {
   const chars = new THREE.Group(); chars.scale.setScalar(D_SCALE); scene.add(chars);
   return { L, chars, W,
     update: (F: number, cam: THREE.PerspectiveCamera, st: S = S0) => { L.fit(cam, 26, 10); INK.color.set("#0a1018"); const k = st.flicker * (1 + 0.08 * Math.sin(F * 0.6) + 0.05 * Math.sin(F * 1.7)); W.lampHut.intensity = 4.5 * k; W.lampSk.intensity = 7 * (0.9 + 0.1 * Math.sin(F * 0.4));
-      st.riders.forEach((r, i) => { const h = horses[i]; h.visible = r.vis; h.position.set(r.x - 0.1, Math.max(0, r.y), r.z); h.rotation.y = r.ry + 0.15; });
+      st.riders.forEach((r, i) => { const h = horses[i]; h.visible = r.vis; h.position.set(r.x - 0.1, Math.max(0, r.y), r.z); h.rotation.y = r.ry + 0.15; (h.userData.legs as THREE.Group[]).forEach((lg, j) => { lg.rotation.z = r.amp * Math.sin(r.gait + (j % 2 ? Math.PI : 0) + (j > 1 ? Math.PI / 2 : 0)); }); });
+      (W.hut.userData.legs as THREE.Group[]).forEach((lg, j) => { lg.rotation.x = st.hutAmp * Math.sin(st.hutGait + (j ? Math.PI : 0)); });
       W.hut.position.y = st.hutY; W.hut.rotation.z = st.hutSway; W.hut.rotation.y = st.hutRot; (flare.material as THREE.MeshBasicMaterial).opacity = st.flare; W.lampHut.intensity += 14 * st.flare; },
     siteLight: (group: THREE.Object3D) => { const q = group.worldToLocal(new THREE.Vector3(0, 1.8, FENCE.z + 0.8)); const lamps: Lamp[] = [{ pos: [q.x, q.y, q.z], color: "#cfe3b0", strength: 0.9, reach: 6 / D_SCALE }]; applySiteLight(group, { color: "#bcd4ff", ambient: "#7f9ac0", lamps }); },
   };
@@ -81,6 +82,7 @@ export const buildHorse = (color: string, mane: string, glow = "#000000") => { c
   for (const s of [-1, 1]) { const ear = new THREE.Mesh(new THREE.ConeGeometry(0.045, 0.15, 5), m); ear.position.set(1.0, 1.76, s * 0.08); g.add(ear); }
   for (const s of [-1, 1]) { const eye = new THREE.Mesh(new THREE.SphereGeometry(0.035, 8, 8), new THREE.MeshBasicMaterial({ color: "#ffeeaa" })); eye.position.set(1.08, 1.56, s * 0.12); g.add(eye); }
   const mn = new THREE.Mesh(new THREE.BoxGeometry(0.07, 0.42, 0.06), dk); mn.position.set(0.74, 1.46, 0); mn.rotation.z = -0.8; g.add(mn);
-  for (const [x, z] of [[0.55, 0.2], [0.55, -0.2], [-0.55, 0.2], [-0.55, -0.2]]) { const lg = new THREE.Mesh(new THREE.CylinderGeometry(0.075, 0.06, 0.85, 8), m); lg.position.set(x, 0.43, z); g.add(lg); const hf = new THREE.Mesh(new THREE.CylinderGeometry(0.085, 0.085, 0.08, 8), dk); hf.position.set(x, 0.04, z); g.add(hf); }
+  const hl: THREE.Group[] = []; for (const [x, z] of [[0.55, 0.2], [0.55, -0.2], [-0.55, 0.2], [-0.55, -0.2]]) { const pv = new THREE.Group(); pv.position.set(x, 0.85, z); g.add(pv); hl.push(pv); const lg = new THREE.Mesh(new THREE.CylinderGeometry(0.075, 0.06, 0.85, 8), m); lg.position.set(0, -0.42, 0); pv.add(lg); const hf = new THREE.Mesh(new THREE.CylinderGeometry(0.085, 0.085, 0.08, 8), dk); hf.position.set(0, -0.81, 0); pv.add(hf); }
+  g.userData.legs = hl;
   const tail = new THREE.Mesh(new THREE.CapsuleGeometry(0.08, 0.55, 4, 8), dk); tail.position.set(-0.98, 0.95, 0); tail.rotation.z = 0.55; g.add(tail);
   return g; };
