@@ -68,13 +68,14 @@ export const mountWorld = (scene: THREE.Scene, gl: THREE.WebGLRenderer) => {
 };
 
 /** A simple horse (original, built from capsules), facing +x. Metres. */
-export const buildHorse = (color: string, mane: string) => { const g = new THREE.Group(), m = worldMat(color), dk = worldMat(mane);
-  const body = new THREE.Mesh(new THREE.CapsuleGeometry(0.34, 0.95, 6, 14), m); body.rotation.z = Math.PI / 2; body.position.y = 1.0; g.add(body);
-  const neck = new THREE.Mesh(new THREE.CapsuleGeometry(0.17, 0.55, 6, 10), m); neck.position.set(0.78, 1.42, 0); neck.rotation.z = -0.65; g.add(neck);
-  const head = new THREE.Mesh(new THREE.CapsuleGeometry(0.14, 0.42, 6, 10), m); head.position.set(1.12, 1.68, 0); head.rotation.z = -1.25; g.add(head);
-  for (const s of [-1, 1]) { const ear = new THREE.Mesh(new THREE.ConeGeometry(0.04, 0.14, 5), m); ear.position.set(0.98, 1.92, s * 0.07); g.add(ear); }
-  const eye = new THREE.Mesh(new THREE.SphereGeometry(0.03, 8, 8), new THREE.MeshBasicMaterial({ color: "#ffeeaa" })); eye.position.set(1.12, 1.73, 0.12); g.add(eye);
-  const mn = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.55, 0.05), dk); mn.position.set(0.7, 1.55, 0); mn.rotation.z = -0.65; g.add(mn);
-  for (const [x, z] of [[0.5, 0.2], [0.5, -0.2], [-0.5, 0.2], [-0.5, -0.2]]) { const lg = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.05, 0.85, 8), m); lg.position.set(x, 0.43, z); g.add(lg); const hf = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.07, 0.07, 8), dk); hf.position.set(x, 0.04, z); g.add(hf); }
-  const tail = new THREE.Mesh(new THREE.CapsuleGeometry(0.06, 0.6, 4, 8), dk); tail.position.set(-0.95, 0.95, 0); tail.rotation.z = 0.5; g.add(tail);
+export const buildHorse = (color: string, mane: string, glow = "#000000") => { const g = new THREE.Group(), m = worldMat(color), dk = worldMat(mane);
+  if (glow !== "#000000") for (const mm of [m, dk]) (mm as THREE.MeshStandardMaterial).emissive?.set(glow);
+  const body = new THREE.Mesh(new THREE.CapsuleGeometry(0.36, 0.9, 6, 14), m); body.rotation.z = Math.PI / 2; body.position.y = 1.0; g.add(body);
+  const neck = new THREE.Mesh(new THREE.CapsuleGeometry(0.2, 0.3, 6, 10), m); neck.position.set(0.82, 1.33, 0); neck.rotation.z = -0.8; g.add(neck);
+  const head = new THREE.Mesh(new THREE.CapsuleGeometry(0.15, 0.36, 6, 10), m); head.position.set(1.12, 1.5, 0); head.rotation.z = -1.4; g.add(head);
+  for (const s of [-1, 1]) { const ear = new THREE.Mesh(new THREE.ConeGeometry(0.045, 0.15, 5), m); ear.position.set(1.0, 1.76, s * 0.08); g.add(ear); }
+  for (const s of [-1, 1]) { const eye = new THREE.Mesh(new THREE.SphereGeometry(0.035, 8, 8), new THREE.MeshBasicMaterial({ color: "#ffeeaa" })); eye.position.set(1.08, 1.56, s * 0.12); g.add(eye); }
+  const mn = new THREE.Mesh(new THREE.BoxGeometry(0.07, 0.42, 0.06), dk); mn.position.set(0.74, 1.46, 0); mn.rotation.z = -0.8; g.add(mn);
+  for (const [x, z] of [[0.55, 0.2], [0.55, -0.2], [-0.55, 0.2], [-0.55, -0.2]]) { const lg = new THREE.Mesh(new THREE.CylinderGeometry(0.075, 0.06, 0.85, 8), m); lg.position.set(x, 0.43, z); g.add(lg); const hf = new THREE.Mesh(new THREE.CylinderGeometry(0.085, 0.085, 0.08, 8), dk); hf.position.set(x, 0.04, z); g.add(hf); }
+  const tail = new THREE.Mesh(new THREE.CapsuleGeometry(0.08, 0.55, 4, 8), dk); tail.position.set(-0.98, 0.95, 0); tail.rotation.z = 0.55; g.add(tail);
   return g; };

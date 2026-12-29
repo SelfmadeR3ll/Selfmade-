@@ -31,10 +31,10 @@ const Inner: React.FC<{ shot: Shot; f: number; riders?: boolean }> = ({ shot, f,
       gs.push(buildCharacter(me, HERO.style, envFor(W.chars)), buildCharacter(him, BABA.style, envFor(W.chars)));
     } else {
       const arms = (c: V3) => ({ R: local(c, 0, 0.5, 0.2, 0.6), L: local(c, 0, -0.5, 0.2, 0.6) });
-      const me = stand(f, { ...HERO.face, eyes: "O", mouth: "o" }, -1.15, 4.8, 0.0, pockets, { tilt: -0.05 });
+      const me = stand(f, { ...HERO.face, eyes: "O", mouth: "o" }, -0.2, 5.5, 0.0, pockets, { tilt: -0.05 });
       gs.push(buildCharacter(me, HERO.style, envFor(W.chars)));
-      const defs: [number, typeof WHITE, string, string][] = [[-2.3, WHITE, "#e8eaf0", "#9aa0b4"], [0.0, RED, "#b3302b", "#4a1010"], [2.3, BLACK, "#1b1c24", "#05050a"]];
-      for (const [x, cm, col, mane] of defs) { gs.push(buildCharacter(stand(f, cm.face, x, -0.9, 0, arms, { lift: 0.5, lean: 0.04 }), cm.style, envFor(W.chars))); const h = buildHorse(col, mane); h.position.set(x - 0.1, 0, -0.9); h.rotation.y = 0.15; inkOutline(h, { width: 0.02, min: 2.5, max: 5 }); W.W.g.add(h); extra.push(h); }
+      const defs: [number, typeof WHITE, string, string][] = [[-2.3, WHITE, "#e8eaf0", "#9aa0b4"], [0.0, RED, "#b3302b", "#4a1010"], [2.3, BLACK, "#1b1c24", "#0a0a14"]];
+      for (const [x, cm, col, mane] of defs) { gs.push(buildCharacter(stand(f, cm.face, x, -0.9, 0, arms, { lift: 0.22, lean: 0.04 }), cm.style, envFor(W.chars))); const h = buildHorse(col, mane, col === "#1b1c24" ? "#2a2e52" : "#000000"); h.position.set(x - 0.1, 0, -0.9); h.rotation.y = 0.15; inkOutline(h, { width: 0.02, min: 2.5, max: 5 }); W.W.g.add(h); extra.push(h); }
     }
     gs.forEach((g) => W.chars.add(g)); W.siteLight(W.chars); invalidate();
     return () => { gs.forEach((g) => { W.chars.remove(g); disposeCharacter(g); }); extra.forEach((o) => o.parent?.remove(o)); };
