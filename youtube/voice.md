@@ -92,3 +92,5 @@ Every Short sets the scene in the first 2 seconds, SHOWN not said:
 7. PAYOFF lands ON Flash and calls back the opening (same couch, same clock, later).
 8. BUTTON: one last Flash line that shows he learned nothing ("Worth it.").
 Recurring world (use again so viewers feel they know it): the clock tag, Flash's couch, Stacks' kitchen, the delivery driver.
+9. Every script LABELS three beats: HOOK (0:00, scored 60+ on hookscore), CLIMAX (~0:18-0:20, the biggest visual moment: the scariest number + Flash's biggest reaction), PAYOFF (~0:21, Stacks wins or a draw, the lesson lands, callback to the opening).
+10. ALWAYS KEEP: the spoken mid-video SUBSCRIBE joke (big flashing button between them, Flash's silly promise, Stacks "That's not how that works.") AND the spoken comment question about the viewer as the last line. Never drop either one.
