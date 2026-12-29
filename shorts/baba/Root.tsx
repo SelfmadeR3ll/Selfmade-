@@ -2,6 +2,7 @@ import React from "react";
 import { Composition } from "remotion";
 import { CharonStill as BabaStill } from "./Still";
 import { BabaShort, type MapItem } from "./BabaShort";
+import { BabaSet } from "./Sets";
 import { BabaSheet } from "./Sheet";
 import { TOTAL } from "./words";
 import { FPS, WIDTH, HEIGHT, type Shot } from "./layout";
@@ -14,4 +15,11 @@ export const Root: React.FC = () => (<>
     calculateMetadata={({ props }) => ({ durationInFrames: Math.max(1, ((props as { map?: MapItem[] }).map ?? []).length) })} />
   <Composition id="SheetPeople" component={BabaSheet} durationInFrames={1} fps={FPS} width={1920} height={1080} defaultProps={{ mode: "people" as const }} />
   <Composition id="SheetRiders" component={BabaSheet} durationInFrames={1} fps={FPS} width={1920} height={1080} defaultProps={{ mode: "riders" as const }} />
+  <Composition id="Set-house" component={BabaSet} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{ id: "house" as const }} />
+  <Composition id="Set-forest" component={BabaSet} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{ id: "forest" as const }} />
+  <Composition id="Set-hut" component={BabaSet} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{ id: "hut" as const }} />
+  <Composition id="Set-grain" component={BabaSet} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{ id: "grain" as const }} />
+  <Composition id="Set-dawn" component={BabaSet} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{ id: "dawn" as const }} />
+  <Composition id="Set-sun" component={BabaSet} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{ id: "sun" as const }} />
+  <Composition id="Set-burn" component={BabaSet} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{ id: "burn" as const }} />
 </>);

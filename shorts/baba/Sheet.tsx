@@ -15,12 +15,12 @@ import { worldMat } from "../../kit/light";
 let CAM = { pos: [0, 1.5, 8.2] as [number, number, number], target: [0, 1.15, 0] as [number, number, number], fov: 34 };
 const setCam = (m: string) => { CAM = m === "riders" ? { pos: [0, 1.6, 11.2], target: [0, 1.2, 0], fov: 34 } : { pos: [0, 1.5, 8.2], target: [0, 1.15, 0], fov: 34 }; };
 const proj = (p: [number, number, number], w: number, h: number) => { const c = new THREE.PerspectiveCamera(CAM.fov, w / h, 0.05, 200); c.position.set(...CAM.pos); c.lookAt(new THREE.Vector3(...CAM.target)); c.updateMatrixWorld(); const v = new THREE.Vector3(...p).project(c); return { x: ((v.x + 1) / 2) * w, y: ((1 - v.y) / 2) * h }; };
-const doll = () => { const g = new THREE.Group(), skin = worldMat("#f7dcc4"), body = worldMat("#d6453a"), sc = worldMat("#2f5fa8");
+export const doll = () => { const g = new THREE.Group(), skin = worldMat("#f7dcc4"), body = worldMat("#d6453a"), sc = worldMat("#2f5fa8");
   const b = new THREE.Mesh(new THREE.ConeGeometry(0.2, 0.46, 16), body); b.position.y = 0.23; const hd = new THREE.Mesh(new THREE.SphereGeometry(0.15, 16, 12), skin); hd.position.y = 0.55;
   const kc = new THREE.Mesh(new THREE.SphereGeometry(0.165, 16, 12, 0, Math.PI * 2, 0, Math.PI * 0.55), sc); kc.position.y = 0.57;
   for (const s of [-1, 1]) { const e = new THREE.Mesh(new THREE.SphereGeometry(0.018, 6, 6), new THREE.MeshBasicMaterial({ color: "#2a1a12" })); e.position.set(s * 0.05, 0.54, 0.14); g.add(e); }
   const ap = new THREE.Mesh(new THREE.CircleGeometry(0.1, 16), worldMat("#f4efe4")); ap.position.set(0, 0.22, 0.17); ap.rotation.x = -0.25; g.add(b, hd, kc, ap); inkOutline(g, { width: 0.02, min: 2.5, max: 5 }); return g; };
-const mortar = () => { const g = new THREE.Group(); const m = new THREE.Mesh(new THREE.CylinderGeometry(0.5, 0.3, 0.55, 14), worldMat("#6b6f7a")); m.position.y = 0.28; const p = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.08, 1.7, 8), worldMat("#6b4a2a")); p.position.set(0.3, 0.95, 0); p.rotation.z = 0.35;
+export const mortar = () => { const g = new THREE.Group(); const m = new THREE.Mesh(new THREE.CylinderGeometry(0.5, 0.3, 0.55, 14), worldMat("#6b6f7a")); m.position.y = 0.28; const p = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.08, 1.7, 8), worldMat("#6b4a2a")); p.position.set(0.3, 0.95, 0); p.rotation.z = 0.35;
   const br = new THREE.Mesh(new THREE.CylinderGeometry(0.025, 0.025, 1.5, 6), worldMat("#6b4a2a")); br.position.set(-0.7, 0.8, 0.1); br.rotation.z = -0.2; const bs = new THREE.Mesh(new THREE.ConeGeometry(0.17, 0.5, 10), worldMat("#b8963a")); bs.position.set(-0.83, 0.16, 0.1); bs.rotation.z = Math.PI - 0.2;
   g.add(m, p, br, bs); inkOutline(g, { width: 0.02, min: 2.5, max: 5 }); return g; };
 
