@@ -12,7 +12,7 @@ for i, line in enumerate(lines):
     dur = len(y) / SR; ws = line.split(); wt = [len(w.strip('.,!?"')) + 1.5 for w in ws]; tot = sum(wt); x = t
     for w, q in zip(ws, wt): words.append({"w": w, "a": round(x, 3), "b": round(x + dur * q / tot, 3)}); x += dur * q / tot
     chunks.append(y); t += dur
-    gap = 1.0 if line.startswith('Pause.') else 0.45 if line.endswith('?') or 'contract' in line else (0.32 if line.endswith('.') else 0.2)
+    gap = 0.28 if line.endswith('?') else (0.16 if line.endswith('.') else 0.12)
     if i < len(lines) - 1: chunks.append(pause(gap)); t += gap
 y = np.concatenate(chunks)
 sf.write(out, y, SR); json.dump(words, open(out.replace('.wav', '_words.json'), 'w'))
