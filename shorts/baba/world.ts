@@ -17,7 +17,7 @@ const groundTex = () => canvasTex(512, 1024, (g) => { g.fillStyle = "#2c4a26"; g
 const birchTex = () => canvasTex(128, 512, (g) => { g.fillStyle = "#d9d7c8"; g.fillRect(0, 0, 128, 512); for (let i = 0; i < 40; i++) { g.fillStyle = `rgba(30,32,28,${0.45 + rnd(i) * 0.4})`; const y = rnd(i + 2) * 512, w = 20 + rnd(i + 3) * 70; g.fillRect(rnd(i + 4) * (128 - w), y, w, 3 + rnd(i + 5) * 6); } });
 const logTex = () => canvasTex(256, 256, (g) => { g.fillStyle = "#5a4330"; g.fillRect(0, 0, 256, 256); for (let r = 0; r < 8; r++) { g.fillStyle = r % 2 ? "#6a5039" : "#4d3827"; g.fillRect(0, r * 32, 256, 28); g.fillStyle = "#2a1c12"; g.fillRect(0, r * 32 + 28, 256, 4); for (let k = 0; k < 6; k++) { g.fillStyle = "rgba(20,12,8,0.35)"; g.fillRect(rnd(r * 9 + k) * 256, r * 32 + 4, 2 + rnd(k) * 3, 20); } } });
 const thatchTex = () => canvasTex(256, 256, (g) => { g.fillStyle = "#4a6a2e"; g.fillRect(0, 0, 256, 256); for (let i = 0; i < 700; i++) { const x = rnd(i) * 256, y = rnd(i + 1) * 256; g.strokeStyle = ["#7a9b4a", "#34501f", "#8aa55a", "#5b4a2a"][i % 4]; g.lineWidth = 1 + rnd(i + 2) * 2; g.beginPath(); g.moveTo(x, y); g.lineTo(x + (rnd(i + 3) - 0.5) * 6, y + 14 + rnd(i + 4) * 22); g.stroke(); } });
-const birch = (h: number, r: number, seed: number) => { const g = new THREE.Group(), t = birchTex(); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(1, h / 3); const m = new THREE.Mesh(new THREE.CylinderGeometry(r * 0.8, r, h, 10), new THREE.MeshStandardMaterial({ map: t, roughness: 0.9 })); m.position.y = h / 2; m.rotation.z = (rnd(seed) - 0.5) * 0.05; g.add(m);
+const birch = (h: number, r: number, seed: number) => { const g = new THREE.Group(), t = birchTex(); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(1, h / 3); const m = new THREE.Mesh(new THREE.CylinderGeometry(r * 0.8, r, h, 10), new THREE.MeshStandardMaterial({ map: t, roughness: 0.9, emissive: "#b9c4b8", emissiveMap: t, emissiveIntensity: 0.55 })); m.position.y = h / 2; m.rotation.z = (rnd(seed) - 0.5) * 0.05; g.add(m);
   for (let b = 0; b < 2; b++) { const br = new THREE.Mesh(new THREE.CylinderGeometry(0.015, 0.04, 0.9, 5), worldMat("#2b2a24")); br.position.set(0, h * (0.45 + 0.17 * b), 0); br.rotation.z = (b % 2 ? 1 : -1) * (0.9 + rnd(seed + b) * 0.3); br.translateY(0.4); g.add(br); } return g; };
 const skull = () => { const g = new THREE.Group(); const bone = worldMat("#e0d9c0"), cr = new THREE.Mesh(new THREE.SphereGeometry(0.19, 14, 10), bone); cr.scale.set(1, 1.1, 1.05); const jaw = new THREE.Mesh(new THREE.BoxGeometry(0.17, 0.09, 0.14), bone); jaw.position.set(0, -0.16, 0.06);
   const eyeM = new THREE.MeshBasicMaterial({ color: "#9dff8a" }); for (const s of [-1, 1]) { const e = new THREE.Mesh(new THREE.SphereGeometry(0.05, 8, 8), eyeM); e.position.set(s * 0.075, 0.02, 0.15); g.add(e); const gl = new THREE.Mesh(new THREE.SphereGeometry(0.09, 8, 8), new THREE.MeshBasicMaterial({ color: "#9dff8a", transparent: true, opacity: 0.14, depthWrite: false })); gl.position.copy(e.position); g.add(gl); }
@@ -47,7 +47,7 @@ const buildScene = () => {
   for (let i = 0; i < 30; i++) { const side = i % 2 ? 1 : -1, t = birch(9 + rnd(i) * 3, 0.16 + rnd(i + 1) * 0.1, i); t.position.set(side * (2.4 + rnd(i + 2) * 3.8), 0, 3 - i * 0.8); g.add(t); }
   for (let i = 0; i < 14; i++) { const t = birch(11, 0.22, i + 60); t.position.set(-9 + i * 1.4, 0, -9 + rnd(i) * 2); g.add(t); }
   const hut = buildHut(); g.add(hut); g.add(buildFence());
-  const lampHut = new THREE.PointLight("#ff9a48", 8, 8, 1.4); lampHut.position.set(HUT.x, HUT.leg + 0.9, HUT.z + 1.8); g.add(lampHut);
+  const lampHut = new THREE.PointLight("#ff9a48", 4.5, 6, 1.5); lampHut.position.set(HUT.x, HUT.leg + 0.9, HUT.z + 1.8); g.add(lampHut);
   const lampSk = new THREE.PointLight("#9dff8a", 9, 7, 1.5); lampSk.position.set(0, 1.4, FENCE.z + 0.6); g.add(lampSk);
   const mort = new THREE.Mesh(new THREE.CylinderGeometry(0.5, 0.3, 0.5, 12), worldMat("#6b6f7a")); mort.position.set(1.7, 0.25, -0.6); const pest = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.07, 1.6, 7), worldMat("#6b4a2a")); pest.position.set(1.85, 0.9, -0.6); pest.rotation.z = 0.35; g.add(mort, pest);
   const fogs: THREE.Mesh[] = []; for (let i = 0; i < 5; i++) { const f = new THREE.Mesh(new THREE.PlaneGeometry(40, 2.4), new THREE.MeshBasicMaterial({ color: "#b8d28a", transparent: true, opacity: 0.06 + 0.025 * i, depthWrite: false })); f.position.set(0, 0.6 + 0.1 * i, -5.5 - i * 2.2); g.add(f); fogs.push(f); }
@@ -62,7 +62,19 @@ export const mountWorld = (scene: THREE.Scene, gl: THREE.WebGLRenderer) => {
   const W = buildScene(); inkOutline(W.g, { width: 0.02, min: 3.0, max: 6.5 }); scene.add(W.g); scene.background = new THREE.Color("#0b1f22");
   const chars = new THREE.Group(); chars.scale.setScalar(D_SCALE); scene.add(chars);
   return { L, chars, W,
-    update: (F: number, cam: THREE.PerspectiveCamera, st: S = S0) => { L.fit(cam, 26, 10); INK.color.set("#0a1018"); const k = st.flicker * (1 + 0.08 * Math.sin(F * 0.6) + 0.05 * Math.sin(F * 1.7)); W.lampHut.intensity = 8 * k; W.lampSk.intensity = 7 * (0.9 + 0.1 * Math.sin(F * 0.4)); },
-    siteLight: (group: THREE.Object3D) => { const q = group.worldToLocal(new THREE.Vector3(0, 1.8, FENCE.z + 0.8)); const lamps: Lamp[] = [{ pos: [q.x, q.y, q.z], color: "#ffb060", strength: 1.1, reach: 6 / D_SCALE }]; applySiteLight(group, { color: "#bcd4ff", ambient: "#7f9ac0", lamps }); },
+    update: (F: number, cam: THREE.PerspectiveCamera, st: S = S0) => { L.fit(cam, 26, 10); INK.color.set("#0a1018"); const k = st.flicker * (1 + 0.08 * Math.sin(F * 0.6) + 0.05 * Math.sin(F * 1.7)); W.lampHut.intensity = 4.5 * k; W.lampSk.intensity = 7 * (0.9 + 0.1 * Math.sin(F * 0.4)); },
+    siteLight: (group: THREE.Object3D) => { const q = group.worldToLocal(new THREE.Vector3(0, 1.8, FENCE.z + 0.8)); const lamps: Lamp[] = [{ pos: [q.x, q.y, q.z], color: "#cfe3b0", strength: 0.9, reach: 6 / D_SCALE }]; applySiteLight(group, { color: "#bcd4ff", ambient: "#7f9ac0", lamps }); },
   };
 };
+
+/** A simple horse (original, built from capsules), facing +x. Metres. */
+export const buildHorse = (color: string, mane: string) => { const g = new THREE.Group(), m = worldMat(color), dk = worldMat(mane);
+  const body = new THREE.Mesh(new THREE.CapsuleGeometry(0.34, 0.95, 6, 14), m); body.rotation.z = Math.PI / 2; body.position.y = 1.0; g.add(body);
+  const neck = new THREE.Mesh(new THREE.CapsuleGeometry(0.17, 0.55, 6, 10), m); neck.position.set(0.78, 1.42, 0); neck.rotation.z = -0.65; g.add(neck);
+  const head = new THREE.Mesh(new THREE.CapsuleGeometry(0.14, 0.42, 6, 10), m); head.position.set(1.12, 1.68, 0); head.rotation.z = -1.25; g.add(head);
+  for (const s of [-1, 1]) { const ear = new THREE.Mesh(new THREE.ConeGeometry(0.04, 0.14, 5), m); ear.position.set(0.98, 1.92, s * 0.07); g.add(ear); }
+  const eye = new THREE.Mesh(new THREE.SphereGeometry(0.03, 8, 8), new THREE.MeshBasicMaterial({ color: "#ffeeaa" })); eye.position.set(1.12, 1.73, 0.12); g.add(eye);
+  const mn = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.55, 0.05), dk); mn.position.set(0.7, 1.55, 0); mn.rotation.z = -0.65; g.add(mn);
+  for (const [x, z] of [[0.5, 0.2], [0.5, -0.2], [-0.5, 0.2], [-0.5, -0.2]]) { const lg = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.05, 0.85, 8), m); lg.position.set(x, 0.43, z); g.add(lg); const hf = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.07, 0.07, 8), dk); hf.position.set(x, 0.04, z); g.add(hf); }
+  const tail = new THREE.Mesh(new THREE.CapsuleGeometry(0.06, 0.6, 4, 8), dk); tail.position.set(-0.95, 0.95, 0); tail.rotation.z = 0.5; g.add(tail);
+  return g; };
