@@ -31,7 +31,7 @@ const buildBoat = () => { const g = new THREE.Group(), wood = worldMat("#4b3526"
   const pole = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.03, 3.4, 8), dark); pole.position.set(-0.35, 1.45, 0.45); pole.rotation.z = 0.12; pole.rotation.x = -0.1;
   const lamp = new THREE.Mesh(new THREE.SphereGeometry(0.07, 10, 8), new THREE.MeshBasicMaterial({ color: "#9fe8d2" })); lamp.position.set(BOAT.len / 2 + 0.55, 0.9, 0);
   const lamp2 = new THREE.PointLight("#7fe3c8", 5, 4, 1.5); lamp2.position.copy(lamp.position);
-  g.add(hull, bow, stern, rim, pole, lamp, lamp2); g.position.set(BOAT.x, 0.0, BOAT.z); g.rotation.y = 0.04; return g; };
+  g.add(hull, bow, stern, rim, pole, lamp, lamp2); g.position.set(BOAT.x, 0.0, BOAT.z); g.rotation.y = 0.04; g.userData.pole = pole; return g; };
 const buildScene = () => {
   const g = new THREE.Group();
   const sky = new THREE.Mesh(new THREE.PlaneGeometry(60, 30), new THREE.MeshBasicMaterial({ map: skyTex() })); sky.position.set(0, 9, -17); g.add(sky);
@@ -48,16 +48,18 @@ const buildScene = () => {
   const fogs: THREE.Mesh[] = []; for (let i = 0; i < 5; i++) { const f = new THREE.Mesh(new THREE.PlaneGeometry(40, 3.4), new THREE.MeshBasicMaterial({ color: "#a9c7d0", transparent: true, opacity: 0.06 + 0.025 * i, depthWrite: false })); f.position.set(0, 0.8 + 0.1 * i, -5.5 - i * 2.2); g.add(f); fogs.push(f); }
   return { g, lan, boat, fogs };
 };
-export type S = { flicker: number };
+export type S = { flicker: number; boat?: { x: number; z: number }; poleRot?: number; coin?: { vis: boolean; x: number; y: number; z: number; spin: number }; chain?: { vis: boolean; x: number; y: number; z: number } };
 export const S0: S = { flicker: 1 };
 export const mountWorld = (scene: THREE.Scene, gl: THREE.WebGLRenderer) => {
   gl.toneMapping = THREE.NeutralToneMapping; gl.toneMappingExposure = 1.0;
   const P = palette("#8fb4d8", "#3d5a80", "#ffb060");
   const L = mountLight(scene, gl, P, { sun: [-0.4, 0.8, 0.5], strength: 0.55, fill: 0.9, warm: "#a9c8f0", soft: 2.0, skyCol: "#8fb0d8", groundCol: "#33465e", map: 2048 });
   const W = buildScene(); inkOutline(W.g, { width: 0.02, min: 3.2, max: 7 }); scene.add(W.g); scene.background = new THREE.Color("#0b1430");
+  const coin = new THREE.Mesh(new THREE.CylinderGeometry(0.09, 0.09, 0.025, 20), new THREE.MeshBasicMaterial({ color: "#ffd23a" })); coin.visible = false; inkOutline(coin, { width: 0.02, min: 2.5, max: 5 }); scene.add(coin);
+  const chain = new THREE.Group(); for (let i = 0; i < 9; i++) { const l = new THREE.Mesh(new THREE.TorusGeometry(0.05, 0.014, 6, 12), worldMat("#2a2c36")); l.position.y = -i * 0.085; l.rotation.y = i % 2 ? Math.PI / 2 : 0; chain.add(l); } chain.visible = false; scene.add(chain);
   const chars = new THREE.Group(); chars.scale.setScalar(D_SCALE); scene.add(chars);
   return { L, chars, W,
-    update: (F: number, cam: THREE.PerspectiveCamera, st: S = S0) => { L.fit(cam, 26, 10); INK.color.set("#0a1018"); const k = st.flicker * (1 + 0.08 * Math.sin(F * 0.6) + 0.05 * Math.sin(F * 1.7)); W.lan.light.intensity = 9 * k; W.boat.position.y = 0.03 * Math.sin(F * 0.05); },
+    update: (F: number, cam: THREE.PerspectiveCamera, st: S = S0) => { L.fit(cam, 26, 10); INK.color.set("#0a1018"); const k = st.flicker * (1 + 0.08 * Math.sin(F * 0.6) + 0.05 * Math.sin(F * 1.7)); W.lan.light.intensity = 9 * k; W.boat.position.y = 0.03 * Math.sin(F * 0.05); if (st.boat) { W.boat.position.x = st.boat.x; W.boat.position.z = st.boat.z; } (W.boat.userData.pole as THREE.Mesh).rotation.z = 0.12 + (st.poleRot ?? 0); const c = st.coin; coin.visible = !!c?.vis; if (c) { coin.position.set(c.x, c.y, c.z); coin.rotation.set(Math.PI / 2 * 0.3, c.spin, Math.PI / 2); } const ch = st.chain; chain.visible = !!ch?.vis; if (ch) chain.position.set(ch.x, ch.y, ch.z); },
     siteLight: (group: THREE.Object3D) => { const q = group.worldToLocal(new THREE.Vector3(-1.0, 2.0, RIVER.bank + 1.2)); const lamps: Lamp[] = [{ pos: [q.x, q.y, q.z], color: "#ff9a48", strength: 1.2, reach: 6 / D_SCALE }]; applySiteLight(group, { color: "#bcd4ff", ambient: "#7f9ac0", lamps }); },
   };
 };
