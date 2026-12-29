@@ -22,7 +22,7 @@ const Inner: React.FC<{ shot: Shot; f: number }> = ({ shot, f }) => {
   useLayoutEffect(() => {
     const pockets = (c: V3) => ({ R: local(c, 0, 0.45, -0.25, 0.35), L: local(c, 0, -0.45, -0.25, 0.35) });
     const demand = (c: V3) => ({ R: local(c, 0, 0.55, 0.45, 1.0), L: local(c, 0, -0.62, -0.2, 0.1) });
-    const me = stand(f, { ...HERO.face, eyes: "O", mouth: "o" }, -0.25, 0.35, 0.0, pockets, { tilt: -0.05 });
+    const me = stand(f, { ...HERO.face, eyes: "O", mouth: "o" }, -0.2, 0.9, 0.0, pockets, { tilt: -0.05 });
     const him = stand(f, CHARON.face, BOAT.x - 0.15, BOAT.z + 0.2, 0, demand, { lift: 0.55, lean: -0.05 });
     const gs: THREE.Group[] = [buildCharacter(me, HERO.style, envFor(W.chars)), buildCharacter(him, CHARON.style, envFor(W.chars))];
     gs.forEach((g) => W.chars.add(g)); W.siteLight(W.chars); invalidate();
