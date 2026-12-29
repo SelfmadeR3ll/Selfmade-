@@ -1,41 +1,45 @@
-# PASTE INTO THE TERMINAL (FinanceBros folder)
-New Short: food delivery. v2 STORY + TEACH, ~25s (end card at 0:25). shortcheck FAILS checks 2 and 8 ON PURPOSE; every other check must pass.
+# PASTE INTO THE PHONE SESSION (FinanceBros builder)
+New Short: food delivery. Uses the v3 STORY RULES: the WHO/WHAT/WHEN block below is required (corner time tag, Flash in pajamas + bonnet + slippers under his red hoodie, Stacks in his work uniform under his grey hoodie). Add these story rules to HANDOFF.md so every future Short uses them.
+~25s (end card at 0:25). shortcheck FAILS checks 2 and 8 ON PURPOSE; every other check must pass.
 Stacks WINS: add 1 to Stacks in season_score.json and show it under the slam.
-MUST be visible: the receipt scroll lines + "$28.69" total; the mid-video SUBSCRIBE gag at 0:09 (BIG red SUBSCRIBE button CENTERED between Flash and Stacks, flashing and bouncing; both lines SPOKEN; Stacks' "NO. = REAL MONEY TIPS" stamp big and readable); STEP 1/2/3 cards; the water joke "$1 WATER → $9"; "COMMENT: HOW MANY TIMES A WEEK DO YOU ORDER? 👇" + "TAG YOUR DELIVERY-ADDICT FRIEND 😂" from 0:20 to the end card; the fine print.
-NO delivery app names or logos anywhere (bags and phone screens are plain). Numbers are verified, use them exactly. Keep it clean.
-First second: "-$2,136/YR" and the bag slam already moving at frame 1; "You" starts at 0:00.
+MUST be visible: corner tag "FRIDAY 11:47 PM · FLASH'S COUCH" (changes to 11:58 PM at 0:17); the receipt scroll + "$28.69"; the subscribe gag at 0:09 (BIG red button CENTERED between them, flashing + bouncing, both lines SPOKEN, stamp big and readable); STEP 1/2/3 cards; "$1 WATER → $9"; COMMENT + TAG lines from 0:20 to the end card; fine print.
+NO delivery app names or logos anywhere. Use the numbers exactly. Keep it clean.
 Save as food_delivery_short_1080.mp4, 1080x1920. Show ffprobe + screenshots at 0:00, 0:05, 0:09, 0:12, 0:17, 0:20, 0:25. Do NOT upload.
 
 ```
 TITLE: Why you're broke ordering a $15 burger
 COVER: $15 → $29
 POST: same time every day. SEASON 1: Stacks wins (read season_score.json, add 1 to Stacks, show it under the slam).
-FORMAT: v2 STORY + TEACH, ~25s (end card at 0:25). shortcheck checks 2 and 8 FAIL ON PURPOSE (length).
+FORMAT: v3 STORY RULES (who/what/when shown in 2s, a want, a 3-step ladder, twist by 0:05, teach while moving, payoff calls back, button). ~25s, end card at 0:25. shortcheck checks 2 and 8 FAIL ON PURPOSE (length).
 HOOK: hookscore 62 (The Question).
-NUMBERS (verified, all EXAMPLE): $15 burger, app menu price +20% = $18, delivery fee $3.99, service fee 15% = $2.70, tip $4 = $28.69 (show $29). 3x a week = 156 orders/yr: $4,476 delivered vs $2,340 picked up = $2,136/yr difference (show ~$2,100). No app names or logos.
+NUMBERS (verified, all EXAMPLE): $15 burger, app menu price +20% = $18, delivery fee $3.99, service fee 15% = $2.70, tip $4 = $28.69 (show $29). 3x a week = 156 orders/yr: $4,476 delivered vs $2,340 picked up = $2,136/yr difference. No app names or logos.
 
-[0:00] ON SCREEN: HUGE "-$2,136/YR" fills the top third + "SAME BURGER.". Flash flops on the couch tapping his phone, a delivery bag SLAMS on his doorstep, doorbell DING-DONG sound. Stacks walks in with the same burger in a takeout bag. Flash talks OVER the action.
+WHO / WHAT / WHEN (set in the first 2 seconds, no words needed):
+- Corner tag on screen, small, top left: "FRIDAY 11:47 PM · FLASH'S COUCH" (clock ticks).
+- FLASH: red hoodie OVER pajama pants, fuzzy slippers, a bonnet, sunk into the couch, chip crumbs on his chest. He's too comfy to move. WANT: food without getting up.
+- STACKS: grey hoodie over his WORK UNIFORM with a name tag, keys in hand, just walked in carrying a plain takeout bag he picked up on the way home.
+
+[0:00] ON SCREEN: HUGE "-$2,136/YR" fills the top third + "SAME BURGER." + the corner tag. Flash, on the couch, smashes the ORDER button on his phone, a delivery bag SLAMS onto his doorstep with a DING-DONG sound hit. Stacks walks in the door behind him with the same burger. Flash talks OVER the action.
 FLASH (to camera): You and your boy eat the same burger. You lose two thousand dollars a year on delivery. He loses zero. How?
-[0:03] ON SCREEN: Flash holds up his burger proudly: "$15 BURGER 🍔". Stacks raises one eyebrow.
-[0:05] ON SCREEN: TWIST. Whip-pan to Stacks unrolling Flash's receipt like a long scroll, glasses flash. Lines pop one by one: "MENU MARKUP $18 / DELIVERY $3.99 / SERVICE FEE $2.70 / TIP $4" → big red total "$28.69".
+[0:03] ON SCREEN: Flash holds his burger up like a trophy: "$15 BURGER 🍔". Stacks raises one eyebrow, slowly sets his own bag down.
+[0:05] ON SCREEN: TWIST. Whip-pan: Stacks pulls Flash's receipt and it UNROLLS across the floor like a scroll, glasses flash. Lines pop one at a time: "MENU MARKUP $18 / DELIVERY $3.99 / SERVICE FEE $2.70 / TIP $4" → big red total "$28.69".
 STACKS: Fifteen dollar burger? You paid twenty-nine.
-[0:08] ON SCREEN: Flash's jaw drops to the floor, record-scratch.
+[0:08] ON SCREEN: LADDER STEP 2. Flash's bonnet pops off, record-scratch. The phone buzzes: "ORDER #3 THIS WEEK". He hides it under a pillow.
 [0:09] ON SCREEN (MID-VIDEO SUBSCRIBE GAG, 2s): Flash and Stacks side by side, BIG red SUBSCRIBE button CENTERED between them, FLASHING and BOUNCING. Flash holds a sign "SUBSCRIBE = FREE DELIVERY 🛵". Stacks stamps it "NO. = REAL MONEY TIPS 🤓". The receipt total stays readable at the top.
 FLASH: Subscribe and get free delivery!
 STACKS: That's not how that works.
-[0:12] ON SCREEN: Big card "STEP 1: CHECK THE RECEIPT, NOT THE MENU". Fees light up red.
+[0:12] ON SCREEN: Stacks taps the receipt, fees light up red. Card: "STEP 1: CHECK THE RECEIPT, NOT THE MENU". Flash squints at it, horrified.
 STACKS: Step one, read the fees.
-[0:14] ON SCREEN: "STEP 2: PICK IT UP = $15". Stacks jogs to his car with the bag, a "-$14" sticker flies off Flash's receipt.
+[0:14] ON SCREEN: Card "STEP 2: PICK IT UP = $15". Stacks jangles his car keys and points at his own plain bag. Flash tries to stand up, the couch sucks him back down.
 STACKS: Step two, pick it up.
-[0:16] ON SCREEN: "STEP 3: DELIVERY = 1x A WEEK, NOT 3". Calendar with one delivery bag instead of three.
-[0:17] ON SCREEN: JOKE. Flash, too lazy to walk, orders a single bottle of water delivered... from the store across the street. The driver walks 10 steps. Receipt: "$1 WATER → $9". Flash: "Worth it." Stacks facepalms.
+[0:16] ON SCREEN: Card "STEP 3: DELIVERY 1x A WEEK, NOT 3". A calendar shows one delivery bag instead of three; two bags vanish with a poof.
+[0:17] ON SCREEN: LADDER STEP 3 + BUTTON JOKE. Corner tag changes to "11:58 PM". Flash, still on the couch, orders ONE bottle of water delivered from the store across the street. The driver walks 10 steps. Receipt: "$1 WATER → $9". Flash sips it, satisfied.
 FLASH: Worth it.
-[0:20] ON SCREEN: counter "3x A WEEK = $4,476/YR vs $2,340 PICKED UP" → big slam "STACKS WINS: +$2,136/YR", sound hit. SEASON SCORE under it (Stacks +1). Hard cut back to the opening frame. ENGAGEMENT (bottom third): big "COMMENT: HOW MANY TIMES A WEEK DO YOU ORDER? 👇" + smaller "TAG YOUR DELIVERY-ADDICT FRIEND 😂". Stay up until the end card.
+[0:20] ON SCREEN: Stacks facepalms. Counter "3x A WEEK = $4,476/YR vs $2,340 PICKED UP" → big slam "STACKS WINS: +$2,136/YR", sound hit. SEASON SCORE under it (Stacks +1). Hard cut back to the opening frame (same couch, same corner tag). ENGAGEMENT (bottom third, never over numbers): big "COMMENT: HOW MANY TIMES A WEEK DO YOU ORDER? 👇" + smaller "TAG YOUR DELIVERY-ADDICT FRIEND 😂". Both stay up until the end card.
 STACKS: Same burger. How many times a week do you order?
-[0:23] ON SCREEN: Flash hides his phone behind his back. Fine print stays on: "EXAMPLE: fees vary by app and city. Not financial advice."
-[0:25] ON SCREEN: END CARD (2s, no voice): "SUBSCRIBE" bouncing + "NEW MONEY FIGHT EVERY DAY". Cha-ching. Last frame matches frame 1. Ends ~0:27.
+[0:23] ON SCREEN: Flash slowly hides his phone behind his back, bonnet crooked. Fine print stays on: "EXAMPLE: fees vary by app and city. Not financial advice."
+[0:25] ON SCREEN: END CARD (2s, no voice): Flash and Stacks pointing at a big bouncing "SUBSCRIBE" + "NEW MONEY FIGHT EVERY DAY". Cha-ching. Last frame matches frame 1. Ends ~0:27.
 
-WHY: everyone pays for delivery (teens too), a receipt reveal is a real "oh no" moment, the comment question is a number anyone can answer, spoken subscribe gag converted on rent vs own.
 SAFETY: no app names, no logos, numbers labeled as example. Clean.
 
 ```

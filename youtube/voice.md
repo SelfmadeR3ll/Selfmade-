@@ -80,3 +80,15 @@ Write titles in this shape first; use title.py only to check length and the cove
 Flash's wrong take should be one people WANT to correct ("rent is throwing money away"): honest disagreement, never fake facts.
 5. MID-VIDEO SUBSCRIBE GAG (Dec 28): a 2s joke with a BIG red SUBSCRIBE button CENTERED between Flash and Stacks, flashing + bouncing, right after the twist (~0:08-0:12), never over the money numbers. Flash SAYS a silly promise out loud ("Subscribe and win the lottery!"), Stacks SAYS the correction ("That's not how that works.") and stamps the sign "NO. = REAL MONEY TIPS". Spoken beats on-screen text. Stacks must always correct it, so we never promise anything fake.
 - Dec 29: Rent vs Own = 224 views (10 of 10) BUT 50.3% viewed and +2 subs (87->89), first Short to really convert. Story+teach + spoken subscribe gag converts; big-ticket topic (mortgage) shrank the door. Keep format, pick topics everyone (incl. teens) pays for.
+
+## STORY RULES v3 (Dec 29, user: "more engaging stories, introduce who, what, when")
+Every Short sets the scene in the first 2 seconds, SHOWN not said:
+1. WHEN + WHERE tag on screen, small, top corner: "FRIDAY 11:47 PM · FLASH'S COUCH". A real time makes it a real moment.
+2. WHO is wearing WHAT: outfits tell the story with no words. Flash dresses for the bad habit (pajamas + bonnet on the couch, fake chain at the mall, shades indoors). Stacks dresses for the plan (work uniform walking home, gym clothes, apron cooking). Change outfits per story; hoodie colors stay (Flash red, Stacks grey) so viewers know them instantly.
+3. WANT: Flash wants something specific (to feel rich, to impress someone, to skip effort).
+4. LADDER: the problem gets worse 3 times, each beat bigger than the last.
+5. TWIST by 0:05: Stacks reveals the real cost.
+6. TEACH while the story keeps moving: STEP cards pop while Flash reacts or tries and fails. Never a lecture over a still frame.
+7. PAYOFF lands ON Flash and calls back the opening (same couch, same clock, later).
+8. BUTTON: one last Flash line that shows he learned nothing ("Worth it.").
+Recurring world (use again so viewers feel they know it): the clock tag, Flash's couch, Stacks' kitchen, the delivery driver.
