@@ -53,16 +53,21 @@ const buildScene = () => {
   const fogs: THREE.Mesh[] = []; for (let i = 0; i < 5; i++) { const f = new THREE.Mesh(new THREE.PlaneGeometry(40, 2.4), new THREE.MeshBasicMaterial({ color: "#b8d28a", transparent: true, opacity: 0.06 + 0.025 * i, depthWrite: false })); f.position.set(0, 0.6 + 0.1 * i, -5.5 - i * 2.2); g.add(f); fogs.push(f); }
   return { g, hut, lampHut, lampSk, fogs };
 };
-export type S = { flicker: number };
-export const S0: S = { flicker: 1 };
+export type R = { x: number; z: number; y: number; vis: boolean; ry: number };
+export type S = { flicker: number; riders: R[]; hutY: number; hutSway: number; hutRot: number; flare: number };
+export const S0: S = { flicker: 1, riders: [0, 1, 2].map(() => ({ x: 0, z: -9, y: 0, vis: false, ry: 0 })), hutY: 0, hutSway: 0, hutRot: 0, flare: 0 };
 export const mountWorld = (scene: THREE.Scene, gl: THREE.WebGLRenderer) => {
   gl.toneMapping = THREE.NeutralToneMapping; gl.toneMappingExposure = 1.0;
   const P = palette("#8fb4d8", "#3d5a80", "#ffb060");
   const L = mountLight(scene, gl, P, { sun: [-0.5, 0.8, 0.5], strength: 0.55, fill: 0.9, warm: "#a9c8f0", soft: 2.0, skyCol: "#8fb0d8", groundCol: "#2c4a3c", map: 2048 });
   const W = buildScene(); inkOutline(W.g, { width: 0.02, min: 3.0, max: 6.5 }); scene.add(W.g); scene.background = new THREE.Color("#0b1f22");
+  const horses = [["#e8eaf0", "#9aa0b4", "#000000"], ["#b3302b", "#4a1010", "#000000"], ["#1b1c24", "#0a0a14", "#2a2e52"]].map(([c, m, e]) => { const h = buildHorse(c, m, e); inkOutline(h, { width: 0.02, min: 2.5, max: 5 }); h.visible = false; W.g.add(h); return h; });
+  const flare = new THREE.Mesh(new THREE.PlaneGeometry(1.0, 1.35), new THREE.MeshBasicMaterial({ color: "#ffe6a0", transparent: true, opacity: 0, depthWrite: false })); flare.position.set(0, HUT.leg + 0.65, 0.97); W.hut.add(flare);
   const chars = new THREE.Group(); chars.scale.setScalar(D_SCALE); scene.add(chars);
   return { L, chars, W,
-    update: (F: number, cam: THREE.PerspectiveCamera, st: S = S0) => { L.fit(cam, 26, 10); INK.color.set("#0a1018"); const k = st.flicker * (1 + 0.08 * Math.sin(F * 0.6) + 0.05 * Math.sin(F * 1.7)); W.lampHut.intensity = 4.5 * k; W.lampSk.intensity = 7 * (0.9 + 0.1 * Math.sin(F * 0.4)); },
+    update: (F: number, cam: THREE.PerspectiveCamera, st: S = S0) => { L.fit(cam, 26, 10); INK.color.set("#0a1018"); const k = st.flicker * (1 + 0.08 * Math.sin(F * 0.6) + 0.05 * Math.sin(F * 1.7)); W.lampHut.intensity = 4.5 * k; W.lampSk.intensity = 7 * (0.9 + 0.1 * Math.sin(F * 0.4));
+      st.riders.forEach((r, i) => { const h = horses[i]; h.visible = r.vis; h.position.set(r.x - 0.1, Math.max(0, r.y), r.z); h.rotation.y = r.ry + 0.15; });
+      W.hut.position.y = st.hutY; W.hut.rotation.z = st.hutSway; W.hut.rotation.y = st.hutRot; (flare.material as THREE.MeshBasicMaterial).opacity = st.flare; W.lampHut.intensity += 14 * st.flare; },
     siteLight: (group: THREE.Object3D) => { const q = group.worldToLocal(new THREE.Vector3(0, 1.8, FENCE.z + 0.8)); const lamps: Lamp[] = [{ pos: [q.x, q.y, q.z], color: "#cfe3b0", strength: 0.9, reach: 6 / D_SCALE }]; applySiteLight(group, { color: "#bcd4ff", ambient: "#7f9ac0", lamps }); },
   };
 };
