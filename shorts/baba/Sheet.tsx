@@ -17,6 +17,7 @@ const setCam = (m: string) => { CAM = m === "riders" ? { pos: [0, 1.6, 11.2], ta
 const proj = (p: [number, number, number], w: number, h: number) => { const c = new THREE.PerspectiveCamera(CAM.fov, w / h, 0.05, 200); c.position.set(...CAM.pos); c.lookAt(new THREE.Vector3(...CAM.target)); c.updateMatrixWorld(); const v = new THREE.Vector3(...p).project(c); return { x: ((v.x + 1) / 2) * w, y: ((1 - v.y) / 2) * h }; };
 export const doll = () => { const g = new THREE.Group(), skin = worldMat("#f7dcc4"), body = worldMat("#d6453a"), sc = worldMat("#2f5fa8");
   const b = new THREE.Mesh(new THREE.ConeGeometry(0.2, 0.46, 16), body); b.position.y = 0.23; const hd = new THREE.Mesh(new THREE.SphereGeometry(0.15, 16, 12), skin); hd.position.y = 0.55;
+  const hr = new THREE.Mesh(new THREE.SphereGeometry(0.17, 16, 12, 0, Math.PI * 2, 0, Math.PI * 0.5), worldMat("#f0c050")); hr.position.set(0, 0.55, -0.02); g.add(hr);
   const kc = new THREE.Mesh(new THREE.SphereGeometry(0.165, 16, 12, 0, Math.PI * 2, 0, Math.PI * 0.55), sc); kc.position.y = 0.57;
   for (const s of [-1, 1]) { const e = new THREE.Mesh(new THREE.SphereGeometry(0.018, 6, 6), new THREE.MeshBasicMaterial({ color: "#2a1a12" })); e.position.set(s * 0.05, 0.54, 0.14); g.add(e); }
   const ap = new THREE.Mesh(new THREE.CircleGeometry(0.1, 16), worldMat("#f4efe4")); ap.position.set(0, 0.22, 0.17); ap.rotation.x = -0.25; g.add(b, hd, kc, ap); inkOutline(g, { width: 0.02, min: 2.5, max: 5 }); return g; };

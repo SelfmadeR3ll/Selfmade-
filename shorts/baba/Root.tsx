@@ -2,6 +2,7 @@ import React from "react";
 import { Composition } from "remotion";
 import { CharonStill as BabaStill } from "./Still";
 import { BabaShort, type MapItem } from "./BabaShort";
+import { BabaStory, TOTAL as STOTAL } from "./Story";
 import { BabaSet } from "./Sets";
 import { BabaSheet } from "./Sheet";
 import { TOTAL } from "./words";
@@ -22,4 +23,6 @@ export const Root: React.FC = () => (<>
   <Composition id="Set-dawn" component={BabaSet} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{ id: "dawn" as const }} />
   <Composition id="Set-sun" component={BabaSet} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{ id: "sun" as const }} />
   <Composition id="Set-burn" component={BabaSet} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{ id: "burn" as const }} />
+  <Composition id="BabaStory" component={BabaStory} durationInFrames={STOTAL} fps={FPS} width={WIDTH} height={HEIGHT} />
+  <Composition id="StoryMap" component={BabaStory} durationInFrames={10} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{ map: [{ F: 0 }] }} calculateMetadata={({ props }) => ({ durationInFrames: Math.max(1, (props as any).map.length) })} />
 </>);
