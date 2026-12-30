@@ -1,9 +1,9 @@
-# Headless Horseman Short 1 — script v2 (awaiting approval)
+# Headless Horseman Short 1 — script v3 (awaiting approval)
 
 Reworked to the user's retention order: strongest moment first, short middle, then
 climax -> subscribe joke -> payoff + comment question -> bridge line -> straight into the hook (loop).
 
-1. POV: Hooves behind you. A rider with no head.
+1. Hooves behind you. A rider with no head.   [on screen: "POV: HOOVES BEHIND YOU"]
 2. It's midnight in Sleepy Hollow, and you're riding home.
 3. He's the Headless Horseman, a soldier whose head a cannonball took.
 4. Every night he rises, searching for it. Tonight, he found you.
@@ -17,8 +17,8 @@ climax -> subscribe joke -> payoff + comment question -> bridge line -> straight
 12. Was it a ghost, or your rival, Brom Bones, playing a prank?
 13. Comment one for the ghost, or two for the prank.
 14. Washington Irving's 1820 story never says.
-15. But tonight, riding home alone, you hear it again.
-(then it loops into line 1)
+15. But tonight, riding home alone, you hear
+(no pause: it runs into line 1, so it reads "...you hear hooves behind you. A rider with no head.")
 
 About 140 words, about 38-42 s at Kokoro bm_lewis 1.3. Shorter than the 60 s rule on purpose: cuts explanation (user's middle rule). Tell the user if they want it back near 55 s.
 
@@ -36,3 +36,18 @@ Invented by us: nothing on screen except putting you in Ichabod's place. I dropp
 
 ## Hook score
 Same top-scoring hook as before: 41/100, WEAK (all five options scored 32-41).
+
+## Seamless loop (user rule: they should not notice they are rewatching)
+- Line 15 ends mid-sentence; line 1 finishes it. "POV" is on screen only, not spoken.
+- Voice starts on frame 1 and the last word ends on the last frame. No silence tail, no end card, no black dip at the start or the end.
+- Last shot = first shot: same camera and road, you galloping, and the rider appears behind you in the last second, as in frame 0.
+- Same sound bed at both ends (hooves and wind), so the join is not heard.
+
+## What your five retention graphs say (small samples, not proof)
+- Stayed to watch: Baba 54.2%, Charon 53.1%, Mary 51.0%, Medusa 50.0%. Average view 0:19, 0:21, 0:22, 0:26.
+- All four lose most viewers in the first 15-25 s, then the line goes flat, so those who stay mostly finish. The first 20 s is the job.
+- Baba: the cliff starts at about 0:09-0:10 and runs to about 0:20. That is the rider explanation, then "Which would you follow? Comment..." (0:12.6-17.9), then "Subscribe, or the black rider comes for you" (0:18-20).
+- Mary: the cliff is at about 0:19-0:24, which is the "Pause... comment the number" lines.
+- Charon: a late cliff at about 0:37-0:40. My timing for that Short is an estimate, and it may line up with "Subscribe, or he comes looking for your coin".
+- So in three of four, a drop lines up with a comment or subscribe prompt placed before the payoff. Your new order puts them after the climax. That is the test for this Short.
+- Medusa kept the most (34% at 0:30; Mary 22%, Baba not shown). I cannot tell why from the graph alone.
