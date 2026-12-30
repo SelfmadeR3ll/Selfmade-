@@ -1,14 +1,14 @@
 # Headless Horseman Short 1 — script v1 (awaiting approval)
 
-Hook: "POV: A headless rider is chasing you." (7 words)
+Hook: "POV: Hooves behind you. A rider with no head." (8 words, top scorer 41)
 
-1. POV: A headless rider is chasing you.
+1. POV: Hooves behind you. A rider with no head.
 2. It's midnight in Sleepy Hollow, and you are galloping home from a party.
-3. Behind you, hooves, and a dark rider with no head.
+3. He is chasing you, and he is gaining.
 4. He is the Headless Horseman, from Washington Irving's story of 1820.
 5. In the tale, he is a Hessian soldier whose head a cannonball took in the war.
 6. Now he rises from his grave every night, searching for it.
-7. You kick your horse, but he is gaining.
+7. You kick your horse, but his is faster.
 8. Your only hope is the church bridge, because he cannot cross it.
 9. Comment one to race for the bridge, or two to turn and face him.
 10. Subscribe, or he catches you.
@@ -27,7 +27,7 @@ Hook: "POV: A headless rider is chasing you." (7 words)
 - Comment prompt s9, early subscribe s10, close overlay "Subscribe, and comment who you want next."
 
 ## Hook score (hookscore.py)
-All five options scored 38-41 WEAK; chosen hook about 41. Same pattern as past Shorts (stakes and curiosity score low on a short POV line). Not fixed.
+Five options scored 32-41, all WEAK; the winner is 41. The others: "A headless rider chases you. Reach the bridge" 41, "He has no head, and he's chasing you" 37, "A headless rider is chasing you" 34, "Don't look back. He has no head" 32. Same pattern as past Shorts (stakes and curiosity score low on a short POV line). Not fixed.
 
 ## Lore check (web retellings, not the primary text)
 Sources agree: Irving, The Sketch Book, 1820; Hessian trooper decapitated by a cannonball; rides at night seeking his head; barred from crossing the wooden bridge by the church; Ichabod disappears; only his hat and a smashed pumpkin found; Brom Bones is the suspected prankster, never confirmed.
