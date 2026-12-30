@@ -8,17 +8,17 @@ import { buildCharacter, disposeCharacter, type Env } from "../../kit/character/
 import { mountWorld, S0, skyTex, pier, orbs, shoes, ripples, adobe, reeds, aura } from "./world";
 import { stand } from "./pose";
 import { local, type V3 } from "../../kit/character/skeleton";
-import { HERO, LLORONA, BRIDE, HUSBAND, OTHER, type CastMember } from "./cast";
+import { HERO, LLORONA, BRIDE, HUSBAND, OTHER, MOM, type CastMember } from "./cast";
 import { inkOutline } from "../../kit/ink";
 import { worldMat } from "../../kit/light";
 
-export type SetId = "river" | "wedding" | "shoes" | "wander" | "face" | "help" | "run";
+export type SetId = "home" | "river" | "wedding" | "shoes" | "wander" | "face" | "help" | "run";
 const Inner: React.FC<{ id: SetId }> = ({ id }) => {
   const { camera, scene, gl, advance, invalidate } = useThree(), cam = camera as THREE.PerspectiveCamera;
   const W = useMemo(() => mountWorld(scene, gl), [scene, gl]);
   const [handle] = useState(() => delayRender("set"));
   useEffect(() => { advance(performance.now()); requestAnimationFrame(() => { advance(performance.now()); requestAnimationFrame(() => { advance(performance.now()); continueRender(handle); }); }); }, [handle, advance]);
-  const CAMS: Record<SetId, [V3, V3, number]> = { river: [[0, 2.0, 10.8], [0, 1.9, -2.0], 46], wedding: [[0, 1.9, 10.6], [0, 1.7, 0.0], 46], shoes: [[0, 1.6, 9.4], [0, 1.3, 0], 46], wander: [[0, 1.9, 10.4], [0, 1.7, 0], 46], face: [[0, 1.8, 9.0], [0, 1.5, 0], 44], help: [[0, 1.6, 9.0], [0, 1.2, 0], 46], run: [[0, 1.9, 10.6], [0, 1.6, 0], 46] };
+  const CAMS: Record<SetId, [V3, V3, number]> = { home: [[0, 1.9, 10.6], [0, 2.8, 0.0], 46], river: [[0, 2.0, 10.8], [0, 2.5, -2.0], 46], wedding: [[0, 1.9, 10.6], [0, 2.3, 0.0], 46], shoes: [[0, 1.6, 9.4], [0, 1.9, 0], 46], wander: [[0, 1.9, 10.4], [0, 2.3, 0], 46], face: [[0, 1.8, 9.0], [0, 2.1, 0], 44], help: [[0, 1.6, 9.0], [0, 1.8, 0], 46], run: [[0, 1.9, 10.6], [0, 2.2, 0], 46] };
   const [pos, tgt, fov] = CAMS[id];
   cam.position.set(...pos); cam.up.set(0, 1, 0); cam.lookAt(new THREE.Vector3(...tgt)); cam.fov = fov; cam.near = 0.05; cam.far = 200; cam.updateProjectionMatrix(); cam.updateMatrixWorld();
   W.update(20, cam, S0);
@@ -49,7 +49,7 @@ const Inner: React.FC<{ id: SetId }> = ({ id }) => {
       put(OTHER, 1.6, 3.2, out, OTHER.face, { tilt: -0.04 });
     } else if (id === "shoes") {   // the water takes the children: only ripples and two small shoes
       skyPlane(skyTex("#3a4660", "#7c8aa0", "#c9c5c0", false)); scene.background = new THREE.Color("#3a4660"); W.W.fogs.forEach((f) => ((f.material as THREE.MeshBasicMaterial).opacity += 0.1));
-      const s = shoes(); s.position.set(0.1, 0.05, -1.6); s.scale.setScalar(2.8); add(s); add(ripples(4, 0.1, -3.1, 0.35)); inkOutline(s, { width: 0.02, min: 2.5, max: 5 });
+      const s = shoes(); s.position.set(0.1, 0.05, -1.6); s.scale.setScalar(3.4); add(s); add(ripples(4, 0.1, -3.1, 0.35)); inkOutline(s, { width: 0.02, min: 2.5, max: 5 });
       put(BRIDE, -0.8, 1.6, face2, { ...BRIDE.face, eyes: "arc", mouth: "o", mouthScale: 1.2, brows: { ang: 0.8, height: 0.15 } }, { tilt: 0.1 });
     } else if (id === "wander") {   // now: the ghost walks the bank at night, lost lights drift over the water
       add(orbs(14, 9, 9, 6, -2)); put(LLORONA, 0.2, 2.2, reach, wail, { lean: 0.05, tilt: 0.1 }); lamp("#9ec8ff", 10, 0.2, 2.6, 4, 9);
@@ -68,7 +68,13 @@ const Inner: React.FC<{ id: SetId }> = ({ id }) => {
       for (let i = 0; i < 4; i++) { const r = new THREE.Mesh(new THREE.TorusGeometry(0.7 + i * 0.6, 0.03, 6, 40), new THREE.MeshBasicMaterial({ color: "#bfe4ff", transparent: true, opacity: 0.6 - i * 0.12, depthWrite: false, toneMapped: false })); r.position.set(-1.3, 1.9, 1.2 + i * 0.4); add(r); }
       add(orbs(8, 21, 9, 3, -0.5)); lamp("#9ec8ff", 8, 0, 2.6, 5, 9);
     }
-    const ghost = (x: number, z: number, y = 1.5, s = 1) => { const a = aura(1.1 * s); a.position.set(x, y, z + 0.3); add(a); };
+    if (id !== "home") { for (const sx of [-1, 1]) { const r = reeds(16, sx * 7 + 3, 2.2); r.position.set(sx * 1.55, 0, 7.4); r.scale.setScalar(0.75); add(r); } }
+    if (id === "home") {   // line 4: every parent knows her name
+      skyPlane(skyTex("#12142e", "#2a2a5a", "#8a6a7a")); const h = adobe("#b8946e"); h.position.set(-0.8, 0, -0.4); h.scale.setScalar(1.25); add(h); lamp("#ffb060", 8, -0.6, 1.8, 3.2, 9);
+      put(MOM, -0.7, 2.7, (c) => ({ R: local(c, 0, 0.8, 0.5, 0.9), L: local(c, 0, -0.72, -0.05, 0.12) }), { ...MOM.face, mouth: "line", brows: { ang: 0.6, height: 0.15 } }, { lean: 0.05, tilt: 0.06 });
+      put(HERO, 0.7, 3.4, pockets, { ...HERO.face, eyes: "big", mouth: "o", mouthScale: 0.7 }, { tilt: -0.05 });
+    }
+    const ghost = (x: number, z: number, y = 1.5, s = 1) => { const a = aura(1.1 * s); a.position.set(x, y, z - 0.4); add(a); };
     if (id === "river") ghost(1.6, -6.6, 2.0, 1.4); if (id === "wander") ghost(0.2, 2.2); if (id === "face") ghost(0.9, 2.1); if (id === "help") ghost(0.7, 2.0); if (id === "run") ghost(-1.7, 0.4);
     gs.forEach((g) => W.chars.add(g)); W.siteLight(W.chars); invalidate();
     return () => { gs.forEach((g) => { W.chars.remove(g); disposeCharacter(g); }); ex.forEach((o) => o.parent?.remove(o)); };

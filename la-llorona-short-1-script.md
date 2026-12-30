@@ -1,6 +1,6 @@
 # Short 8 - "POV: You hear a woman cry by the river. Help, or run?" (working title)
 
-Channel: Sixty Seconds of Dread · Kokoro `bm_lewis`, speed 1.3 · NOT yet approved by the user
+Channel: Sixty Seconds of Dread · Kokoro `bm_lewis`, speed 1.3 · script approved by the user; v1 rendered
 
 ## Narration
 1. POV: You hear a woman cry by the river. Help, or run?

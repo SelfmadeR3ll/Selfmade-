@@ -30,9 +30,9 @@ const Inner: React.FC<{ mode: "main" | "support" }> = ({ mode }) => {
     const pockets = (c: V3) => ({ R: local(c, 0, 0.45, -0.25, 0.35), L: local(c, 0, -0.45, -0.25, 0.35) });
     const out = (c: V3) => ({ R: local(c, 0, 0.5, 0.2, 0.6), L: local(c, 0, -0.5, 0.2, 0.6) });
     const put = (cm: CastMember, x: number, z: number, o: { lean?: number; tilt?: number } = {}, a = pockets, face = cm.face) => { gs.push(buildCharacter(stand(20, face, x, z, 0, a, o), cm.style, envFor(W.chars))); };
-    if (mode === "main") { put(HERO, -3.2, 0, { tilt: -0.05 }); put(BRIDE, 0, 0, { tilt: 0.04 }, out); put(LLORONA, 3.2, 0, { tilt: 0.06 }, out); const a = aura(); a.position.set(3.2, 1.5, 0.3); scene.add(a); extra.push(a); }
+    if (mode === "main") { put(HERO, -3.2, 0, { tilt: -0.05 }); put(BRIDE, 0, 0, { tilt: 0.04 }, out); put(LLORONA, 3.2, 0, { tilt: 0.06 }, out); const a = aura(); a.position.set(3.2, 1.5, -0.5); scene.add(a); extra.push(a); }
     else { put(HUSBAND, -3.4, 0, { lean: -0.04 }); put(OTHER, -1.1, 0, { tilt: -0.04 }, out);
-      const s = shoes(); s.position.set(1.4, 0, 0.5); s.scale.setScalar(2.4); inkOutline(s, { width: 0.02, min: 2.5, max: 5 }); scene.add(s); extra.push(s);
+      const s = shoes(); s.position.set(1.4, 0, 0.5); s.scale.setScalar(3.4); inkOutline(s, { width: 0.02, min: 2.5, max: 5 }); scene.add(s); extra.push(s);
       const o = orbs(5, 2, 1.6, 0.6, -0.3); o.position.set(3.4, 0, 0); scene.add(o); extra.push(o); }
     gs.forEach((g) => W.chars.add(g)); W.siteLight(W.chars); invalidate();
     return () => { gs.forEach((g) => { W.chars.remove(g); disposeCharacter(g); }); extra.forEach((o) => o.parent?.remove(o)); };
