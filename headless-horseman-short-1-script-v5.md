@@ -40,7 +40,7 @@ subscribe joke, payoff + comment question, credit, bridge line that runs into th
 - [VERIFY] The pumpkin found at dawn and Brom as suspected prankster, never confirmed.
 
 ## Timing
-About 175 words, about 50-55 s at Kokoro bm_lewis 1.3. The user wants a story, so this is back near 55 s.
+About 159 words (counted), about 45-50 s at Kokoro bm_lewis 1.3 (estimate from the earlier 140 words = 38-42 s). Longer than v4 on purpose, for the story.
 
 ## Loop and retention rules kept
 - Voice starts on frame 1 and the last word ends on the last frame. No end card, no fade or black dip, no silence tail.
