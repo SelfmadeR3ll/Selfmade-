@@ -12,6 +12,10 @@ import { HERO, STEPMOTHER, BABA, WHITE, RED, BLACK, type CastMember } from "./ca
 import { worldMat } from "../../kit/light";
 import { doll } from "./Sheet";
 import { WORDS, SENT, TOTAL } from "./storywords";
+import { stepWalk, talk, type Word } from "../../kit/character/motion";
+import { m2D } from "./layout";
+import { loadFont } from "@remotion/google-fonts/Anton";
+const { fontFamily: ANTON } = loadFont();
 
 const rnd = (s: number) => { const x = Math.sin(s * 127.1 + 31.7) * 43758.5453; return x - Math.floor(x); };
 const clamp = (x: number, a = 0, b = 1) => Math.min(b, Math.max(a, x));
@@ -20,6 +24,18 @@ const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
 const st = (n: number) => SENT[n - 1][0], en = (n: number) => SENT[n - 1][1];
 const wordF = (n: number, prefix: string, after = 0) => { const w = WORDS.find((q) => q.f0 >= Math.max(st(n), after) && q.f0 <= en(n) && q.t.toLowerCase().replace(/[^a-z']/g, "").startsWith(prefix)); return w ? w.f0 : st(n); };
 
+
+const span = (n: number, from: string, to: string): Word[] => { const ws = WORDS.filter((q) => q.f0 >= st(n) && q.f0 <= en(n)), norm = (t: string) => t.toLowerCase().replace(/[^a-z\']/g, ""), i0 = ws.findIndex((q) => norm(q.t).startsWith(from)), i1 = ws.findIndex((q, j) => j >= i0 && norm(q.t).startsWith(to)); return i0 < 0 || i1 < 0 ? [] : ws.slice(i0, i1 + 1); };
+const BABA_SAYS: Word[] = [...span(8, "sort", "morning"), ...span(8, "or", "you"), ...span(10, "how", "it"), ...span(11, "get", "girls")];
+const HERO_SAYS: Word[] = span(10, "by", "blessing");
+const speak = (face: any, F: number, words: Word[]) => { const t = talk(F, words); return t.talking ? { ...face, mouth: "talk" as const, talk: t.mouth } : face; };
+const walkPose = (face: any, F: number, f0: number, x: number, z0: number, steps: number, L: number, o: any = {}) => {
+  const base = stand(F, face, x, z0, 0, (c: V3) => ({ R: local(c, 0, 0.62, -0.1, 0.1), L: local(c, 0, -0.62, -0.1, 0.1) }), o);
+  const w = stepWalk({ f0, origin: [m2D(x), m2D(z0)], heading: 0, L, width: 0.28, steps, height: 1.21, drop: 0.1 }, F);
+  const swing = (side: number) => local(w.hips, 0, 0.62 * side, -0.15, 0.1 + 0.5 * w.forwardR * side);
+  return { ...base, hips: w.hips, footR: w.footR, footL: w.footL, handR: swing(1), handL: swing(-1) };
+};
+const buildOf = (p: any, cm: CastMember, W: any, envFor: any, gs: THREE.Group[]) => { const g = buildCharacter(p, cm.style, envFor(W.chars)); gs.push(g); };
 // ---------------------------------------------------------------- blocks and cameras
 type Id = "house" | "forest" | "hut" | "grain" | "hut2" | "burn" | "dawn" | "sun" | "finale";
 const BL: { id: Id; a: number; b: number }[] = [{ id: "house", a: 1, b: 2 }, { id: "forest", a: 3, b: 5 }, { id: "hut", a: 6, b: 7 }, { id: "grain", a: 8, b: 11 }, { id: "hut2", a: 12, b: 12 }, { id: "burn", a: 13, b: 13 }, { id: "dawn", a: 14, b: 14 }, { id: "sun", a: 15, b: 15 }, { id: "finale", a: 16, b: 16 }];
@@ -106,17 +122,19 @@ const Inner: React.FC<{ F: number }> = ({ F }) => {
     }
     if (id === "forest" || id === "finale") {
       const fin = id === "finale";
-      put(HERO, fin ? -0.8 : -0.2, fin ? 3.6 : 5.5, pockets, fin ? { ...HERO.face, eyes: "arc", mouth: "smile" } : fearful, { tilt: -0.05 }, fin ? 0.25 : 0);
-      S.riders.forEach((r, i) => { if (!r.vis) return; const cm = [WHITE, RED, BLACK][i]; put(cm, r.x, r.z, out, cm.face, { lift: 0.22 + Math.max(0, r.y), lean: 0.04 }); });
+      put(HERO, fin ? -0.8 : -0.2, fin ? 3.6 : 5.5, pockets, fin ? { ...HERO.face, eyes: "arc", mouth: "smile" } : fearful, { tilt: -0.05, lean: fin ? 0.04 : -0.14 * ease(t(3) / 16) }, fin ? 0.25 : 0);
+      S.riders.forEach((r, i) => { if (!r.vis) return; const cm = [WHITE, RED, BLACK][i]; const rf = i === 2 && (fin || F >= st(5)) ? { ...cm.face, mouth: "smirk" as const } : cm.face; put(cm, r.x, r.z, out, rf, { lift: 0.22 + Math.max(0, r.y), lean: 0.04 }); });
       if (fin) lamp("#7a6aff", 10, 1.2, 2.4, 0.8, 8);
     }
     if (id === "hut" || id === "hut2") {
       const hut2 = id === "hut2";
-      put(HERO, -0.9, 1.2, pockets, hut2 ? { ...HERO.face, eyes: "O" as const, mouth: "o" as const } : fearful, { tilt: -0.05, lean: hut2 ? -0.1 * ease(t(12) / 20) : 0.04 }, hut2 ? 0.4 : 0);
-      const bz = id === "hut" ? lerp(-3.3, -1.1, ease(t(7) / 20)) : -1.1;
+      if (!hut2 && F < st(6) + 20 + 6 * 10.6 + 2) gs.push(buildCharacter(walkPose(fearful, F, st(6) + 20, -0.9, -1.4, 6, 1.0, { tilt: -0.05 }), HERO.style, envFor(W.chars)));
+      else put(HERO, -0.9, 1.17, pockets, hut2 ? { ...HERO.face, eyes: "O" as const, mouth: "o" as const } : fearful, { tilt: -0.05, lean: hut2 ? -0.1 * ease(t(12) / 20) : 0.04 }, hut2 ? 0.4 : 0);
+      const bz = -1.07, bw0 = st(7) - 4, babaWalking = id === "hut" && F < bw0 + 5 * 10.6 + 2;
       if (id === "hut2" || F >= st(7) - 4) {
-        const talk = { ...BABA.face, mouthOpen: 0.6 + 0.4 * Math.sin(F * 1.0) };
-        put(BABA, 0.9, bz, (c) => (hut2 ? { R: local(c, 0, 0.35, 0.5, 1.2), L: local(c, 0, -0.62, -0.2, 0.1) } : { R: local(c, 0, 0.55, 0.45, 1.0), L: local(c, 0, -0.62, -0.2, 0.1) }), talk, { lean: 0.3, tilt: 0.16, bendX: 0.15 });
+        const talk = { ...BABA.face, mouthOpen: 0.9 };
+        if (babaWalking) gs.push(buildCharacter(walkPose(talk, F, bw0, 0.9, -3.3, 5, 1.08, { lean: 0.3, tilt: 0.16, bendX: 0.15 }), BABA.style, envFor(W.chars)));
+        else put(BABA, 0.9, bz, (c) => (hut2 ? { R: local(c, 0, 0.35, 0.5, 1.2), L: local(c, 0, -0.62, -0.2, 0.1) } : { R: local(c, 0, 0.55, 0.45, 1.0), L: local(c, 0, -0.62, -0.2, 0.1) }), talk, { lean: 0.3, tilt: 0.16, bendX: 0.15 });
       }
       if (hut2) { const k = ease(t(12) / 30), sk = skull(); sk.scale.setScalar(1.5); sk.position.set(lerp(0.3, -0.35, k), lerp(2.0, 1.7, k) + 0.05 * Math.sin(F * 0.3), lerp(-0.9, 0.8, k)); sk.rotation.y = -0.4; add(sk); lamp("#9dff8a", 26, sk.position.x, sk.position.y, sk.position.z + 0.6, 9); }
     }
@@ -136,8 +154,8 @@ const Inner: React.FC<{ F: number }> = ({ F }) => {
       lamp("#ffb347", 9 * (0.92 + 0.08 * Math.sin(F * 0.6)), -2.3, 1.9, -2.6, 11); lamp("#ff9a48", 7, 0.5, 3.2, 2.0, 12);
       const dg = ease((F - st(9)) / 12) * (1 - ease((F - en(9)) / 20)); const d = doll(); d.position.set(0.85, 0, 2.6); d.scale.setScalar(1.0 + 0.12 * Math.sin(F * 0.5) * dg); add(d); lamp("#ffe6a0", 6 + 40 * dg, 0.85, 1.2, 3.4, 5 + 3 * dg);
       for (let i = 0; i < 18 * dg; i++) { const a = F * 0.08 + i * 1.3, sp = new THREE.Mesh(new THREE.SphereGeometry(0.035, 6, 6), glow("#fff0a0")); sp.position.set(0.85 + Math.cos(a) * (0.5 + 0.03 * i), 0.4 + ((F * 0.02 + i * 0.17) % 1.8), 2.6 + Math.sin(a) * 0.4); add(sp); }
-      const bT = F < st(10) ? 0 : 1; const talkB = { ...BABA.face, mouthOpen: 0.6 + 0.4 * Math.sin(F * 1.0), brows: { ang: -0.8, height: 0.1 } };
-      put(HERO, -0.7, 1.3, pockets, F >= st(10) ? { ...HERO.face, eyes: "arc", mouth: "smile" } : fearful, { tilt: -0.05 }, 0.25);
+      const bT = F < st(10) ? 0 : 1; const talkB = speak({ ...BABA.face, brows: { ang: -0.8, height: 0.1 } }, F, BABA_SAYS);
+      put(HERO, -0.7, 1.3, pockets, F >= st(10) ? speak({ ...HERO.face, eyes: "arc", mouth: "smile" }, F, HERO_SAYS) : fearful, { tilt: -0.05 }, 0.25);
       const bx = F >= st(11) ? lerp(0.0, 0.5, ease(t(11) / 12)) : 0.0;
       put(BABA, bx, -1.6, (c) => (F >= st(11) ? { R: local(c, 0, 1.0, 0.3, 0.6), L: local(c, 0, -0.65, 0.4, 0.2) } : F >= st(10) ? { R: local(c, 0, 0.7, 0.9, 0.7), L: local(c, 0, -0.7, 0.9, 0.7) } : { R: local(c, 0, 0.6, 0.4, 1.1), L: local(c, 0, -0.65, 0.4, 0.2) }), talkB, { lean: 0.3 + 0.1 * bT, tilt: 0.16, bendX: 0.15, shake: F >= st(10) && F <= en(11) ? 0.5 : 0 }, 0.1);
     }
@@ -161,7 +179,7 @@ const Inner: React.FC<{ F: number }> = ({ F }) => {
       W.L.sun.color.set(dawn ? "#ffe2b0" : "#ffc070"); W.L.sun.intensity = dawn ? 1.1 : 1.5; W.L.sky.intensity = 1.0; gl.toneMappingExposure = dawn ? 1.25 : 1.3;
       W.W.fogs.forEach((f) => (f.material as THREE.MeshBasicMaterial).color.set(dawn ? "#ffe8c0" : "#ffd090"));
       if (!dawn) for (let i = 0; i < 6; i++) add(flame(-2.2 + i * 0.95, 1.4 + (i % 2) * 0.6, (0.6 + 0.9 * ease(tt / 40)) * (1 + rnd(i) * 0.6), "#ff5a1a", "#ffd23a", i * 7, F));
-      const cm = dawn ? WHITE : RED; put(cm, rx, 0.3, out, cm.face, { lift: 0.22 + Math.max(0, S.riders[dawn ? 0 : 1].y), lean: 0.04 });
+      const cm = dawn ? WHITE : RED; put(cm, rx, 0.3, out, dawn ? { ...cm.face, mouth: "smile" as const } : { ...cm.face, mouth: "laugh" as const }, { lift: 0.22 + Math.max(0, S.riders[dawn ? 0 : 1].y), lean: 0.04 });
       put(HERO, rx - 1.4 - (dawn ? 0.2 * Math.sin(F * 0.3) : 0), 2.4, dawn ? (c) => ({ R: local(c, 0, 0.7, 0.1, 0.9), L: local(c, 0, -0.45, -0.25, 0.35) }) : up, { ...HERO.face, eyes: "O", mouth: "o" }, { tilt: 0.1, lean: -0.1, shake: dawn ? 0 : 0.7 * ease(tt / 30) }, -0.4);
     }
     gs.forEach((g) => W.chars.add(g)); W.siteLight(W.chars); invalidate();
@@ -185,7 +203,7 @@ function worldState(F: number, id: Id): S {
 function shakeAt(F: number) { const b = BLK[blockIndex(F)].id; if (b === "grain" && F >= st(10) && F <= en(11)) return 0.03; if (b === "burn") return 0.02 * ease((F - st(13)) / 30); if (b === "sun") return 0.015; return 0; }
 
 // ---------------------------------------------------------------- captions and overlays
-const FONT = "Impact, 'Arial Black', sans-serif";
+const FONT = `${ANTON}, Impact, 'Arial Black', sans-serif`;
 const HOT = new Set(["WHITE", "RED", "BLACK", "DAWN", "SUN", "NIGHT", "SUBSCRIBE", "BABA", "YAGA", "IRON", "SKULL", "GRAIN", "DOLL", "BLESSING", "BLESSED", "EATEN", "FIRE", "FLAME", "ASH", "ALIVE", "COMMENT", "ONE", "TWO", "THREE", "RIGHT"]);
 const Captions: React.FC<{ F: number }> = ({ F }) => {
   const i = WORDS.findIndex((w) => F >= w.f0 && F < w.f1), w = i >= 0 ? WORDS[i] : null; if (!w) return null;
@@ -207,6 +225,7 @@ const Overlays: React.FC<{ F: number }> = ({ F }) => {
     {B.id === "forest" && inS(F, 3) && <>{lab("DAWN", -2.3, "#ffffff", wordF(3, "dawn"))}{lab("SUN", 0, "#ff6a44", wordF(3, "sun"))}{lab("NIGHT", 2.3, "#a99bff", wordF(3, "night"))}</>}
     {nums && <>{lab("1", -2.3, "#ffffff", c1, 3.7)}{lab("2", 0, "#ff4a44", c2, 3.7)}{lab("3", 2.3, "#a99bff", c3, 3.7)}{!end && <div style={{ ...stl, top: 150, fontSize: 92, color: "#ffd24a" }}>PICK A RIDER</div>}</>}
     {F >= st(5) - 2 && F <= en(5) + 4 && <div style={{ ...stl, top: 190, fontSize: 58, color: "#ff3b3b", transform: `scale(${sp})` }}>SUBSCRIBE OR BLACK COMES</div>}
+    {(B.id === "dawn" || B.id === "sun") && <div style={{ ...stl, top: 150, fontSize: 70, color: "#ffd24a" }}>OUR TWIST, NOT FOLKLORE</div>}
     {B.id === "finale" && !end && <div style={{ ...stl, top: 150, fontSize: 92, color: "#ffd24a" }}>DID YOU PICK RIGHT?</div>}
     {end && <><div style={{ ...stl, top: 140, fontSize: 70, color: "#fff" }}>Subscribe, and comment</div><div style={{ ...stl, top: 225, fontSize: 70, color: "#ffd24a" }}>who you want next.</div></>}
     {dip > 0 && <AbsoluteFill style={{ background: "#04080c", opacity: dip }} />}</>;
