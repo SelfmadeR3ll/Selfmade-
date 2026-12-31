@@ -111,3 +111,4 @@ DATA LOG (Dec 31): Car wash / leverage ("Why you're broke working 8 hours", 3D r
    - Hook calls the viewer out ("You're not rich, you're broke with a nice car...", "You're broke because..."), then opens a question (what/why/how/nobody). Clean: attitude, never swearing.
    - Stacks teaches straight to camera. Flash is the live example + comic relief (argues, gets roasted by the numbers, then gets it).
    - Still keep: corner tag, big numbers, steps, one big visual climax, spoken subscribe joke after the climax, spoken comment question, hidden loop, no end card.
+- Car wash at 1h55: 523 views (54% above our usual), SECOND WAVE started around 90 min, stayed to watch rose 42.5% -> 48.5%, 0:17 average (~61% of 27.7s), +1 sub, 10 likes. Best start ever. What made it: earn-more topic + "Why you're broke..." title + 3D look + ticket-meter stakes + loop.
