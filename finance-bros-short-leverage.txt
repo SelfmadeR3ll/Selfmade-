@@ -1,0 +1,39 @@
+TITLE: Why you're working hard and still broke
+COVER: SAME 8 HOURS
+POST: BATCH SLOT 2. Stacks wins (read season_score.json, add 1 to Stacks, show it under the slam).
+FORMAT: v3 STORY RULES + HOOK / CLIMAX / PAYOFF + NEW ENDING ORDER: climax -> subscribe joke (story keeps moving) -> payoff + comment question -> bridge line -> seamless loop into the hook. NO separate end card. ~26s. shortcheck checks 2 and 8 FAIL ON PURPOSE.
+TOPIC: LEVERAGE, the everyday version (inspired by "8 hours pay like 80": build the net before you fish, use other people's time). Our own story: a Saturday car wash side hustle.
+HOOK: hookscore 67 (The Question).
+NUMBERS (verified, all EXAMPLE): both charge $20 a car for 8 hours on Saturday. FLASH: washes alone by hand, 1 car an hour = 8 cars = $160, exhausted. STACKS: spends hour 1 washing ZERO cars, building the "net": a big sign + a sign-up sheet + 2 wash stations, and pays 2 friends $10 for every car they wash. Next 7 hours the crew washes 32 cars x $20 = $640. Pays friends 32 x $10 = $320 (they each make $160 too). Stacks keeps $320, double Flash, and never touches a sponge. Everybody eats.
+
+WHO / WHAT / WHEN / WHERE (first 2 seconds, no words needed):
+- Corner tag, small, top left: "SATURDAY 8:00 AM · CAR WASH LOT". The clock in the tag jumps through the video: 9:00 AM, 12:00 PM, 4:00 PM.
+- FLASH (red hoodie sleeves rolled up, swim goggles, flip-flops, ONE bucket and ONE sponge). WANT: to make big money today.
+- STACKS (grey hoodie, whistle, clipboard with a sign-up sheet, a huge sign: "CAR WASH $20 →").
+
+[0:00] HOOK. ON SCREEN: HUGE "$160 vs $320 · SAME 8 HOURS" fills the top third + the corner tag. Flash slams a soapy sponge on a car hood, SPLASH sound hit, suds flying everywhere, whoosh. Flash talks OVER the action.
+FLASH (to camera): You and your boy work the same eight hours. You're broke with a hundred sixty. He makes double and never gets wet. How?
+[0:03] ON SCREEN: Quick montage, the clock flips: "9:00 AM: CAR 1", "12:00 PM: CAR 4 (back hurts)", "4:00 PM: CAR 8 (sponge falling apart)". Flash gets wetter and slower every shot.
+[0:05] TWIST. Whip-pan: Stacks blows his whistle, glasses flash. His clipboard: "HOUR 1: BUILD · SIGN + SIGN-UP SHEET + 2 STATIONS · HELPERS $10 A CAR". A LINE of cars pulls into his lane.
+STACKS: You work for the money. I built a line.
+[0:08] ON SCREEN: LADDER. A car drives past Flash and into Stacks' lane. Then another. Then five. Flash holds out his sponge to nobody. Counter over Stacks' cash box: "CARS: 12... 20... 32".
+[0:10] ON SCREEN: Card "STEP 1: BUILD BEFORE YOU GRIND". Hour 1: Stacks sets up the sign and the sheet while washing zero cars.
+STACKS: Step one, build before you grind.
+[0:12] ON SCREEN: Card "STEP 2: PAY HELPERS PER JOB = $10 A CAR". Two friends wash fast at 2 stations, each getting cash.
+STACKS: Step two, pay helpers per job.
+[0:14] ON SCREEN: Card "STEP 3: YOU DO THE JOB THAT BRINGS THE MONEY". Stacks waves cars in with the big sign.
+STACKS: Step three, bring the customers.
+[0:16] CLIMAX (the biggest moment). ON SCREEN: The SUDS. Flash's bucket overflows into a GIANT wave of bubbles that swallows him whole. He pops out of the foam with goggles crooked, the sponge on his head, holding up a soggy "$160". Big red "8 HOURS · 8 CARS · $160". Behind him, Stacks' cash box pops open and overflows: "$640 IN · $320 TO HELPERS · $320 KEPT".
+[0:19] ON SCREEN (SUBSCRIBE JOKE, story keeps moving, the crew keeps washing the whole time): BIG red SUBSCRIBE button CENTERED between them, FLASHING and BOUNCING. Flash, still in the foam, holds up a wet sign "SUBSCRIBE = FREE CAR WASH 🧽". Stacks stamps it "NO. = REAL MONEY TIPS 🤓".
+FLASH: Subscribe and I'll wash your car!
+STACKS: That's not how that works.
+[0:21] PAYOFF (Stacks wins + the lesson lands). ON SCREEN: Tag "4:00 PM". Stacks and both helpers fist-bump holding cash → big slam "STACKS WINS: $320 · NEVER TOUCHED A SPONGE", sound hit. SEASON SCORE under it (Stacks +1). ENGAGEMENT (bottom third, never over numbers): big "COMMENT: ARE YOU THE SPONGE OR THE CLIPBOARD? 👇" + smaller "TAG YOUR HARDEST-WORKING FRIEND 😂". Both stay up until the loop. Small overlay in the top corner: "NEW MONEY FIGHT EVERY DAY" + a small bouncing subscribe button (NO separate end card).
+STACKS: Be honest. Are you the sponge or the clipboard?
+[0:24] BRIDGE INTO THE LOOP. ON SCREEN: Tag flips back "SATURDAY 8:00 AM". Flash climbs out of the foam, grabs a fresh sponge and slaps it on the car hood in EXACTLY the frame-1 pose and spot. Fine print stays on: "EXAMPLE numbers. Not financial advice."
+FLASH (to camera, flowing straight into the hook): Same eight hours. That's why—
+[0:26] LOOP: hard cut, no fade, no silence, music keeps playing, straight into the 0:00 frame.
+
+SAFETY: no brand names or logos (no car logos), numbers labeled as example, clean. The helpers are paid fairly (that's the point: everybody eats).
+
+POLL (Posts tab, same day): "Saturday side hustle: which one are you? 🧽" — "The sponge (I do it all)" / "The clipboard (I build the line)" / "Still deciding" / "I don't hustle yet"
+PINNED COMMENT: "Be honest: are you the sponge or the clipboard? 👇 Same 8 hours. Flash made $160. Stacks made $320 and paid his crew. 📘 Want Stacks' habits for real? Our money guides are on our channel page 👆 (tap our name)"

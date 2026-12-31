@@ -1,0 +1,39 @@
+TITLE: Why you're wasting money on the gym
+COVER: $273 A WORKOUT
+POST: BATCH SLOT 1 (post first, it's January). Stacks wins (read season_score.json, add 1 to Stacks, show it under the slam).
+FORMAT: v3 STORY RULES + HOOK / CLIMAX / PAYOFF + NEW ENDING ORDER: climax -> subscribe joke (story keeps moving) -> payoff + comment question -> bridge line -> seamless loop into the hook. NO separate end card. ~26s. shortcheck checks 2 and 8 FAIL ON PURPOSE.
+TOPIC: New Year gym membership you never use (cost per workout).
+HOOK: hookscore 63 (The Question).
+NUMBERS (verified, all EXAMPLE): FLASH: fancy gym $60/month + $99 sign-up fee = $819 for the year, goes 3 times = $273 per workout. STACKS: basic gym $10/month = $120 a year, goes 3 days a week = 156 workouts = 77 cents per workout. Stacks pays $699 less and works out 153 more times.
+
+WHO / WHAT / WHEN / WHERE (first 2 seconds, no words needed):
+- Corner tag, small, top left: "JAN 1 · 12:01 AM · GYM FRONT DESK". A calendar counter ticks up through the video: JAN 2, JAN 9, FEB 3, MAR, APR... DEC.
+- FLASH (red hoodie open over a brand-new matching workout set, tags still on, sweatband, giant water jug). WANT: to get shredded for the new year.
+- STACKS (grey hoodie over an old t-shirt, gym bag, small notebook).
+
+[0:00] HOOK. ON SCREEN: HUGE "$819 = 3 WORKOUTS" fills the top third + the corner tag. Fireworks BOOM sound hit outside the window, Flash slams his card on the front desk and the sign-up fee printer spits a long receipt, whoosh. Flash talks OVER the action.
+FLASH (to camera): You and your boy both join the gym in January. You waste eight hundred dollars. He pays a hundred twenty and actually goes. How?
+[0:03] ON SCREEN: Quick montage, the calendar flips: "JAN 2: WORKOUT 1 (mirror selfie)", "JAN 9: WORKOUT 2 (2 minutes)", "FEB 3: WORKOUT 3 (sat on the machine, scrolled)". Each visit gets a big tally mark.
+[0:05] TWIST. Whip-pan: Stacks holds up his notebook, glasses flash: "$10/MONTH · NO SIGN-UP FEE · MON / WED / FRI".
+STACKS: You're paying for a gym you don't go to.
+[0:08] ON SCREEN: LADDER. Flash on the couch eating chips in his workout set (tags still on) while his phone buzzes again and again: "GYM -$60 MAR", "GYM -$60 APR", "GYM -$60 MAY".
+[0:10] ON SCREEN: Card "STEP 1: PICK THE GYM YOU'LL ACTUALLY GO TO". Stacks walks past the fancy gym to the basic one.
+STACKS: Step one, pick the gym you'll use.
+[0:12] ON SCREEN: Card "STEP 2: COST ÷ WORKOUTS = THE REAL PRICE". Flash: "$819 ÷ 3 = $273". Stacks: "$120 ÷ 156 = $0.77".
+STACKS: Step two, divide by workouts.
+[0:14] ON SCREEN: Card "STEP 3: SAME 3 DAYS, SAME TIME, EVERY WEEK". A calendar fills with check marks.
+STACKS: Step three, schedule it.
+[0:16] CLIMAX (the biggest moment). ON SCREEN: The TREADMILL. Flash finally steps on the treadmill, but instead of moving forward it SHOOTS OUT his money: bills fly into his face "$60... $60... $60..." faster and faster, the counter spins to "$819", the treadmill flings him off into a pile of untouched dumbbells. Sweatband over his eyes. Big red "$273 PER WORKOUT". Stacks jogs calmly on the next treadmill, the screen reads "WORKOUT 156 · $0.77".
+[0:19] ON SCREEN (SUBSCRIBE JOKE, story keeps moving, Stacks keeps jogging the whole time): BIG red SUBSCRIBE button CENTERED between them, FLASHING and BOUNCING. Flash, flat on the floor, holds up a sign "SUBSCRIBE = FREE ABS 💪". Stacks stamps it "NO. = REAL MONEY TIPS 🤓".
+FLASH: Subscribe and you get abs!
+STACKS: That's not how that works.
+[0:21] PAYOFF (Stacks wins + the lesson lands). ON SCREEN: Counter "DEC 31". Stacks flexes next to a full calendar → big slam "STACKS WINS: 156 WORKOUTS · $699 SAVED", sound hit. SEASON SCORE under it (Stacks +1). ENGAGEMENT (bottom third, never over numbers): big "COMMENT: HOW MANY TIMES DID YOU GO LAST MONTH? 👇" + smaller "TAG YOUR JANUARY-ONLY GYM FRIEND 😂". Both stay up until the loop. Small overlay in the top corner: "NEW MONEY FIGHT EVERY DAY" + a small bouncing subscribe button (NO separate end card).
+STACKS: Be honest. How many times did you go last month?
+[0:24] BRIDGE INTO THE LOOP. ON SCREEN: Fireworks BOOM again: "JAN 1". Flash pops up off the floor in a fresh workout set and slams his card on the front desk in EXACTLY the frame-1 pose and spot. Fine print stays on: "EXAMPLE numbers. Not financial advice."
+FLASH (to camera, flowing straight into the hook): New year. Same gym. That's why—
+[0:26] LOOP: hard cut, no fade, no silence, music keeps playing, straight into the 0:00 frame.
+
+SAFETY: no real gym names or logos, numbers labeled as example, clean, no body shaming (the joke is the money, not his body).
+
+POLL (Posts tab, same day): "Be honest: your gym membership is... 🏋️" — "I go 3x a week 💪" / "I go sometimes" / "I pay and never go 💀" / "No gym, I work out free"
+PINNED COMMENT: "Be honest: how many times did you go last month? 👇 Flash paid $273 a workout. Stacks paid 77 cents. 📘 Want Stacks' habits for real? Our money guides are on our channel page 👆 (tap our name)"
