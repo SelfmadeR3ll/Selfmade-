@@ -1,4 +1,4 @@
-TITLE: Why you're broke even though you try to save
+TITLE: Why you're broke even though you save
 COVER: SET IT ONCE
 POST: same time every day. Stacks wins (read season_score.json, add 1 to Stacks, show it under the slam).
 FORMAT: v3 STORY RULES + STORY SETUP BLOCK + HOOK / CLIMAX / PAYOFF + NEW ENDING ORDER: climax -> subscribe joke (story keeps moving) -> payoff + comment question -> bridge line -> seamless loop into the hook. NO separate end card. ~26s. shortcheck checks 2 and 8 FAIL ON PURPOSE.
@@ -34,7 +34,7 @@ STACKS: That's not a thing.
 [0:21] PAYOFF (Stacks wins + the want pays off). ON SCREEN: Tag "DEC 20 · AIRPORT GATE". Stacks' jar hits $1,000 ✓ and he boards the plane with his suitcase, waving. Cut to Flash on his couch, sticky note still on his forehead, video-calling his grandma: "MAYBE NEXT YEAR, GRANDMA". → big slam "STACKS WINS: $1,300 SAVED · 0 LATE FEES", sound hit. SEASON SCORE under it (Stacks +1). ENGAGEMENT (bottom third, never over numbers): big "COMMENT: AUTOPILOT OR 'WHEN I REMEMBER'? 👇" + smaller "TAG YOUR FRIEND WHO FORGETS 😂". Both stay up until the loop. Small overlay in the top corner: "NEW MONEY FIGHT EVERY DAY" + a small bouncing subscribe button (NO separate end card).
 STACKS: Be honest. Autopilot, or when you remember?
 [0:24] BRIDGE INTO THE LOOP. ON SCREEN: Tag flips back "JAN 1 · PAYDAY · 9:00 AM". Flash jumps up and slams a fresh "SAVE $50!!" note on his wall in EXACTLY the frame-1 pose and spot. Fine print stays on: "EXAMPLE numbers. Not financial advice."
-FLASH (to camera, flowing straight into the hook): Every payday. You forget. That's why—
+FLASH (to camera, flowing straight into the hook): Still forgetting to save? That's why—
 [0:26] LOOP: hard cut, no fade, no silence, music keeps playing, straight into the 0:00 frame.
 
 SAFETY: no real bank or app names or logos (the phone app is a plain generic screen), numbers labeled as example, clean.
