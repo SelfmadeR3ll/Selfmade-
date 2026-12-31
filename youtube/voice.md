@@ -97,3 +97,9 @@ Recurring world (use again so viewers feel they know it): the clock tag, Flash's
 - Dec 30: FOOD DELIVERY (v3 story rules + hook/climax/payoff) = 777 views in 4.5h and still climbing, 67.7% viewed on a 27s Short (0:18 avg), 9 likes, 1 comment, 2.9 watch hours. Best long Short yet. User's title "Why you shouldn't trust the menu price". PROOF: everyday topic + v3 story = the format. Keep it.
 11. THREE LEAKS (Dec 30, food delivery graph): OPENING = healthy (over 100%, people loop and rewatch). MIDDLE = the cliff at 0:09 when the SUBSCRIBE button stops the story -> NEXT SCRIPT: move the subscribe joke to right after the climax (~0:20), and never freeze the story for it. ENDING = drop at the 2s silent end card -> NEXT SCRIPT: no separate end card; put "NEW MONEY FIGHT EVERY DAY" + a small subscribe button as an overlay on the last spoken beat, then cut straight into frame 1 so the loop starts instantly.
 12. SEAMLESS LOOP (user, Dec 30: "rewatch it not knowing they rewatching"): the last frame = frame 1 (same pose, same spot, same text position), no fade, no silence, music keeps playing across the cut, and the last spoken line flows straight into the hook so the loop sounds like one sentence (e.g. last line "...and that's exactly why" -> loop -> "You and your boy..."). The comment question goes on screen + in the second-to-last line; the final words are the bridge into the hook.
+
+13. STORY SETUP BLOCK (user rule, Dec 31): every script starts with an explicit WHO / WHAT / WHEN / WHERE / HOW block.
+   - WHAT = a want with a DEADLINE or a BET (beach trip, concert tickets tonight, sneaker drop). 
+   - HOW = how Flash loses AND how Stacks wins, in one line each.
+   - A STAKES METER on screen the whole time (progress bar, ticket meter, sneaker jar) that moves every beat.
+   - The PAYOFF pays off the want (Stacks gets the thing, Flash misses it), not just a number.

@@ -6,17 +6,19 @@ TOPIC: the $10 a day habit (gas station snacks).
 HOOK: hookscore 62 (The Question).
 NUMBERS (verified, all EXAMPLE): FLASH: gas station every day: chips $3 + energy drink $4 + candy $3 = $10 a day = $70 a week = $3,650 a year. His $50 weekly fun money is gone by Friday. STACKS: buys a big box at the store and packs his snacks the night before = about $3 a day = $1,095 a year. Stacks saves $2,555 a year.
 
-WHO / WHAT / WHEN / WHERE (first 2 seconds, no words needed):
-- Corner tag, small, top left: "MONDAY 7:45 AM · GAS STATION". The weekday in the tag ticks through the video: MON, WED, FRI.
-- FLASH (red hoodie, pockets stuffed with snack bags, giant energy drink in each hand). WANT: a little treat every day.
-- STACKS (grey hoodie, backpack, a lunch bag he packed last night).
-
+STORY SETUP: WHO / WHAT / WHEN / WHERE / HOW (show it in the first 2 seconds, no extra words):
+- WHO: FLASH (red hoodie, pockets stuffed with snack bags, giant energy drink in each hand) vs STACKS (grey hoodie, backpack, a lunch bag he packed last night).
+- WHAT (the want + the deadline): both want the new $180 SNEAKERS dropping in 4 weeks. A sneaker poster on the gas station window: "DROP DAY: 4 WEEKS · $180".
+- WHEN: corner tag "MONDAY 7:45 AM". The weekday ticks: MON, WED, FRI, then "WEEK 4 · DROP DAY".
+- WHERE: the gas station on the way to work, then the sneaker store line.
+- HOW (Flash loses): $10 a day at the register = $70 a week gone, his sneaker money never grows. HOW (Stacks wins): one big box + packing at night = $3 a day, the other $7 a day goes into his sneaker jar ($49 a week, $196 in 4 weeks).
+- STAKES ON SCREEN: a "SNEAKER JAR $0 / $180" for each of them, always visible. Stacks' fills every beat. Flash's stays empty.
 [0:00] HOOK. ON SCREEN: HUGE "$10 A DAY = $3,650 A YEAR" fills the top third + the corner tag. The register DING sound hit, Flash slams 3 snacks on the counter and taps his card, BEEP, whoosh. Flash talks OVER the action.
 FLASH (to camera): You and your boy both grab snacks every day. You're broke by Friday. He saves twenty-five hundred a year. How?
-[0:03] ON SCREEN: Quick montage, the tag flips: "MON: -$10", "WED: -$30", "FRI: -$50 · FUN MONEY: $0". The receipts pile up on the counter.
+[0:03] ON SCREEN: Quick montage, the tag flips: "MON: -$10", "WED: -$30", "FRI: -$50 · FUN MONEY: $0". The receipts pile up on the counter. Flash's sneaker jar: $0. Stacks' jar: $49 after week 1.
 [0:05] TWIST. Whip-pan: Stacks unzips his lunch bag, glasses flash. A label on it: "BIG BOX $27 · ABOUT $3 A DAY".
 STACKS: Ten bucks a day is thirty-six fifty a year.
-[0:08] ON SCREEN: LADDER. Flash checks his fun money on his phone: "$0". He tries to pay for a movie with a candy bar. Declined.
+[0:08] ON SCREEN: LADDER. Flash checks his fun money on his phone: "$0". He tries to pay for a movie with a candy bar. Declined. Poster: "DROP DAY: 1 WEEK". Stacks' jar: $147.
 [0:10] ON SCREEN: Card "STEP 1: BUY THE BIG BOX, NOT AT THE REGISTER". Stacks fills a cart with one big box.
 STACKS: Step one, buy the big box.
 [0:12] ON SCREEN: Card "STEP 2: PACK IT THE NIGHT BEFORE". Stacks zips his lunch bag at night, clock "9:00 PM".
@@ -27,7 +29,7 @@ STACKS: Step three, times it by a year.
 [0:19] ON SCREEN (SUBSCRIBE JOKE, story keeps moving, Stacks hands Flash a broom the whole time): BIG red SUBSCRIBE button CENTERED between them, FLASHING and BOUNCING. Flash, still in the wrapper pile, holds up a sign "SUBSCRIBE = FREE SNACKS 🍫". Stacks stamps it "NO. = REAL MONEY TIPS 🤓".
 FLASH: Subscribe and snacks are free!
 STACKS: That's not how that works.
-[0:21] PAYOFF (Stacks wins + the lesson lands). ON SCREEN: Tag "ONE YEAR LATER". Stacks' piggy bank is full → big slam "STACKS WINS: $2,555 SAVED A YEAR", sound hit. SEASON SCORE under it (Stacks +1). ENGAGEMENT (bottom third, never over numbers): big "COMMENT: WHAT'S YOUR DAILY ORDER? 👇" + smaller "TAG YOUR SNACK FRIEND 😂". Both stay up until the loop. Small overlay in the top corner: "NEW MONEY FIGHT EVERY DAY" + a small bouncing subscribe button (NO separate end card).
+[0:21] PAYOFF (Stacks wins + the lesson lands). ON SCREEN: Tag "WEEK 4 · DROP DAY". Stacks' jar hits $196 (over the $180) and DINGS: he walks out of the sneaker store in the new pair. Flash is in line with a bag of chips and an empty jar, the door closes on him → big slam "STACKS WINS: $2,555 SAVED A YEAR", sound hit. SEASON SCORE under it (Stacks +1). ENGAGEMENT (bottom third, never over numbers): big "COMMENT: WHAT'S YOUR DAILY ORDER? 👇" + smaller "TAG YOUR SNACK FRIEND 😂". Both stay up until the loop. Small overlay in the top corner: "NEW MONEY FIGHT EVERY DAY" + a small bouncing subscribe button (NO separate end card).
 STACKS: Be honest. What's your daily gas station order?
 [0:24] BRIDGE INTO THE LOOP. ON SCREEN: Tag flips back "MONDAY 7:45 AM", register DING. Flash digs out of the pile and slams 3 snacks on the counter in EXACTLY the frame-1 pose and spot. Fine print stays on: "EXAMPLE numbers. Not financial advice."
 FLASH (to camera, flowing straight into the hook): Ten dollars a day. Every day. That's why—
