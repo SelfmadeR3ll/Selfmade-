@@ -105,3 +105,9 @@ Recurring world (use again so viewers feel they know it): the clock tag, Flash's
    - The PAYOFF pays off the want (Stacks gets the thing, Flash misses it), not just a number.
 
 DATA LOG (Dec 31): Car wash / leverage ("Why you're broke working 8 hours", 3D render) = 201 views in 23 MIN, the fastest start ever, 42.5% stayed to watch, 0:16 average. Cash flow (posted as "How to budget so you don't go broke #m...", NOT our title) = 71 views in 4h. Lesson: EARN-MORE / side hustle / "how they get you" topics + "Why you're broke..." titles beat plain "budgeting" topics and "How to budget" titles. Never put hashtags in the title.
+
+14. FORMAT v4 (user rule, Dec 31): DIRECT TEACHING + OUT-OF-POCKET HOOKS.
+   - No more "You and your boy". No more hiding the lesson inside a long story.
+   - Hook calls the viewer out ("You're not rich, you're broke with a nice car...", "You're broke because..."), then opens a question (what/why/how/nobody). Clean: attitude, never swearing.
+   - Stacks teaches straight to camera. Flash is the live example + comic relief (argues, gets roasted by the numbers, then gets it).
+   - Still keep: corner tag, big numbers, steps, one big visual climax, spoken subscribe joke after the climax, spoken comment question, hidden loop, no end card.

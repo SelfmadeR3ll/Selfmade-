@@ -1,49 +1,44 @@
 # PASTE ALL OF THIS INTO THE FinanceBros SESSION (builder)
-ONE SHORT: net worth / break the cycle. Read HANDOFF.md first and follow every rule in it (story setup block, stakes meter, hidden loop, subscribe joke after the climax, no end card, corner tag, outfits, no logos).
-Use the same 3D look as the car wash Short. NEW characters for this one: little cousin JAY (about 8) and GRANDMA at the grill. Keep them warm and respectful.
+ONE SHORT: net worth (NEW FORMAT v4). Read HANDOFF.md first.
+NEW RULE, add it to HANDOFF.md: FORMAT v4 = DIRECT TEACHING. Stacks teaches straight to camera, Flash is the live example and comic relief. Out-of-pocket hook that calls the viewer out (no more "You and your boy", no long hidden story). Keep everything else: corner tag, big numbers, steps, one big visual climax, spoken subscribe joke after the climax, spoken comment question, hidden loop, no end card, no logos.
+Use the same 3D look as the car wash Short.
 Stacks WINS: add 1 to Stacks in season_score.json and show it under the slam.
-Save as net_worth_short_1080.mp4, 1080x1920. Show ffprobe + screenshots at 0:00, 0:05, 0:09, 0:14, 0:16, 0:19, 0:21, plus the LAST frame and FRAME 1 side by side (must match).
+Save as net_worth_short_1080.mp4, 1080x1920. Show ffprobe + screenshots at 0:00, 0:05, 0:08, 0:13, 0:17, 0:20, 0:22, plus the LAST frame and FRAME 1 side by side (must match).
 Run tools/shortcheck.py first: checks 2 and 8 fail ON PURPOSE, everything else must pass.
 Never upload or post anything. Never spend credits without showing me the cost first.
 
 TITLE: Why you're broke making $120K a year
 COVER: WORTH -$16K
 POST: same time every day. Stacks wins (read season_score.json, add 1 to Stacks, show it under the slam).
-FORMAT: v3 STORY RULES + STORY SETUP BLOCK + HOOK / CLIMAX / PAYOFF + NEW ENDING ORDER: climax -> subscribe joke (story keeps moving) -> payoff + comment question -> bridge line -> seamless loop into the hook. NO separate end card. ~26s. shortcheck checks 2 and 8 FAIL ON PURPOSE.
-VARIETY: new setting (family reunion cookout), new subscribe line, new payoff beat: Stacks TEACHES his little cousin (break the cycle). The comment question asks about the viewer's own life.
-TOPIC: INCOME vs WEALTH + BREAK THE CYCLE (inspired by "Why families can't build wealth and how to break the cycle": the $120K luxury-SUV earner vs the $65K investor). FLIP THE STEREOTYPE: two smart Black men. The joke is LOOKING rich vs BEING rich, never who they are. The uplifting point: you can be the one who breaks the cycle and teaches the next generation.
-HOOK: hookscore 66 (The Question).
-NUMBERS (verified, all EXAMPLE, YEAR 5): FLASH earns $120,000 a year, spends it all. Owns: $35,000 luxury SUV + $2,000 savings = $37,000. Owes: $45,000 car loan + $8,000 credit cards = $53,000. NET WORTH = $37,000 - $53,000 = -$16,000. STACKS earns $65,000 a year. Owns: $8,000 used car (paid off) + $5,000 emergency fund + $30,000 invested ($500 a month x 60 months, what he PUT IN; the value goes up and down) = $43,000. Owes: $0. NET WORTH = $43,000. NET WORTH = what you OWN minus what you OWE.
+FORMAT v4 (NEW, user rule Dec 31): DIRECT TEACHING. Stacks teaches the viewer straight to camera. Flash is the live example and the comic relief (he argues, gets roasted by the numbers, then gets it). NO hidden story, NO "You and your boy". OUT-OF-POCKET hook that calls the viewer out. Keep: fast beats (every 3s or less), big on-screen numbers, one big visual CLIMAX, the spoken subscribe joke after the climax, the spoken comment question, the hidden loop (no end card). ~26s. shortcheck checks 2 and 8 FAIL ON PURPOSE.
+TOPIC: INCOME vs WEALTH (net worth = what you OWN minus what you OWE). Inspired by "Why families can't build wealth and how to break the cycle". Two smart Black men; the roast is about LOOKING rich vs BEING rich, never about race.
+HOOK: hookscore 64 (out-of-pocket call-out + open question).
+NUMBERS (verified, all EXAMPLE): FLASH earns $120,000 a year. Owns: $35,000 SUV + $2,000 savings = $37,000. Owes: $45,000 car loan + $8,000 credit cards = $53,000. NET WORTH = $37,000 - $53,000 = -$16,000. STACKS earns $65,000. Owns: $8,000 paid-off used car + $5,000 safety net + $30,000 he put into investments ($500 a month x 5 years; the value goes up and down) = $43,000. Owes $0. NET WORTH = +$43,000.
 
-STORY SETUP: WHO / WHAT / WHEN / WHERE / HOW (show it in the first 2 seconds, no extra words):
-- WHO: FLASH (red hoodie, designer-looking sunglasses, big chain, shiny generic luxury SUV parked behind him, a name tag at the cookout: "$120K A YEAR") vs STACKS (grey hoodie, glasses, holding a paper plate of food, plain used car behind him, name tag "$65K A YEAR"). Their little cousin JAY (about 8, small, curious, big eyes) runs between them. Grandma at the grill in an apron.
-- WHAT (the want): both want to show the family they MADE IT at the July 4 family reunion. Grandma always asks the same question: "How you REALLY doing?"
-- WHEN: corner tag "JULY 4 · FAMILY REUNION · YEAR 1". It jumps to "YEAR 3", then "YEAR 5".
-- WHERE: Grandma's backyard cookout (grill smoke, folding tables, string lights).
-- HOW (Flash loses): he spends every raise to LOOK rich: bigger car, more debt. HOW (Stacks wins): he knows his net worth, built a safety net, and invests every paycheck automatically, so his money grows instead of disappearing.
-- STAKES ON SCREEN: a "NET WORTH" meter over each of them, always visible. Flash's slides below zero. Stacks' climbs every beat.
+LOOK + PLACE (simple, shown not said): plain bright "classroom" set with a big whiteboard behind them, Flash's shiny generic SUV parked in frame. Corner tag: "MONEY CLASS · NET WORTH". Flash: red hoodie, sunglasses, big chain, SUV keys. Stacks: grey hoodie, glasses, whiteboard marker, pointer.
 
-[0:00] HOOK. ON SCREEN: HUGE "-$16,000 vs +$43,000" fills the top third + the corner tag. Flash slams his SUV door at the cookout, BEEP-BEEP sound hit, keys flying up and caught, sunglasses flip down, whoosh. Flash talks OVER the action.
-FLASH (to camera): You make double what Stacks makes, but you're broke on paper. He's worth forty-three thousand. You owe sixteen. How?
-[0:03] ON SCREEN: Quick montage, the tag flips: "YEAR 1: NEW SUV -$45,000 LOAN", "YEAR 3: RAISE! → BIGGER CHAIN", "YEAR 5: CARDS -$8,000". Flash's net worth meter: $0... -$9,000... -$16,000.
-[0:05] TWIST. Whip-pan: Stacks holds up a paper plate turned over like a notepad, glasses flash: "OWN - OWE = NET WORTH · $43,000 - $0 = $43,000".
+[0:00] HOOK. ON SCREEN: HUGE "BROKE WITH A NICE CAR" fills the top third, then "-$16,000" slams in under it. Stacks points the marker STRAIGHT at the camera, DUN-DUN sound hit, Flash's sunglasses flying off his face behind him, whoosh. Stacks talks OVER the action.
+STACKS (to camera, calling the viewer out): You're not rich, you're broke with a nice car. Fifty thousand dollars in debt, but nobody checks this one number. What is it?
+[0:03] ON SCREEN: Flash steps in front of the camera, offended, holding up a giant paycheck "$120,000 A YEAR". Cha-ching.
+FLASH: I make six figures!
+[0:05] TWIST (THE LESSON). ON SCREEN: Stacks writes on the whiteboard, each word popping: "NET WORTH = WHAT YOU OWN − WHAT YOU OWE".
 STACKS: Income is what you make. Wealth is what you keep.
-[0:08] ON SCREEN: LADDER. Grandma turns from the grill, spatula in hand, eyebrow up, speech bubble: "HOW YOU REALLY DOING?" Flash sweats. His meter blinks red "-$16,000". Little cousin Jay looks up at both of them.
-[0:10] ON SCREEN: Card "STEP 1: KNOW YOUR NET WORTH (OWN - OWE)". Stacks writes two columns on the plate.
-STACKS: Step one, know your net worth.
-[0:12] ON SCREEN: Card "STEP 2: SAFETY NET FIRST ($1,000, THEN MONTHS OF BILLS)". A cushion appears under Stacks with "$5,000" on it.
+[0:08] ON SCREEN: FLASH'S MATH, live on the whiteboard, fast: "OWN: SUV $35,000 + SAVINGS $2,000 = $37,000" then "OWE: CAR LOAN $45,000 + CARDS $8,000 = $53,000". Flash's face drops with each line.
+[0:11] ON SCREEN: Card "STEP 1: ADD UP WHAT YOU OWN. SUBTRACT WHAT YOU OWE." Flash doing math on his fingers.
+STACKS: Step one, own minus owe.
+[0:13] ON SCREEN: Card "STEP 2: SAFETY NET FIRST ($1,000, THEN MONTHS OF BILLS)". A cushion drops under Stacks: "$5,000".
 STACKS: Step two, safety net first.
-[0:14] ON SCREEN: Card "STEP 3: INVEST EVERY PAYCHECK, AUTOMATIC, START SMALL". A little plant labeled "$500 A MONTH" grows taller each payday.
+[0:15] ON SCREEN: Card "STEP 3: INVEST EVERY PAYCHECK, AUTOMATIC, START SMALL". A little plant labeled "$500 A MONTH" shoots up.
 STACKS: Step three, invest every paycheck.
-[0:16] CLIMAX (the biggest moment). ON SCREEN: The PRICE TAG FLIP. Every shiny thing Flash owns has a price tag that flips over in a row, ka-chunk, ka-chunk: SUV "OWE $45,000", chain "OWE $8,000 (CARDS)". His net worth meter drops like an elevator through the floor, CRASH into "-$16,000". Flash is left holding a paper plate with one hot dog. Next to him, Stacks' plant has grown into a small money tree: "$43,000".
-[0:19] ON SCREEN (SUBSCRIBE JOKE, story keeps moving, Grandma keeps flipping burgers): BIG red SUBSCRIBE button CENTERED between them, FLASHING and BOUNCING. Flash holds up his paper plate with "SUBSCRIBE = NET WORTH UP 📈" written on it. Stacks stamps it "YOUR KNOWLEDGE. = REAL MONEY TIPS 🤓".
+[0:17] CLIMAX (the biggest moment). ON SCREEN: The PRICE TAG FLIP. Everything Flash owns has a price tag that flips over, ka-chunk ka-chunk: SUV "OWE $45,000", chain "OWE $8,000". A giant NET WORTH meter next to him drops like an elevator through the floor, CRASH: "-$16,000". Flash is left standing in just his hoodie holding the keychain. Next to him, Stacks' plant has grown into a money tree: "+$43,000 · MAKES $65K".
+[0:20] ON SCREEN (SUBSCRIBE JOKE, the money tree keeps growing behind them): BIG red SUBSCRIBE button CENTERED between them, FLASHING and BOUNCING. Flash holds up a sign "SUBSCRIBE = NET WORTH UP 📈". Stacks stamps it "YOUR KNOWLEDGE. = REAL MONEY TIPS 🤓".
 FLASH: Subscribe and your net worth goes up!
 STACKS: Your knowledge does.
-[0:21] PAYOFF (Stacks wins + break the cycle). ON SCREEN: Tag "YEAR 5 · JULY 4". Grandma smiles at Stacks' money tree, proud. Stacks kneels and hands little cousin Jay a jar labeled "SAVE FIRST" with his first $5 in it. Jay drops in a coin, CLINK, big smile. → big slam "STACKS WINS: +$43,000 NET WORTH · CYCLE BROKEN", sound hit. SEASON SCORE under it (Stacks +1). ENGAGEMENT (bottom third, never over numbers): big "COMMENT: WHAT MONEY LESSON DID NOBODY TEACH YOU? 👇" + smaller "TAG THE PERSON WHO TAUGHT YOU MONEY 🙏". Both stay up until the loop. Small overlay in the top corner: "NEW MONEY FIGHT EVERY DAY" + a small bouncing subscribe button (NO separate end card).
-STACKS: What money lesson did nobody teach you growing up?
-[0:24] BRIDGE INTO THE LOOP. ON SCREEN: Tag flips back "JULY 4 · YEAR 1". Flash slams his SUV door and catches the keys in EXACTLY the frame-1 pose and spot. Fine print stays on: "EXAMPLE numbers. Investments go up and down. Not financial advice."
-FLASH (to camera, flowing straight into the hook): Double the money. Broke on paper. That's why—
-[0:26] LOOP: hard cut, no fade, no silence, music keeps playing, straight into the 0:00 frame.
+[0:22] PAYOFF. ON SCREEN: Flash grabs the marker and writes his own two columns on the whiteboard, nodding: he gets it. Slam "STACKS WINS: +$43,000 ON HALF THE PAY", sound hit. SEASON SCORE under it (Stacks +1). ENGAGEMENT (bottom third, never over numbers): big "COMMENT: WHAT'S YOUR NUMBER? + OR −? 👇" + smaller "TAG YOUR FRIEND WITH THE NICE CAR 😂". Small overlay in the top corner: "NEW MONEY LESSON EVERY DAY" + a small bouncing subscribe button (NO separate end card).
+STACKS: Is your number plus or minus?
+[0:25] BRIDGE INTO THE LOOP. ON SCREEN: Flash puts the sunglasses back on, twirls the SUV keys, and Stacks raises the marker at the camera in EXACTLY the frame-1 pose and spot. Fine print stays on: "EXAMPLE numbers. Investments go up and down. Not financial advice."
+STACKS (to camera, flowing straight into the hook): Nice car. Still broke. That's why—
+[0:27] LOOP: hard cut, no fade, no silence, music keeps playing, straight into the 0:00 frame.
 
-SAFETY: no real car, jewelry, bank or fund brands or logos. No stock, fund or crypto picks (just "invest every paycheck"). Investment numbers are what he PUT IN, labeled; never promise returns. Clean. The humor is about looking rich vs being rich, never about race. Grandma and Jay are warm and respectful. Both men come across as smart.
+SAFETY: no real car, jewelry, bank or fund brands or logos. No stock, fund or crypto picks. Investment number is what he PUT IN, labeled. Clean (the "out-of-pocket" is attitude, never swearing). The roast is about the money habit, never about race. Both come across as smart.
 
