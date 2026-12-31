@@ -1,0 +1,44 @@
+TITLE: Why you're using AI wrong
+COVER: EXPLAIN IT ONCE
+POST: same time every day. Stacks wins (read season_score.json, add 1 to Stacks, show it under the slam).
+FORMAT v4: DIRECT TEACHING. Stacks teaches straight to camera, Flash is the live example and comic relief. Out-of-pocket hook. Keep: corner tag, big on-screen text, steps, one big visual climax, spoken subscribe joke after the climax, spoken comment question, hidden loop, no end card. ~26s. shortcheck checks 2 and 8 FAIL ON PURPOSE, and both check 5s (money number in frame 1 and in the first line) fail too because this is an AI lesson with no real dollar numbers. We do NOT invent money numbers.
+TOPIC: CLAUDE SKILLS (remake of "Claude Skills Explained: Create Your Own Skill in 10 Minutes", rewritten in our own words, not copied). Money angle: time is money. Explain your work ONCE, then the AI does it your way every time.
+NAMING: the user asked to teach Claude Skills by name, so "Claude" can be SAID and WRITTEN as plain text. Do NOT draw any real logo; draw a generic friendly AI robot/chat window.
+HOOK: hookscore 64 (out-of-pocket call-out + open question).
+FACTS (from the source video, no made-up numbers):
+- A SKILL = a playbook: instructions for one kind of task (how you write posts, edit videos, write proposals). Write it once, use it every time.
+- You don't turn it on. Claude reads every skill's short description and loads the right one when your request matches.
+- PROJECT = WHERE (one ongoing thing). MEMORY = WHO (facts about you). SKILL = HOW (the method, anywhere).
+- Make one: in the Claude app, skill-creator is already there on paid plans. In Claude Code, install it once: "/plugin install skill-creator". Then just say "Help me create a skill" and describe it (give it 3 examples of your best work).
+- Test it: did it turn ON when it should, and stay OFF when it shouldn't? If not, sharpen the description.
+- Rule of thumb: if you've explained something to AI twice, make it a skill.
+
+LOOK + PLACE (shown, not said): bright "class" set, big whiteboard, two laptops on a desk. Corner tag: "MONEY CLASS · WORK SMARTER WITH AI". Flash: red hoodie, typing furiously, a scroll of paper (his giant prompt) spilling off his desk onto the floor. Stacks: grey hoodie, glasses, relaxed, one hand on his laptop, coffee in the other.
+
+[0:00] HOOK. ON SCREEN: HUGE "YOU'RE USING AI WRONG" fills the top third, then "EXPLAIN IT 47x vs ONCE" slams in under it. Flash's giant prompt scroll unrolls across the floor, PAPER-WHOOSH sound hit, papers flying everywhere; Stacks points straight at the camera. Stacks talks OVER the action.
+STACKS (to camera): You're using AI wrong. You explain everything from scratch, but Stacks explained it once and never again. How?
+[0:03] ON SCREEN: Flash typing his 900th explanation, on-screen text racing: "my channel is... my colors are... my music is... AGAIN". Robot on his screen: "Who are you?" Flash screams.
+FLASH: I explained this yesterday!
+[0:05] TWIST (THE LESSON). ON SCREEN: Stacks types three words, "edit my video", ENTER, and his robot instantly pulls up his colors, intro and music. Whiteboard pops: "SKILL = YOUR PLAYBOOK. WRITE IT ONCE."
+STACKS: Make it a skill. Explain it once, it remembers how.
+[0:08] ON SCREEN: Whiteboard, three quick pops: "PROJECT = WHERE" · "MEMORY = WHO" · "SKILL = HOW". Flash copies it into a notebook, nodding slowly.
+[0:10] ON SCREEN: Card "STEP 1: SAY 'HELP ME CREATE A SKILL'" + small text "(app: skill-creator is built in · Claude Code: /plugin install skill-creator)".
+STACKS: Step one, say: help me create a skill.
+[0:12] ON SCREEN: Card "STEP 2: GIVE IT 3 EXAMPLES OF YOUR BEST WORK". Three papers fly into the robot's mouth, it chews, a gold "SKILL.md" card pops out.
+STACKS: Step two, show it three examples.
+[0:14] ON SCREEN: Card "STEP 3: TEST IT: ON WHEN IT SHOULD, OFF WHEN IT SHOULDN'T". A light switch flips ON ✓, then stays OFF ✓.
+STACKS: Step three, test it.
+[0:16] CLIMAX (the biggest moment). ON SCREEN: The PROMPT AVALANCHE. Flash's endless prompt scroll wraps around him like a mummy until only his eyes show, the counter on his screen racing "EXPLAINED IT: 47 TIMES". His laptop smokes. Next to him, Stacks says "edit my video", the robot does it in one beep, and Stacks leans back with his coffee. Big text: "EXPLAINED IT ONCE".
+[0:19] ON SCREEN (SUBSCRIBE JOKE, the robot keeps working behind them): BIG red SUBSCRIBE button CENTERED between them, FLASHING and BOUNCING. Flash, still wrapped in paper, holds up a sign "MAKE A SKILL THAT SUBSCRIBES FOR YOU 🤖". Stacks stamps it "NICE TRY. = REAL TIPS 🤓".
+FLASH: Make a skill that subscribes for you!
+STACKS: Nice try. Hit the button.
+[0:21] PAYOFF. ON SCREEN: Flash rips free, types "help me create a skill", and his robot gives him a thumbs up. Slam "STACKS WINS: EXPLAINED IT ONCE", sound hit. SEASON SCORE under it (Stacks +1). Whiteboard rule glows: "EXPLAINED IT TWICE? MAKE IT A SKILL." ENGAGEMENT (bottom third, never over the steps): big "COMMENT: WHAT WOULD YOUR FIRST SKILL DO? 👇" + smaller "TAG YOUR FRIEND WHO COPY-PASTES PROMPTS 😂". Small overlay in the top corner: "NEW MONEY LESSON EVERY DAY" + a small bouncing subscribe button (NO separate end card).
+STACKS: What would your first skill do?
+[0:24] BRIDGE INTO THE LOOP. ON SCREEN: Flash's scroll rolls back out across the floor and Stacks points at the camera in EXACTLY the frame-1 pose and spot.
+STACKS (to camera, flowing straight into the hook): Still explaining everything? That's why—
+[0:26] LOOP: hard cut, no fade, no silence, music keeps playing, straight into the 0:00 frame.
+
+SAFETY: no real logos (generic robot). Claude named as plain text only because the user asked. No made-up time or money numbers (the "47 TIMES" counter is a joke counter, Flash's own). Clean.
+
+POLL (Posts tab, same day): "How do you use AI? 🤖" — "Every day for work" / "Sometimes" / "Just for fun" / "Never tried it"
+PINNED COMMENT: "What would your first skill do? 👇 Rule: if you've explained it to AI twice, make it a skill. In the Claude app say 'Help me create a skill'. In Claude Code run /plugin install skill-creator first. 📘 More money lessons on our channel page 👆"
