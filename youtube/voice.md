@@ -103,3 +103,5 @@ Recurring world (use again so viewers feel they know it): the clock tag, Flash's
    - HOW = how Flash loses AND how Stacks wins, in one line each.
    - A STAKES METER on screen the whole time (progress bar, ticket meter, sneaker jar) that moves every beat.
    - The PAYOFF pays off the want (Stacks gets the thing, Flash misses it), not just a number.
+
+DATA LOG (Dec 31): Car wash / leverage ("Why you're broke working 8 hours", 3D render) = 201 views in 23 MIN, the fastest start ever, 42.5% stayed to watch, 0:16 average. Cash flow (posted as "How to budget so you don't go broke #m...", NOT our title) = 71 views in 4h. Lesson: EARN-MORE / side hustle / "how they get you" topics + "Why you're broke..." titles beat plain "budgeting" topics and "How to budget" titles. Never put hashtags in the title.
