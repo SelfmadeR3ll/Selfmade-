@@ -112,3 +112,8 @@ DATA LOG (Dec 31): Car wash / leverage ("Why you're broke working 8 hours", 3D r
    - Stacks teaches straight to camera. Flash is the live example + comic relief (argues, gets roasted by the numbers, then gets it).
    - Still keep: corner tag, big numbers, steps, one big visual climax, spoken subscribe joke after the climax, spoken comment question, hidden loop, no end card.
 - Car wash at 1h55: 523 views (54% above our usual), SECOND WAVE started around 90 min, stayed to watch rose 42.5% -> 48.5%, 0:17 average (~61% of 27.7s), +1 sub, 10 likes. Best start ever. What made it: earn-more topic + "Why you're broke..." title + 3D look + ticket-meter stakes + loop.
+- AUDIT Jan 1 2027 (vidIQ, Oct 1-Jan 1): ~30K views, 95% from the Shorts feed, channel page only 168 views, search 736. Subs: 6 per 9.6K views in 28 days (1 per 1,600, far too low). Audience 87% male: 13-17 27%, 18-24 13%, 25-34 32%, 35-44 20%.
+  Shorts that reached 1,200+ views kept 55-60% as engaged views; the ones stuck at 300-500 kept ~33%. THE FIRST 1-2 SECONDS DECIDE REACH. Target: stayed to watch 55%+.
+  Best Short "He Makes $100K... But His Friend Is WEALTHIER?!": 83% average viewed, 5 comments, rewatches above 100% early, above the median all the way, then 42 points lost in the last 5% (the ending). The hidden loop fixes that.
+  "Comment A or B" Shorts got the most comments. Old descriptions still say "Financial Freedom Foundry" (mixed identity).
+  Subscriber fix: a running series (Season 1, Day N, a score on screen, a "tomorrow" tease) so there's a reason to follow.
