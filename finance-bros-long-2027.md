@@ -10,9 +10,14 @@ Rule: no economic predictions. It's a personal "what if your hours got cut" stor
 - 30 days: Fridays 4 x $125 = $500; leaks $45 apps + $105 less delivery = $150; car washes 4 x $50 = $200.
 - $850 / $50 = 17 days. Stacks: $4,500 / $50 = 90 days. Flash to 90 days: ($4,500 - $850) / $850 a month = about 4.3 more months ("about five more months").
 
-## Chapters
-0:00 Hook · 0:40 Move 1 Know your number · 1:40 Move 2 Plug the leaks · 2:40 Move 3 Pay yourself first ·
-3:40 Move 4 One more stream · 4:30 Move 5 The cushion you can't swipe · 5:30 Day 30 scoreboard · 6:10 A or B
+## Target length: 11 min (user rule for long videos)
+PLAY ORDER: 1-8, 61-76, 9-50, 77-103, 51-56, 104-111, 57-60
+
+## Chapters (times are estimates until the audio is built)
+0:00 Hook · How Stacks got to 90 · Move 1 Know your number · Move 2 Plug the leaks · Move 3 Pay yourself first ·
+Move 4 One more stream · Move 5 The cushion you can't swipe · The 30 days (3 traps) · Day 30 scoreboard · Your checklist · A or B
+Extra math: pay-in-four sneakers $160 = 4 x $40. Car washes: 2 cars week 3 ($100) + 2 cars week 4 ($100) = $200.
+Week 1: $125 / $50 = 2.5 days. Fun money $20/week and $20 to the cousin come from spending money, not the cushion.
 
 ## Lines (S = Stacks, F = Flash)
 1. F: Bro. My job just cut my hours. And rent is due in nine days.
@@ -75,3 +80,59 @@ Rule: no economic predictions. It's a personal "what if your hours got cut" stor
 58. F: And if you subscribe, do you guys pay my rent?
 59. S: No. But we'll keep teaching you how. New episode every week.
 60. F: Wait, is that car wash still open? I need four more days.
+
+## Added lines for 11 min
+### How Stacks got to 90 (plays after line 8)
+61. F: Wait. How do YOU have ninety days? You don't even have a side hustle.
+62. S: I didn't start with ninety. Two years ago, I had zero. Just like you.
+63. F: No way. You were broke?
+64. S: I had a car, a phone bill, and eleven dollars in my account. Then my transmission went out.
+65. F: Oh no. How much?
+66. S: Six hundred dollars. I didn't have it. So I put it on a credit card, and paid interest on that repair for almost a year.
+67. F: So you paid extra... for being broke?
+68. S: Exactly. Being broke is expensive. That's when I made a rule. Never again.
+69. S: I started with twenty-five dollars a week. When I got a raise, I bumped it up. It took a while to reach ninety days, but every week the number went up.
+70. F: Twenty-five a week? I spend that on snacks.
+71. S: I know. I've seen you.
+72. S: And last year, my car broke again. Same repair. Six hundred dollars.
+73. F: And?
+74. S: I paid it from my cushion. No card. No interest. No stress. Then I filled it back up over the next month.
+75. F: Okay, that's kind of hard, not gonna lie.
+76. S: That's the whole point of a cushion. Bad stuff still happens. It just stops being an emergency.
+### The 30 days (plays after line 50)
+77. S: Alright. The plan is done. Now the hard part. Actually doing it for thirty days.
+78. F: How hard can it be?
+79. S: Week one.
+80. F: Week one, I'm locked in. Apps canceled. First Friday, a hundred twenty-five goes to savings. I made rice. Like, a lot of rice.
+81. S: A hundred twenty-five saved. That's two and a half days already.
+82. F: Two and a half days? I'm basically an investor.
+83. S: You're not. Week two.
+84. F: Okay, so week two. I see these sneakers. And the site says, pay in four easy payments.
+85. S: Trap number one. Pay later plans. It feels like forty dollars. It's really a hundred sixty dollars you already spent.
+86. F: But it said easy.
+87. S: Easy to sign up. Miss a payment, and you get late fees. Now your cushion is paying for shoes you're still paying for.
+88. F: I closed the tab.
+89. S: Proud of you. Week three.
+90. F: Week three, my cousin calls. He needs two hundred bucks. Says he'll pay me back Friday.
+91. S: Which Friday?
+92. F: He didn't say.
+93. S: Trap number two. Lending out your cushion. If you want to help family, help from your fun money. Not your emergency money.
+94. F: So I told him I could give him twenty. And a ride.
+95. S: That's a good cousin. And a good boundary.
+96. F: Also week three, I washed my first two cars. A hundred bucks! Cash!
+97. S: Week four.
+98. F: Week four, the boys wanna go out. Big night. I deserve it, right? I've been so good.
+99. S: Trap number three. I deserve it. That thought has emptied more savings accounts than any emergency.
+100. F: So I can never have fun?
+101. S: You can. Just plan it. Put twenty dollars aside for fun every week. When it's gone, the night is over.
+102. F: So I went out with my twenty. Came home early. Washed two more cars the next morning.
+103. S: And that's the last hundred. Thirty days. Done.
+### Your checklist (plays after line 56)
+104. S: If you want to do this yourself, here's your checklist. Pause the video and screenshot it.
+105. S: One. Add up your bills and divide by thirty. That's what one day costs you.
+106. S: Two. Cancel anything you forgot you pay for.
+107. S: Three. Set up an automatic transfer on payday. Even twenty-five dollars counts.
+108. S: Four. Find one weekend skill that pays.
+109. S: Five. Keep the cushion in its own account, and don't touch it for wants.
+110. F: And six. Don't lend your cushion to your cousin.
+111. S: Honestly? Six is real.
