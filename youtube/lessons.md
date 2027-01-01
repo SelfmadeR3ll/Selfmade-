@@ -30,4 +30,5 @@ then update the RULES if the numbers prove something new. A rule needs 2+ Shorts
 | Cash flow | Dec 31 | budgeting | talk over action | 82 | | | | | 0 | budgeting + hashtag title = flop |
 | Autopilot | Jan 1 8:30 AM | saving/habits | talk over action (old format) | | | | | | | |
 | Net worth | Jan 1 1:30 PM (planned) | wealth | out-of-pocket call-out | | | | | | | |
+| 2027 ready (TREND: 27M-view topic) | next open slot | fear / safety cushion | MID-CHAOS + series tag | | | | | | | first trend-scanner pick: does riding a hot topic beat our normal topics? |
 | AI skills | Jan 1 6:30 PM (planned) | AI / time | MID-CHAOS (new rule 1) + series tag | | | | | | | |
