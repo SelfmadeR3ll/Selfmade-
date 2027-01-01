@@ -1,3 +1,5 @@
+> BEFORE ANY SCRIPT: read youtube/lessons.md (the rules the numbers proved) and follow them.
+
 # voice.md — Finance Bros (Flash & Stacks)
 
 ## Who we are talking to
