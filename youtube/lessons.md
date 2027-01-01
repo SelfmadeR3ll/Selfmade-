@@ -32,6 +32,8 @@ then update the RULES if the numbers prove something new. A rule needs 2+ Shorts
 - Does mid-chaos frame 1 beat a talk-to-camera frame 1 on engaged-view %?
 - Does 7:30 AM / 1:30 PM / 6:30 PM PST matter? Compare 24h views by slot.
 - AI / non-money topic (AI skills): does it reach, or does the audience only want money?
+- LOOK UPGRADE (user, Jan 1): softer lighting, fast blends instead of hard cuts, smoother camera moves. Change the look only,
+  keep script rules the same, then compare stayed-to-watch + avg % viewed vs the 2027 Short (the baseline).
 
 ## SCOREBOARD (engaged% = engagedViews / views; subs/1K = subscribersGained per 1,000 views)
 | Short | Posted (PST) | Topic type | Frame-1 style | 24h views | 48h views | engaged% | avg % viewed | subs/1K | comments | Lesson |
