@@ -11,11 +11,12 @@ Rule: no economic predictions. It's a personal "what if your hours got cut" stor
 - $850 / $50 = 17 days. Stacks: $4,500 / $50 = 90 days. Flash to 90 days: ($4,500 - $850) / $850 a month = about 4.3 more months ("about five more months").
 
 ## Target length: 11 min (user rule for long videos)
-PLAY ORDER: 1-8, 61-76, 9-50, 77-103, 51-56, 104-111, 57-60
+PLAY ORDER: 1-8, 61-76, 9-50, 77-96, 112-131, 97-103, 51-56, 104-111, 57-60
 
 ## Chapters (times are estimates until the audio is built)
 0:00 Hook · How Stacks got to 90 · Move 1 Know your number · Move 2 Plug the leaks · Move 3 Pay yourself first ·
-Move 4 One more stream · Move 5 The cushion you can't swipe · The 30 days (3 traps) · Day 30 scoreboard · Your checklist · A or B
+Move 4 One more stream · Move 5 The cushion you can't swipe · The 30 days (3 traps) · Day 20: the flat tire · Day 30 scoreboard · Your checklist · A or B
+Day 20 math: flat tire $100 from the cushion (= 2 days), refilled by 2 extra car washes (2 x $50). Net cushion unchanged, so Day 30 stays $850 = 17 days.
 Extra math: pay-in-four sneakers $160 = 4 x $40. Car washes: 2 cars week 3 ($100) + 2 cars week 4 ($100) = $200.
 Week 1: $125 / $50 = 2.5 days. Fun money $20/week and $20 to the cousin come from spending money, not the cushion.
 
@@ -136,3 +137,24 @@ Week 1: $125 / $50 = 2.5 days. Fun money $20/week and $20 to the cousin come fro
 109. S: Five. Keep the cushion in its own account, and don't touch it for wants.
 110. F: And six. Don't lend your cushion to your cousin.
 111. S: Honestly? Six is real.
+### Day 20: the flat tire (plays after line 96)
+112. S: Day twenty. This is where most people quit.
+113. F: Bro. Bro! My tire just blew out on the way to work.
+114. S: Okay. Breathe. How much to fix it?
+115. F: The shop says a hundred dollars. A month ago, I'd put that on a card.
+116. S: And now?
+117. F: Now I have a cushion. But I don't wanna touch it. I worked so hard for it.
+118. S: This is exactly what it's for. A flat tire is a real emergency. You need that car to get to work.
+119. F: So I just... use it?
+120. S: Use it. Then refill it. That's the whole system.
+121. F: Okay. A hundred dollars, out of the cushion. That hurt my soul a little.
+122. S: How many days did it cost you?
+123. F: A hundred divided by fifty... two days.
+124. S: Two days. No card. No interest. No panic. Just two days.
+125. F: Honestly, that's way less scary when you say it like that.
+126. S: Now, how do you get those two days back?
+127. F: Two extra car washes this weekend?
+128. S: Now you're thinking like me.
+129. F: Saturday I washed the two extra cars. A hundred bucks. Cushion's right back where it was.
+130. S: That's the difference. Bad stuff still happened. It just didn't wreck you.
+131. F: Lowkey, I feel like a grown-up. I hate it.
