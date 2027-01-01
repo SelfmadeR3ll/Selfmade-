@@ -14,6 +14,9 @@ then update the RULES if the numbers prove something new. A rule needs 2+ Shorts
    NOT PROVEN YET: watch subscribersGained per Short to confirm it helps.
 7. AUDIENCE: 87% male; 25-34 32%, 13-17 27%, 35-44 20%, 18-24 13%. Keep it clean (teens), relatable to young working men.
 
+8. IDEAS (user rule, Jan 1): before every script, check competitors and what's trending in money Shorts this week. Only script HOME RUNS: an outlier far above its channel's usual views, days old, a fit for Flash and Stacks, clean, and something we can be early on. Remake it in our format, never copy.
+9. REPORTING (user rule): report every check in chat and TEACH why: every claim comes with the number behind it.
+
 ## OPEN QUESTIONS (test one per video, note the result)
 - Does the series tag raise subscribers per 1,000 views? (compare AI skills / net worth vs older Shorts)
 - Does mid-chaos frame 1 beat a talk-to-camera frame 1 on engaged-view %?
