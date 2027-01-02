@@ -55,3 +55,16 @@ The formula is a guess from the title only. It does not explain why a video work
 - **Hook:** what's on screen does the work. There's almost no dialogue.
 
 All numbers are EXAMPLES and must be checked before use. Not financial advice.
+
+## RULE 13: Give people a reason to subscribe (added Jan 1, 2027)
+
+Card swap Short: 706 views, 56% stayed, 0:31 of 0:41 average, and **0 subscribers**. People liked it, but nothing told them there was more coming.
+
+Every Short from now on:
+1. **Is part of a series.** Tag it "NO-BUY JANUARY · DAY N of 31" (or the current series) and put "Day N" in the title.
+2. **Shows the season score** at the win moment (Stacks 9 · Flash 1). Flash wins about 1 in 3, so the ending isn't predictable.
+3. **Ends with a cliffhanger for the next episode instead of a subscribe joke.** Example: "Stacks wants a rematch. Day 2 tomorrow. Subscribe, or you won't see who breaks."
+4. **Pinned comment** names the next episode and when it drops.
+5. **Stays 30 seconds or less.**
+
+Queue: No-Buy Day 2 = the rematch (Stacks tries to last a day; Flash tempts him).
